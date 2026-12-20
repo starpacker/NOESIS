@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "source": "1e48f19432467139e52f9543436ac2dd419941f54892790e1dfadf618ae09aae",
+  "splits": {
+    "train": {
+      "tasks": 96,
+      "families": 24,
+      "sha256": "7426082d91fcf862242d192735cd28d7b595f7c56514dbcbbce10aba2641cd82"
+    },
+    "validation": {
+      "tasks": 32,
+      "families": 8,
+      "sha256": "3eb06c7f3b8b2766d887b469fb45bd329c705e8a186ad855257740dda0c69ba1"
+    },
+    "test": {
+      "tasks": 64,
+      "families": 16,
+      "sha256": "4073308aada0c1604630480b5c4acc7ddcc832f4275c0961016dd49e8d15425d"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "n_pairs": 37,
+  "unique_pairs": 37,
+  "matched_keys": 37,
+  "unique_targets": 26,
+  "treated_model": "Vendor2/Claude-5-opus",
+  "control_model": "Vendor2/GPT-6.1-sol",
+  "control_unkeyed_scores": 37,
+  "paired_frontier_effect_identifiable": false,
+  "reversal_count": null,
+  "reason": "Different models and unkeyed control scores. Reference solver provenance not verified.",
+  "descriptive_only": {
+    "reference_mean": 0.763783783783784,
+    "full_minus_reference_mean": 0.07972972972972973,
+    "corr_reference_vs_difference": -0.8080625906684347,
+    "warning": "Shared subtraction and bounded rewards induce negative correlation."
+  }
+}

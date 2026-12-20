@@ -1,0 +1,9 @@
+.env*
+api_config.py
+logs/
+raw_runs/
+__pycache__/
+.venv/
+*.pdf
+.evaluation/
+.vscode/

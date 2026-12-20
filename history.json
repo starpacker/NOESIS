@@ -1,0 +1,146 @@
+{
+  "classification": "development-only",
+  "inventory": {
+    "baselines": 50,
+    "oracles": 50,
+    "pruned_skills": 50,
+    "transfers": 329,
+    "selfselect": {
+      "biomnibench": 23,
+      "biodsbench": 20
+    },
+    "anon": {
+      "biomnibench": 23,
+      "biodsbench": 20
+    },
+    "legacy": 49,
+    "factorial": 196,
+    "baseline": 52,
+    "generalized": 399,
+    "transfer": 116,
+    "transfer_full": 37,
+    "transfer_shortened": 37,
+    "transfer_pruned": 37,
+    "transfer_pruned_raw": 37
+  },
+  "groups": {
+    "legacy": {
+      "records": 542,
+      "flags": 5,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 542,
+      "observedMs": 439016369,
+      "tokens": null,
+      "dirty": 542,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 168,
+      "invalidEvents": 0
+    },
+    "factorial": {
+      "records": 1168,
+      "flags": 0,
+      "noSummary": 27,
+      "duplicate": 0,
+      "timed": 1141,
+      "observedMs": 1876784752,
+      "tokens": null,
+      "dirty": 1141,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 0
+    },
+    "baseline": {
+      "records": 52,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 49,
+      "observedMs": 51053060,
+      "tokens": null,
+      "dirty": 52,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 1
+    },
+    "generalized": {
+      "records": 399,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 390,
+      "observedMs": 607433794,
+      "tokens": null,
+      "dirty": 397,
+      "unknownGitState": 2,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 9
+    },
+    "transfer": {
+      "records": 116,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 113,
+      "observedMs": 195235075,
+      "tokens": null,
+      "dirty": 105,
+      "unknownGitState": 11,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 3
+    },
+    "transfer_full": {
+      "records": 37,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 37,
+      "observedMs": 72674309,
+      "tokens": null,
+      "dirty": 37,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 0
+    },
+    "transfer_shortened": {
+      "records": 37,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 37,
+      "observedMs": 70336769,
+      "tokens": null,
+      "dirty": 37,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 0
+    },
+    "transfer_pruned": {
+      "records": 37,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 37,
+      "observedMs": 73349375,
+      "tokens": null,
+      "dirty": 37,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 0
+    },
+    "transfer_pruned_raw": {
+      "records": 37,
+      "flags": 0,
+      "noSummary": 0,
+      "duplicate": 0,
+      "timed": 37,
+      "observedMs": 70722906,
+      "tokens": null,
+      "dirty": 37,
+      "unknownGitState": 0,
+      "acceptedBelowOne": 0,
+      "invalidEvents": 0
+    }
+  },
+  "inputDigest": "52f71694bcfe880065a521d358c851d833dd1b890471354060661ac9ab8e379e"
+}

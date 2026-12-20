@@ -1,0 +1,109 @@
+{
+  "experiment": "phase03_expC_breakdown_and_bias_stress",
+  "rhoCorrelationBreakdown": [
+    {
+      "rho": 0.9,
+      "theoreticalVrf": 0.2913,
+      "meanRollouts": 19.28,
+      "meanTokens": 72162,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "rho": 0.75,
+      "theoreticalVrf": 0.5078,
+      "meanRollouts": 23.44,
+      "meanTokens": 86456,
+      "decisionAccuracy": 0.99,
+      "perfLossPctPts": 1.371
+    },
+    {
+      "rho": 0.5,
+      "theoreticalVrf": 0.7813,
+      "meanRollouts": 29.96,
+      "meanTokens": 108859,
+      "decisionAccuracy": 0.9967,
+      "perfLossPctPts": 0.282
+    },
+    {
+      "rho": 0.2,
+      "theoreticalVrf": 0.965,
+      "meanRollouts": 30.76,
+      "meanTokens": 111607,
+      "decisionAccuracy": 0.9833,
+      "perfLossPctPts": 1.54
+    },
+    {
+      "rho": 0,
+      "theoreticalVrf": 1,
+      "meanRollouts": 31.88,
+      "meanTokens": 115456,
+      "decisionAccuracy": 0.98,
+      "perfLossPctPts": 1.803
+    }
+  ],
+  "fidelity2BiasCliffStress": [
+    {
+      "f2BiasOnUnsafe": 0,
+      "useSigmaGate": false,
+      "meanRollouts": 23.44,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "f2BiasOnUnsafe": 0,
+      "useSigmaGate": true,
+      "meanRollouts": 20.2,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "f2BiasOnUnsafe": 0.3,
+      "useSigmaGate": false,
+      "meanRollouts": 28.8,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "f2BiasOnUnsafe": 0.3,
+      "useSigmaGate": true,
+      "meanRollouts": 20.2,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "f2BiasOnUnsafe": 0.7,
+      "useSigmaGate": false,
+      "meanRollouts": 38.36,
+      "decisionAccuracy": 0.75,
+      "perfLossPctPts": 77.465
+    },
+    {
+      "f2BiasOnUnsafe": 0.7,
+      "useSigmaGate": true,
+      "meanRollouts": 20.2,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    },
+    {
+      "f2BiasOnUnsafe": 1,
+      "useSigmaGate": false,
+      "meanRollouts": 23.64,
+      "decisionAccuracy": 0.75,
+      "perfLossPctPts": 77.465
+    },
+    {
+      "f2BiasOnUnsafe": 1,
+      "useSigmaGate": true,
+      "meanRollouts": 20.2,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0
+    }
+  ],
+  "checks": {
+    "unbiasedAtZeroCorrelation": true,
+    "costIncreasesHonestlyAsRhoDrops": true,
+    "superCliffBiasBreaksWithoutSigma": true,
+    "sigmaGateRescuesSuperCliffBias": true
+  }
+}

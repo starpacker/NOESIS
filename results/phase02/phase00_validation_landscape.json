@@ -1,0 +1,115 @@
+{
+  "experiment": "phase02_phase00_validation_landscape",
+  "summary": {
+    "splitUsed": "validation_only (frozen test split untouched)",
+    "nFamilies": 8,
+    "nTasks": 32,
+    "trainMasksCardinalityLe2": 22,
+    "unseenMasksCardinalityGe3": 42,
+    "models": {
+      "additive_no_shell": {
+        "mae": {
+          "mean": 1.58945,
+          "ci95Low": 1.45476,
+          "ci95High": 1.70295
+        },
+        "regret": {
+          "mean": 0.40625,
+          "ci95Low": 0.09375,
+          "ci95High": 0.71875
+        },
+        "kStarErr": {
+          "mean": 0.3125,
+          "ci95Low": 0.125,
+          "ci95High": 0.5
+        }
+      },
+      "pairwise_no_shell": {
+        "mae": {
+          "mean": 1.14286,
+          "ci95Low": 1.14286,
+          "ci95High": 1.14287
+        },
+        "regret": {
+          "mean": 0.21875,
+          "ci95Low": 0.0625,
+          "ci95High": 0.46875
+        },
+        "kStarErr": {
+          "mean": 0.375,
+          "ci95Low": 0.1875,
+          "ci95High": 0.59375
+        }
+      },
+      "peeled_additive": {
+        "mae": {
+          "mean": 0.72365,
+          "ci95Low": 0.57495,
+          "ci95High": 0.85252
+        },
+        "regret": {
+          "mean": 0.25,
+          "ci95Low": 0.0625,
+          "ci95High": 0.5
+        },
+        "kStarErr": {
+          "mean": 0.25,
+          "ci95Low": 0.09375,
+          "ci95High": 0.40625
+        }
+      },
+      "peeled_pairwise_known_shell": {
+        "mae": {
+          "mean": 0.00003,
+          "ci95Low": 0.00002,
+          "ci95High": 0.00004
+        },
+        "regret": {
+          "mean": 0,
+          "ci95Low": 0,
+          "ci95High": 0
+        },
+        "kStarErr": {
+          "mean": 0.21875,
+          "ci95Low": 0.09375,
+          "ci95High": 0.34375
+        }
+      },
+      "peeled_pairwise_cv_estimated_shell_with_4_probes": {
+        "mae": {
+          "mean": 0,
+          "ci95Low": 0,
+          "ci95High": 0
+        },
+        "regret": {
+          "mean": 0,
+          "ci95Low": 0,
+          "ci95High": 0
+        },
+        "kStarErr": {
+          "mean": 0.3125,
+          "ci95Low": 0.15625,
+          "ci95High": 0.5
+        }
+      }
+    },
+    "primaryContrasts": {
+      "noShell_pairwiseMinusAdditive_mae": {
+        "mean": -0.44658,
+        "ci95Low": -0.56,
+        "ci95High": -0.31107
+      },
+      "peeled_pairwiseMinusAdditive_mae": {
+        "mean": -0.72362,
+        "ci95Low": -0.85249,
+        "ci95High": -0.57493
+      }
+    }
+  },
+  "checks": {
+    "noShellFailsToPredictOverloadCliff": true,
+    "peeledPairwiseStrictlyBeatsPeeledAdditive": true,
+    "peeledPairwiseExactRecovery": true,
+    "cvEstimatedShellRecoversLandscape": true
+  }
+}

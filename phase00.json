@@ -1,0 +1,93 @@
+{
+  "revision": "ccfe1669d3a9f461c20acc445eeabcbada6cc9f9",
+  "inputs": {
+    "rebuttal_data/arm_aligned_comparison.json": "b24f87b321223267ea47f8dc176c1748ac93ed3b",
+    "rebuttal_data/arm_full_rewards.json": "689ec03198e4015953e9339232f366256bc01061",
+    "rebuttal_data/arm_shorten_rewards.json": "9a9761775206f0b4601961c22c1ec17c61748490",
+    "rebuttal_data/arm_pruned_rewards.json": "1d9aa1875dc508f81783166a92037db83279d5f8",
+    "rebuttal_data/arm_pruned_raw_rewards.json": "fad09c2b4ee608879ffefbac139f2a2cd615386b",
+    "new_ablations/pruning_ablation_raw.csv": "64a672333df820370c556b35f01820cbc84f9518",
+    "new_ablations/pruning_ablation_summary.csv": "6311dcda2efffe24b0d2bd99f6799569bbc5a5b5"
+  },
+  "pairs": 37,
+  "sources": 16,
+  "targets": 26,
+  "sourceTargetOverlap": 3,
+  "transfer": {
+    "full": {
+      "mean": 0.843514,
+      "deltaVsFull": 0,
+      "wins": 0,
+      "losses": 0,
+      "ties": 37
+    },
+    "shorten": {
+      "mean": 0.861892,
+      "deltaVsFull": 0.018378,
+      "wins": 15,
+      "losses": 9,
+      "ties": 13
+    },
+    "pruned": {
+      "mean": 0.851622,
+      "deltaVsFull": 0.008108,
+      "wins": 11,
+      "losses": 10,
+      "ties": 16
+    },
+    "pruned_raw": {
+      "mean": 0.854054,
+      "deltaVsFull": 0.010541,
+      "wins": 13,
+      "losses": 10,
+      "ties": 14
+    }
+  },
+  "commonCompleted": 16,
+  "pruning": {
+    "E1": {
+      "n_tasks": 50,
+      "completed": 23,
+      "baseline_failed": 27,
+      "timeout": 0,
+      "total_evals": 268,
+      "evalsPerTask": 5.36,
+      "evalsPerCommonTask": 10.5,
+      "tokens": null,
+      "wallSeconds": null
+    },
+    "E2": {
+      "n_tasks": 50,
+      "completed": 42,
+      "baseline_failed": 8,
+      "timeout": 0,
+      "total_evals": 443,
+      "evalsPerTask": 8.86,
+      "evalsPerCommonTask": 10.5,
+      "tokens": null,
+      "wallSeconds": null
+    },
+    "E3": {
+      "n_tasks": 50,
+      "completed": 36,
+      "baseline_failed": 12,
+      "timeout": 2,
+      "total_evals": 283,
+      "evalsPerTask": 5.66,
+      "evalsPerCommonTask": 6.75,
+      "tokens": null,
+      "wallSeconds": null
+    },
+    "E4": {
+      "n_tasks": 50,
+      "completed": 29,
+      "baseline_failed": 19,
+      "timeout": 2,
+      "total_evals": 195,
+      "evalsPerTask": 3.9,
+      "evalsPerCommonTask": 6.125,
+      "tokens": null,
+      "wallSeconds": null
+    }
+  }
+}

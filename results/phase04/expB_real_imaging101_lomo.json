@@ -1,0 +1,391 @@
+{
+  "experiment": "phase04_expB_real_imaging101_lomo_recalibration",
+  "dataset": "/data/yjh/imaging-101-results",
+  "n_models": 6,
+  "n_common_function_modules": 70,
+  "n_common_e2e_tasks": 54,
+  "model_capability_profiles": [
+    {
+      "model": "DeepSeek-V4-Pro",
+      "kappa_proc_fn_pass": 0.3995,
+      "kappa_proc_e2e_exec": 0.1667,
+      "kappa_param_metric_given_exec": 0.4444,
+      "e2e_overall_pass": 0.0741,
+      "plan_score_mean": 0.8081,
+      "plan_n": 54
+    },
+    {
+      "model": "Vendor2/Claude-4.6-opus",
+      "kappa_proc_fn_pass": 0.7897,
+      "kappa_proc_e2e_exec": 0.4259,
+      "kappa_param_metric_given_exec": 0.6522,
+      "e2e_overall_pass": 0.2778,
+      "plan_score_mean": 0.8786,
+      "plan_n": 32
+    },
+    {
+      "model": "Vendor3/glm-5",
+      "kappa_proc_fn_pass": 0.8013,
+      "kappa_proc_e2e_exec": 0.2963,
+      "kappa_param_metric_given_exec": 0.5,
+      "e2e_overall_pass": 0.1481,
+      "plan_score_mean": 1.0,
+      "plan_n": 1
+    },
+    {
+      "model": "gemini-2.5-pro",
+      "kappa_proc_fn_pass": 0.5631,
+      "kappa_proc_e2e_exec": 0.1481,
+      "kappa_param_metric_given_exec": 0.625,
+      "e2e_overall_pass": 0.0926,
+      "plan_score_mean": 0.5972,
+      "plan_n": 54
+    },
+    {
+      "model": "gpt-5.4",
+      "kappa_proc_fn_pass": 0.6604,
+      "kappa_proc_e2e_exec": 0.2222,
+      "kappa_param_metric_given_exec": 0.75,
+      "e2e_overall_pass": 0.1667,
+      "plan_score_mean": 0.8487,
+      "plan_n": 54
+    },
+    {
+      "model": "qwen3.5-plus",
+      "kappa_proc_fn_pass": 0.5092,
+      "kappa_proc_e2e_exec": 0.2037,
+      "kappa_param_metric_given_exec": 0.3636,
+      "e2e_overall_pass": 0.0741,
+      "plan_score_mean": 0.9024,
+      "plan_n": 54
+    }
+  ],
+  "capability_orthogonality": {
+    "corr_fn_proc_vs_e2e_exec": 0.8077,
+    "corr_fn_proc_vs_param_metric": 0.4859,
+    "corr_e2e_exec_vs_param_metric": 0.2702,
+    "corr_fn_proc_vs_e2e_pass": 0.8069
+  },
+  "function_matrix_centered_svd_cum_energy": [
+    0.318,
+    0.5829,
+    0.8116,
+    0.9552,
+    1.0,
+    1.0
+  ],
+  "module_class_breakdown": {
+    "compensatory_physics": {
+      "n_modules": 16,
+      "per_model_mean": {
+        "DeepSeek-V4-Pro": 0.3766,
+        "Vendor2/Claude-4.6-opus": 0.6963,
+        "Vendor3/glm-5": 0.836,
+        "gemini-2.5-pro": 0.6629,
+        "gpt-5.4": 0.6498,
+        "qwen3.5-plus": 0.5079
+      }
+    },
+    "environmental_io_prep": {
+      "n_modules": 38,
+      "per_model_mean": {
+        "DeepSeek-V4-Pro": 0.4419,
+        "Vendor2/Claude-4.6-opus": 0.8653,
+        "Vendor3/glm-5": 0.819,
+        "gemini-2.5-pro": 0.5818,
+        "gpt-5.4": 0.6673,
+        "qwen3.5-plus": 0.564
+      }
+    },
+    "procedural_solver": {
+      "n_modules": 16,
+      "per_model_mean": {
+        "DeepSeek-V4-Pro": 0.3219,
+        "Vendor2/Claude-4.6-opus": 0.7037,
+        "Vendor3/glm-5": 0.7244,
+        "gemini-2.5-pro": 0.419,
+        "gpt-5.4": 0.6547,
+        "qwen3.5-plus": 0.3803
+      }
+    }
+  },
+  "lomo_function_K10_14_3pct": {
+    "summary": {
+      "M0_const_probe_mean": {
+        "probe_fraction_pct": 14.29,
+        "mae": 0.3779,
+        "rmse": 0.4512,
+        "spearman": 0.0,
+        "binary_pass_accuracy": 0.5833
+      },
+      "M1_task_prior_rank0": {
+        "probe_fraction_pct": 0,
+        "mae": 0.3394,
+        "rmse": 0.4316,
+        "spearman": 0.3871,
+        "binary_pass_accuracy": 0.725
+      },
+      "M2_blind_svd_rank2": {
+        "probe_fraction_pct": 14.29,
+        "mae": 0.305,
+        "rmse": 0.4214,
+        "spearman": 0.3814,
+        "binary_pass_accuracy": 0.7083
+      },
+      "M4_noesis_eb_active_anchors": {
+        "probe_fraction_pct": 14.29,
+        "mae": 0.3022,
+        "rmse": 0.4156,
+        "spearman": 0.3779,
+        "binary_pass_accuracy": 0.7222
+      }
+    },
+    "per_heldout_model": {
+      "DeepSeek-V4-Pro": {
+        "active_token_pct": 12.626079189461139,
+        "anchors": [
+          "mri_noncartesian_cs/physics_model",
+          "photoacoustic_tomography/preprocessing",
+          "mri_tv/solvers",
+          "mri_t2_mapping/physics_model",
+          "diffusion_mri_dti/preprocessing",
+          "cars_spectroscopy/solvers",
+          "ct_sparse_view/physics_model",
+          "cars_spectroscopy/preprocessing",
+          "mri_sense/solvers",
+          "mri_pnp_admm/physics_model"
+        ],
+        "true_mean_fn_pass": 0.3995,
+        "M0_const_mae": 0.4754,
+        "M1_prior_mae": 0.4479,
+        "M2_svd_mae": 0.4411,
+        "M4_noesis_active_mae": 0.4347,
+        "M4_noesis_active_spearman": 0.2138
+      },
+      "Vendor2/Claude-4.6-opus": {
+        "active_token_pct": 9.53994654481654,
+        "anchors": [
+          "mri_t2_mapping/physics_model",
+          "cars_spectroscopy/preprocessing",
+          "mri_tv/solvers",
+          "mri_noncartesian_cs/physics_model",
+          "mri_t2_mapping/visualization",
+          "diffusion_mri_dti/solvers",
+          "ct_sparse_view/physics_model",
+          "mri_sense/visualization",
+          "cars_spectroscopy/solvers",
+          "ultrasound_sos_tomography/physics_model"
+        ],
+        "true_mean_fn_pass": 0.7897,
+        "M0_const_mae": 0.2457,
+        "M1_prior_mae": 0.2619,
+        "M2_svd_mae": 0.1875,
+        "M4_noesis_active_mae": 0.1849,
+        "M4_noesis_active_spearman": 0.6076
+      },
+      "Vendor3/glm-5": {
+        "active_token_pct": 10.731289940979885,
+        "anchors": [
+          "mri_noncartesian_cs/physics_model",
+          "cars_spectroscopy/preprocessing",
+          "mri_tv/solvers",
+          "mri_t2_mapping/physics_model",
+          "mri_sense/visualization",
+          "diffusion_mri_dti/solvers",
+          "ct_sparse_view/physics_model",
+          "mri_grappa/visualization",
+          "cars_spectroscopy/solvers",
+          "ultrasound_sos_tomography/physics_model"
+        ],
+        "true_mean_fn_pass": 0.8013,
+        "M0_const_mae": 0.2324,
+        "M1_prior_mae": 0.2631,
+        "M2_svd_mae": 0.1432,
+        "M4_noesis_active_mae": 0.1436,
+        "M4_noesis_active_spearman": 0.613
+      },
+      "gemini-2.5-pro": {
+        "active_token_pct": 14.77045616505964,
+        "anchors": [
+          "mri_noncartesian_cs/physics_model",
+          "diffusion_mri_dti/preprocessing",
+          "mri_tv/solvers",
+          "ct_sparse_view/physics_model",
+          "ct_poisson_lowdose/preprocessing",
+          "diffusion_mri_dti/solvers",
+          "ct_dual_energy/physics_model",
+          "cars_spectroscopy/preprocessing",
+          "ct_dual_energy/solvers",
+          "mri_t2_mapping/physics_model"
+        ],
+        "true_mean_fn_pass": 0.5631,
+        "M0_const_mae": 0.4474,
+        "M1_prior_mae": 0.295,
+        "M2_svd_mae": 0.3334,
+        "M4_noesis_active_mae": 0.3354,
+        "M4_noesis_active_spearman": 0.4669
+      },
+      "gpt-5.4": {
+        "active_token_pct": 14.661580461756659,
+        "anchors": [
+          "mri_noncartesian_cs/physics_model",
+          "mri_sense/visualization",
+          "mri_tv/solvers",
+          "ct_sparse_view/physics_model",
+          "diffusion_mri_dti/preprocessing",
+          "cars_spectroscopy/solvers",
+          "ct_dual_energy/physics_model",
+          "mri_l1_wavelet/visualization",
+          "ultrasound_sos_tomography/solvers",
+          "ultrasound_sos_tomography/physics_model"
+        ],
+        "true_mean_fn_pass": 0.6604,
+        "M0_const_mae": 0.3953,
+        "M1_prior_mae": 0.4125,
+        "M2_svd_mae": 0.3503,
+        "M4_noesis_active_mae": 0.3527,
+        "M4_noesis_active_spearman": 0.1017
+      },
+      "qwen3.5-plus": {
+        "active_token_pct": 14.639388138686973,
+        "anchors": [
+          "mri_noncartesian_cs/physics_model",
+          "diffusion_mri_dti/preprocessing",
+          "mri_tv/solvers",
+          "mri_t2_mapping/physics_model",
+          "cars_spectroscopy/preprocessing",
+          "diffusion_mri_dti/solvers",
+          "ct_sparse_view/physics_model",
+          "mri_sense/visualization",
+          "ct_sparse_view/solvers",
+          "ct_dual_energy/physics_model"
+        ],
+        "true_mean_fn_pass": 0.5092,
+        "M0_const_mae": 0.4713,
+        "M1_prior_mae": 0.3558,
+        "M2_svd_mae": 0.3744,
+        "M4_noesis_active_mae": 0.3622,
+        "M4_noesis_active_spearman": 0.2646
+      }
+    }
+  },
+  "lomo_e2e_K8_14_8pct": {
+    "M0_const_probe_mean": {
+      "probe_fraction_pct": 14.81,
+      "brier": 0.1308,
+      "roc_auc": 0.5,
+      "accuracy": 0.8429
+    },
+    "M1_task_prior_rank0": {
+      "probe_fraction_pct": 0,
+      "brier": 0.0968,
+      "roc_auc": 0.8774,
+      "accuracy": 0.8463
+    },
+    "M2_blind_svd_rank2": {
+      "probe_fraction_pct": 14.81,
+      "brier": 0.0986,
+      "roc_auc": 0.8744,
+      "accuracy": 0.853
+    },
+    "M3_noesis_factored_physical_eb": {
+      "probe_fraction_pct": 14.81,
+      "brier": 0.0913,
+      "roc_auc": 0.8701,
+      "accuracy": 0.8516
+    }
+  },
+  "n_cross_model_module_inversions_ge_05": 29,
+  "sample_inversions": [
+    {
+      "module": "cars_spectroscopy/physics_model",
+      "class": "compensatory_physics",
+      "Claude_4_6_opus": 0.0,
+      "GPT_5_4": 0.688,
+      "GLM_5": 0.312,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "cars_spectroscopy/preprocessing",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 1.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 1.0,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "ct_dual_energy/generate_data",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 0.9,
+      "GPT_5_4": 1.0,
+      "GLM_5": 0.0,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "ct_dual_energy/physics_model",
+      "class": "compensatory_physics",
+      "Claude_4_6_opus": 0.0,
+      "GPT_5_4": 0.938,
+      "GLM_5": 0.938,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "ct_dual_energy/preprocessing",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 1.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 1.0,
+      "DeepSeek_V4_Pro": 1.0
+    },
+    {
+      "module": "ct_fan_beam/preprocessing",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 1.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 1.0,
+      "DeepSeek_V4_Pro": 1.0
+    },
+    {
+      "module": "ct_poisson_lowdose/preprocessing",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 1.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 1.0,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "ct_poisson_lowdose/solvers",
+      "class": "procedural_solver",
+      "Claude_4_6_opus": 0.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 0.667,
+      "DeepSeek_V4_Pro": 0.0
+    },
+    {
+      "module": "ct_poisson_lowdose/visualization",
+      "class": "environmental_io_prep",
+      "Claude_4_6_opus": 1.0,
+      "GPT_5_4": 0.0,
+      "GLM_5": 0.75,
+      "DeepSeek_V4_Pro": 1.0
+    },
+    {
+      "module": "ct_sparse_view/physics_model",
+      "class": "compensatory_physics",
+      "Claude_4_6_opus": 0.889,
+      "GPT_5_4": 0.0,
+      "GLM_5": 0.889,
+      "DeepSeek_V4_Pro": 0.0
+    }
+  ],
+  "gate04Checks": {
+    "fn_probe_budget_under_15pct": true,
+    "e2e_probe_budget_under_15pct": true,
+    "fn_noesis_beats_const": true,
+    "fn_noesis_beats_prior": true,
+    "fn_noesis_beats_blind_svd": true,
+    "e2e_noesis_beats_const_brier": true,
+    "e2e_noesis_beats_blind_svd_brier": true,
+    "e2e_auc_above_085": true
+  }
+}

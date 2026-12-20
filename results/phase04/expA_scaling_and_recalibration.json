@@ -1,0 +1,261 @@
+{
+  "experiment": "phase04_expA_mechanistic_scaling_and_recalibration",
+  "nSeeds": 30,
+  "nUnits": 48,
+  "nTrainModels": 5,
+  "heldOutModel": "M6_frontier_reasoner",
+  "prevBaselineModel": "M2_mid_32b",
+  "scalingCurves": [
+    {
+      "model": "M1_small_7b",
+      "split": "train",
+      "m": {
+        "kappaParam": 0.28,
+        "kappaProc": 0.26,
+        "kappaCtx": 0.3,
+        "kappaCal": 0.6
+      },
+      "compensatoryMeanH": 0.8532,
+      "proceduralMeanH": 1.165,
+      "environmentalMeanH": 0.9884
+    },
+    {
+      "model": "M2_mid_32b",
+      "split": "train",
+      "m": {
+        "kappaParam": 0.54,
+        "kappaProc": 0.48,
+        "kappaCtx": 0.52,
+        "kappaCal": 0.72
+      },
+      "compensatoryMeanH": 0.355,
+      "proceduralMeanH": 1.3927,
+      "environmentalMeanH": 1.0589
+    },
+    {
+      "model": "M3_coder_proc",
+      "split": "train",
+      "m": {
+        "kappaParam": 0.46,
+        "kappaProc": 0.74,
+        "kappaCtx": 0.58,
+        "kappaCal": 0.76
+      },
+      "compensatoryMeanH": 0.5228,
+      "proceduralMeanH": 0.6303,
+      "environmentalMeanH": 1.1209
+    },
+    {
+      "model": "M4_knowledge_heavy",
+      "split": "train",
+      "m": {
+        "kappaParam": 0.78,
+        "kappaProc": 0.42,
+        "kappaCtx": 0.64,
+        "kappaCal": 0.78
+      },
+      "compensatoryMeanH": -0.1348,
+      "proceduralMeanH": 1.4046,
+      "environmentalMeanH": 1.06
+    },
+    {
+      "model": "M5_strong_70b",
+      "split": "train",
+      "m": {
+        "kappaParam": 0.74,
+        "kappaProc": 0.74,
+        "kappaCtx": 0.76,
+        "kappaCal": 0.84
+      },
+      "compensatoryMeanH": -0.0304,
+      "proceduralMeanH": 0.6528,
+      "environmentalMeanH": 1.143
+    },
+    {
+      "model": "M6_frontier_reasoner",
+      "split": "heldout_test",
+      "m": {
+        "kappaParam": 0.9,
+        "kappaProc": 0.91,
+        "kappaCtx": 0.9,
+        "kappaCal": 0.94
+      },
+      "compensatoryMeanH": -0.3414,
+      "proceduralMeanH": -0.7689,
+      "environmentalMeanH": 1.1925
+    }
+  ],
+  "exampleThresholds": {
+    "compensatory_steep": {
+      "axis": "kappaParam",
+      "reverses": true,
+      "threshold": 0.6720354018009465,
+      "peakUtility": 1.2750000000000001,
+      "hLow": 1.2750000000000001,
+      "hHigh": -0.725
+    },
+    "procedural_rigid": {
+      "axis": "kappaProc",
+      "reverses": true,
+      "threshold": 0.7999077526381744,
+      "peakUtility": 1.3833300000000002,
+      "hLow": 0.375,
+      "hHigh": -2.125
+    },
+    "environmental_invariant": {
+      "axis": "invariant",
+      "reverses": false,
+      "threshold": null,
+      "hLow": 1.018,
+      "hHigh": 1.1709999999999998
+    }
+  },
+  "methodComparison": {
+    "B0_inherit_weak_optimal": {
+      "meanTrueUtility": -2.7933,
+      "meanOracleUtility": 19.3371,
+      "meanRegret": 22.1305,
+      "meanGainCapturedPct": -14.7,
+      "meanSpearman": -0.1341,
+      "meanMae": 1.0011,
+      "meanSignAccuracy": 0.4306,
+      "meanReversalPrecision": 1,
+      "meanReversalRecall": 0.0023,
+      "meanReversalF1": 0.0045,
+      "meanHarmfulProceduralKept": 13,
+      "meanRollouts": 0,
+      "meanTotalTokens": 0,
+      "meanRecalCostPct": 0
+    },
+    "B1_uniform_retest_100pct": {
+      "meanTrueUtility": 19.3228,
+      "meanOracleUtility": 19.3371,
+      "meanRegret": 0.0143,
+      "meanGainCapturedPct": 99.93,
+      "meanSpearman": 0.9969,
+      "meanMae": 0.0292,
+      "meanSignAccuracy": 0.9819,
+      "meanReversalPrecision": 0.9879,
+      "meanReversalRecall": 0.9809,
+      "meanReversalF1": 0.9841,
+      "meanHarmfulProceduralKept": 0,
+      "meanRollouts": 288,
+      "meanTotalTokens": 691200,
+      "meanRecalCostPct": 100
+    },
+    "B2_scalar_1d_scaling": {
+      "meanTrueUtility": 7.5301,
+      "meanOracleUtility": 19.3371,
+      "meanRegret": 11.807,
+      "meanGainCapturedPct": 38.9,
+      "meanSpearman": 0.5982,
+      "meanMae": 0.6693,
+      "meanSignAccuracy": 0.6396,
+      "meanReversalPrecision": 1,
+      "meanReversalRecall": 0.3689,
+      "meanReversalF1": 0.5386,
+      "meanHarmfulProceduralKept": 8,
+      "meanRollouts": 25.4,
+      "meanTotalTokens": 60960,
+      "meanRecalCostPct": 8.82
+    },
+    "B3_unconstrained_svd_r2": {
+      "meanTrueUtility": 19.3049,
+      "meanOracleUtility": 19.3371,
+      "meanRegret": 0.0322,
+      "meanGainCapturedPct": 99.83,
+      "meanSpearman": 0.9356,
+      "meanMae": 0.3066,
+      "meanSignAccuracy": 0.959,
+      "meanReversalPrecision": 0.9562,
+      "meanReversalRecall": 0.9735,
+      "meanReversalF1": 0.9642,
+      "meanHarmfulProceduralKept": 0,
+      "meanRollouts": 25.4,
+      "meanTotalTokens": 60960,
+      "meanRecalCostPct": 8.82
+    },
+    "M_noesis_coevolution": {
+      "meanTrueUtility": 19.3249,
+      "meanOracleUtility": 19.3371,
+      "meanRegret": 0.0123,
+      "meanGainCapturedPct": 99.94,
+      "meanSpearman": 0.9527,
+      "meanMae": 0.1623,
+      "meanSignAccuracy": 0.9611,
+      "meanReversalPrecision": 0.9508,
+      "meanReversalRecall": 0.9841,
+      "meanReversalF1": 0.9663,
+      "meanHarmfulProceduralKept": 0,
+      "meanRollouts": 25.4,
+      "meanTotalTokens": 65760,
+      "meanRecalCostPct": 9.51,
+      "meanUnitsProbed": 12.7,
+      "unseenSpearman": 0.9325886358548898,
+      "unseenReversalF1": 0.9779189753528105,
+      "meanUncertaintyProbes": 6.7,
+      "meanCapabilityEstimationMAE": 0.0447
+    }
+  },
+  "idiosyncrasyBreakdownSweep": [
+    {
+      "idiosyncrasySd": 0.02,
+      "meanIdioInflationDetected": 1.093,
+      "meanAdaptiveUnitsProbed": 11.55,
+      "meanAdaptiveProbeFracPct": 24.1,
+      "adaptiveSignAccuracy": 0.9552,
+      "adaptiveMae": 0.1475,
+      "rigidNoFallbackSignAccuracy": 0.9104,
+      "rigidNoFallbackMae": 0.1294
+    },
+    {
+      "idiosyncrasySd": 0.1,
+      "meanIdioInflationDetected": 1.492,
+      "meanAdaptiveUnitsProbed": 13.35,
+      "meanAdaptiveProbeFracPct": 27.8,
+      "adaptiveSignAccuracy": 0.9562,
+      "adaptiveMae": 0.1644,
+      "rigidNoFallbackSignAccuracy": 0.8865,
+      "rigidNoFallbackMae": 0.1712
+    },
+    {
+      "idiosyncrasySd": 0.25,
+      "meanIdioInflationDetected": 1.444,
+      "meanAdaptiveUnitsProbed": 20.95,
+      "meanAdaptiveProbeFracPct": 43.6,
+      "adaptiveSignAccuracy": 0.976,
+      "adaptiveMae": 0.1699,
+      "rigidNoFallbackSignAccuracy": 0.8896,
+      "rigidNoFallbackMae": 0.2806
+    },
+    {
+      "idiosyncrasySd": 0.5,
+      "meanIdioInflationDetected": 1.381,
+      "meanAdaptiveUnitsProbed": 30.05,
+      "meanAdaptiveProbeFracPct": 62.6,
+      "adaptiveSignAccuracy": 0.975,
+      "adaptiveMae": 0.2071,
+      "rigidNoFallbackSignAccuracy": 0.8281,
+      "rigidNoFallbackMae": 0.469
+    },
+    {
+      "idiosyncrasySd": 0.8,
+      "meanIdioInflationDetected": 1.368,
+      "meanAdaptiveUnitsProbed": 35,
+      "meanAdaptiveProbeFracPct": 72.9,
+      "adaptiveSignAccuracy": 0.9281,
+      "adaptiveMae": 0.2685,
+      "rigidNoFallbackSignAccuracy": 0.7135,
+      "rigidNoFallbackMae": 0.7983
+    }
+  ],
+  "gate04Checks": {
+    "recalCostBelow15Pct": true,
+    "reversalF1Above085": true,
+    "spearmanAbove090": true,
+    "beatsBlindInheritanceUtility": true,
+    "beats1DScalarAblation": true,
+    "beatsBlindSvdAblation": true,
+    "honestBreakdownDetected": true
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "experiment": "phase03_expA_complexity_and_pareto",
+  "config": {
+    "nUnits": 24,
+    "sigma2": 0.24,
+    "sigma1": 0.24,
+    "rho": 0.85,
+    "tokensPerProbe": 140,
+    "tokensPerRollout": 2400,
+    "seeds": 40
+  },
+  "theoryBounds": {
+    "uniformSingleFidelity": 640,
+    "uniformMultiFidelity": 220,
+    "activeSingleFidelity": 132,
+    "activeMultiFidelity": 53,
+    "infoTheoreticLowerBound": 44,
+    "varianceReductionFactor": 0.3498,
+    "theoreticalRolloutReductionPct": 91.72,
+    "hypergraphCompressionRatio": 4.31
+  },
+  "rhoScalingSweep": [
+    {
+      "rho": 0,
+      "vrf": 1,
+      "uniformSF": 640,
+      "activeMF": 132,
+      "lowerBound": 101,
+      "theoreticalReductionPct": 79.38
+    },
+    {
+      "rho": 0.5,
+      "vrf": 0.775,
+      "uniformSF": 640,
+      "activeMF": 104,
+      "lowerBound": 79,
+      "theoreticalReductionPct": 83.75
+    },
+    {
+      "rho": 0.75,
+      "vrf": 0.4938,
+      "uniformSF": 640,
+      "activeMF": 70,
+      "lowerBound": 55,
+      "theoreticalReductionPct": 89.06
+    },
+    {
+      "rho": 0.85,
+      "vrf": 0.3498,
+      "uniformSF": 640,
+      "activeMF": 53,
+      "lowerBound": 44,
+      "theoreticalReductionPct": 91.72
+    },
+    {
+      "rho": 0.92,
+      "vrf": 0.2382,
+      "uniformSF": 640,
+      "activeMF": 41,
+      "lowerBound": 34,
+      "theoreticalReductionPct": 93.59
+    }
+  ],
+  "paretoSummary": {
+    "B1_uniform_loo_full": {
+      "meanRollouts": 432,
+      "rolloutReductionPct": 0,
+      "meanTotalTokens": 1036800,
+      "tokenReductionPct": 0,
+      "decisionAccuracy": 0.999,
+      "perfLossPctPts": 0.06,
+      "meanUnsafeKept": 0
+    },
+    "B1b_uniform_loo_matched20pct": {
+      "meanRollouts": 72,
+      "rolloutReductionPct": 83.33,
+      "meanTotalTokens": 172800,
+      "tokenReductionPct": 83.33,
+      "decisionAccuracy": 0.9802,
+      "perfLossPctPts": 1.338,
+      "meanUnsafeKept": 0
+    },
+    "B2_proxy_only_static": {
+      "meanRollouts": 0,
+      "rolloutReductionPct": 100,
+      "meanTotalTokens": 40320,
+      "tokenReductionPct": 96.11,
+      "decisionAccuracy": 0.4896,
+      "perfLossPctPts": 109.233,
+      "meanUnsafeKept": 4
+    },
+    "B3_single_fid_voi": {
+      "meanRollouts": 80.7,
+      "rolloutReductionPct": 81.32,
+      "meanTotalTokens": 207417,
+      "tokenReductionPct": 79.99,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0,
+      "meanUnsafeKept": 0
+    },
+    "B4_mf_uniform_matched": {
+      "meanRollouts": 72,
+      "rolloutReductionPct": 83.33,
+      "meanTotalTokens": 226832,
+      "tokenReductionPct": 78.12,
+      "decisionAccuracy": 1,
+      "perfLossPctPts": 0,
+      "meanUnsafeKept": 0
+    },
+    "M_noesis_mf_voi": {
+      "meanRollouts": 36.08,
+      "rolloutReductionPct": 91.65,
+      "meanTotalTokens": 119042,
+      "tokenReductionPct": 88.52,
+      "decisionAccuracy": 0.9979,
+      "perfLossPctPts": 0.135,
+      "meanUnsafeKept": 0
+    }
+  },
+  "checks": {
+    "gate03RolloutReductionGe80Pct": true,
+    "gate03TotalTokenReductionGe70Pct": true,
+    "gate03DecisionAccuracyGe90Pct": true,
+    "gate03PerfLossLe2pp": true,
+    "zeroUnsafeShortcutsKept": true,
+    "proxyOnlyBaselineFailsUnderShift": true,
+    "noesisDominatesMatchedUniform": true,
+    "theoryBoundsOrdered": true
+  }
+}

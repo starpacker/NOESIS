@@ -1,0 +1,275 @@
+{
+  "experiment": "phase02_real_library_crowding_and_hypergraph_audit",
+  "evidenceStatus": "exploratory_archived_real_runs (per Phase 00 protocol; not a held-out confirmatory test)",
+  "biomnibenchSelfSelectAudit": {
+    "nTasks": 23,
+    "meanRewardV10SingleSkillSelector": 0.917,
+    "meanRewardNameLeakSelfSelect": 0.8478,
+    "meanRewardAnonSelfSelect": 0.7643,
+    "deltaAnonMinusV10": -0.1527,
+    "meanSkillsLoadedNameLeak": 0.87,
+    "meanSkillsLoadedAnon": 3.348,
+    "maxSkillsLoadedAnon": 23,
+    "nTasksLoadingMultipleSkillsAnon": 10,
+    "meanRewardWhenLoading1SkillAnon": 0.6731,
+    "meanRewardWhenLoadingMultiSkillsAnon": 0.883,
+    "spearmanLoadVsRewardAnon": 0.2523,
+    "honestNote": "In anonymized self-select, primary skill identification was 23/23 (100%), yet mean reward fell by -0.1527 vs V10 single-skill selector (0.7643 vs 0.917). Notice also that simple skill-count correlation on n=23 is noisy (some tasks that loaded multiple skills still scored 1.0, while some single-skill loads scored 0.0); this shows routing/prompt crowding cannot be reduced to skill count alone without accounting for per-task difficulty and content interference."
+  },
+  "biomnibenchSkillHypergraphAudit": {
+    "nSkills": 23,
+    "totalPossiblePairs": 253,
+    "meanSkillChars": 2550,
+    "minSkillChars": 1828,
+    "maxSkillChars": 3142,
+    "totalLibraryApproxTokens": 14666,
+    "meanPairwiseJaccard": 0.2323,
+    "densityJaccardGe010": 1,
+    "densityJaccardGe015": 1,
+    "densityJaccardGe020": 0.8696,
+    "top5OverlappingPairs": [
+      {
+        "a": "oracle-da-10-3",
+        "b": "oracle-da-14-3",
+        "jaccard": 0.3441
+      },
+      {
+        "a": "oracle-da-14-1",
+        "b": "oracle-da-14-3",
+        "jaccard": 0.3412
+      },
+      {
+        "a": "oracle-da-11-1",
+        "b": "oracle-da-14-1",
+        "jaccard": 0.3125
+      },
+      {
+        "a": "oracle-da-14-1",
+        "b": "oracle-da-8-3",
+        "jaccard": 0.3095
+      },
+      {
+        "a": "oracle-da-9-1",
+        "b": "oracle-da-9-7",
+        "jaccard": 0.3091
+      }
+    ]
+  },
+  "autoskillsArchivedTransferSummary": {
+    "pairs": 37,
+    "fullMean": 0.843514,
+    "prunedRawMean": 0.854054,
+    "prunedMean": 0.851622,
+    "shortenMean": 0.861892,
+    "caveat": "Content changes alongside length/pruning; exploratory evidence consistent with beneficial forgetting, not isolated length causality."
+  },
+  "taskRows": [
+    {
+      "taskId": "da-9-7",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 23,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-9-1",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-8-3",
+      "rewardAnon": 0.87,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": -0.13,
+      "nLoadedAnon": 3,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-6-2",
+      "rewardAnon": 0,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": -1,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-5-1",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-4-6",
+      "rewardAnon": 0.93,
+      "rewardNameLeak": 0.8,
+      "deltaRewardAnonMinusNameLeak": 0.13,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-3-5",
+      "rewardAnon": 1,
+      "rewardNameLeak": 0,
+      "deltaRewardAnonMinusNameLeak": 1,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-26-4",
+      "rewardAnon": 0,
+      "rewardNameLeak": 0,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 0,
+      "primaryCorrect": false
+    },
+    {
+      "taskId": "da-26-2",
+      "rewardAnon": 0,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": -1,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 0,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-19-6",
+      "rewardAnon": 0.87,
+      "rewardNameLeak": 0.74,
+      "deltaRewardAnonMinusNameLeak": 0.13,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-19-4",
+      "rewardAnon": 0.95,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": -0.05,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-19-3",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-19-1",
+      "rewardAnon": 0.96,
+      "rewardNameLeak": 0.96,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 3,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-18-5",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-18-1",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-17-3",
+      "rewardAnon": 0,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": -1,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-14-3",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-14-1",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-11-1",
+      "rewardAnon": 0,
+      "rewardNameLeak": 0,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 0,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-10-3",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-10-1",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 1,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-1-4",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 23,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    },
+    {
+      "taskId": "da-12-4",
+      "rewardAnon": 1,
+      "rewardNameLeak": 1,
+      "deltaRewardAnonMinusNameLeak": 0,
+      "nLoadedAnon": 2,
+      "nLoadedNameLeak": 1,
+      "primaryCorrect": true
+    }
+  ]
+}

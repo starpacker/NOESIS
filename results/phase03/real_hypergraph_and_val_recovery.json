@@ -1,0 +1,150 @@
+{
+  "experiment": "phase03_expB_real_hypergraph_and_phase00_validation",
+  "splitAudited": "validation_only (32 tasks, 8 families; frozen test split strictly untouched)",
+  "part1_real_biomnibench_hypergraph": {
+    "nSkills": 23,
+    "totalPairsDense": 253,
+    "structuredEdges": 26,
+    "edgeDensity": 0.1028,
+    "dMax": 8,
+    "dMean": 2.26,
+    "densePairwiseQueriesNeeded": 281,
+    "sparseHypergraphQueriesNeeded": 54,
+    "queryReductionPct": 80.78,
+    "compressionFactor": 5.2
+  },
+  "part2_phase00_validation_recovery": {
+    "exhaustiveSubsets": 64,
+    "nValidationTasks": 32,
+    "hypergraphEdges": [
+      {
+        "i": 0,
+        "j": 1,
+        "weight": 0.5
+      },
+      {
+        "i": 2,
+        "j": 3,
+        "weight": 0.5
+      }
+    ],
+    "schedules": [
+      {
+        "name": "M_noesis_sparse_hypergraph_shell",
+        "nProbedSubsets": 13,
+        "subsetReductionVsExhaustivePct": 79.69,
+        "estimatedShell": {
+          "lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ctxBudget": 3,
+          "alphaCtx": 1,
+          "crowdWeights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "crowdBudget": 6,
+          "gammaCrowd": 0,
+          "lambdaCost": 0
+        },
+        "unseenMae": 0.000001,
+        "spearman": 0.99976,
+        "signAccuracy": 1,
+        "trueBestMask": 12,
+        "predBestMask": 12,
+        "trueFStar": 0.6667,
+        "predFStar": 0.6667,
+        "regret": 0
+      },
+      {
+        "name": "B1_dense_pairwise_shell",
+        "nProbedSubsets": 26,
+        "subsetReductionVsExhaustivePct": 59.38,
+        "estimatedShell": {
+          "lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ctxBudget": 3,
+          "alphaCtx": 1,
+          "crowdWeights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "crowdBudget": 6,
+          "gammaCrowd": 0,
+          "lambdaCost": 0
+        },
+        "unseenMae": 0,
+        "spearman": 0.99976,
+        "signAccuracy": 1,
+        "trueBestMask": 12,
+        "predBestMask": 12,
+        "trueFStar": 0.6667,
+        "predFStar": 0.6667,
+        "regret": 0
+      },
+      {
+        "name": "B2_ablation_no_overload_shell_probes",
+        "nProbedSubsets": 9,
+        "subsetReductionVsExhaustivePct": 85.94,
+        "estimatedShell": {
+          "lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "ctxBudget": 2,
+          "alphaCtx": 0,
+          "crowdWeights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "crowdBudget": 6,
+          "gammaCrowd": 0,
+          "lambdaCost": 0
+        },
+        "unseenMae": 0.75,
+        "spearman": 0.847617,
+        "signAccuracy": 0.9677,
+        "trueBestMask": 12,
+        "predBestMask": 12,
+        "trueFStar": 0.6667,
+        "predFStar": 0.6667,
+        "regret": 0
+      }
+    ]
+  },
+  "checks": {
+    "realBiomnCompressionOver5x": true,
+    "realBiomnRolloutReductionOver80Pct": true,
+    "valActiveSparseReductionGe75Pct": true,
+    "valActiveSparseExactRecovery": true,
+    "valActiveSparseBeatsDenseOnBudget": true,
+    "valMultiCardShellStrictlyNeeded": true
+  }
+}

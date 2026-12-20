@@ -1,0 +1,334 @@
+{
+  "profiles": [
+    {
+      "served": [
+        "Vendor3/qwen3.5-plus"
+      ],
+      "batches": {
+        "param": [
+          1.0,
+          1.0
+        ],
+        "proc": [
+          null,
+          null
+        ],
+        "ctx0": [
+          1.0,
+          1.0
+        ],
+        "ctx50": [
+          1.0,
+          1.0
+        ],
+        "ctx300": [
+          1.0,
+          1.0
+        ],
+        "cal": [
+          0,
+          0
+        ],
+        "empty": [
+          null,
+          null
+        ],
+        "A": [
+          null,
+          null
+        ],
+        "B": [
+          null,
+          null
+        ],
+        "C": [
+          null,
+          null
+        ],
+        "D": [
+          null,
+          null
+        ],
+        "AB": [
+          null,
+          null
+        ],
+        "AC": [
+          null,
+          null
+        ],
+        "AD": [
+          null,
+          null
+        ],
+        "BC": [
+          null,
+          null
+        ],
+        "BD": [
+          null,
+          null
+        ],
+        "CD": [
+          null,
+          null
+        ]
+      },
+      "avg": {
+        "param": 1.0,
+        "ctx0": 1.0,
+        "ctx50": 1.0,
+        "ctx300": 1.0,
+        "cal": 0
+      },
+      "h": {},
+      "J": {},
+      "costs": {
+        "probe": {
+          "n": 12,
+          "failed": 2,
+          "unknown": 2,
+          "knownTokens": 23795,
+          "workMs": 519863
+        },
+        "full": {
+          "n": 10,
+          "failed": 10,
+          "unknown": 10,
+          "knownTokens": 0,
+          "workMs": 901254
+        },
+        "interaction": {
+          "n": 12,
+          "failed": 12,
+          "unknown": 12,
+          "knownTokens": 0,
+          "workMs": 1081515
+        }
+      }
+    },
+    {
+      "served": [],
+      "batches": {
+        "param": [
+          null,
+          null
+        ],
+        "proc": [
+          null,
+          null
+        ],
+        "ctx0": [
+          null,
+          null
+        ],
+        "ctx50": [
+          null,
+          null
+        ],
+        "ctx300": [
+          null,
+          null
+        ],
+        "cal": [
+          null,
+          null
+        ],
+        "empty": [
+          null,
+          null
+        ],
+        "A": [
+          null,
+          null
+        ],
+        "B": [
+          null,
+          null
+        ],
+        "C": [
+          null,
+          null
+        ],
+        "D": [
+          null,
+          null
+        ],
+        "AB": [
+          null,
+          null
+        ],
+        "AC": [
+          null,
+          null
+        ],
+        "AD": [
+          null,
+          null
+        ],
+        "BC": [
+          null,
+          null
+        ],
+        "BD": [
+          null,
+          null
+        ],
+        "CD": [
+          null,
+          null
+        ]
+      },
+      "avg": {},
+      "h": {},
+      "J": {},
+      "costs": {
+        "probe": {
+          "n": 12,
+          "failed": 12,
+          "unknown": 12,
+          "knownTokens": 0,
+          "workMs": 496
+        },
+        "full": {
+          "n": 0,
+          "failed": 0,
+          "unknown": 0,
+          "knownTokens": 0,
+          "workMs": 0
+        },
+        "interaction": {
+          "n": 0,
+          "failed": 0,
+          "unknown": 0,
+          "knownTokens": 0,
+          "workMs": 0
+        }
+      }
+    },
+    {
+      "served": [
+        "Vendor2/Claude-5-opus"
+      ],
+      "batches": {
+        "param": [
+          1.0,
+          1.0
+        ],
+        "proc": [
+          null,
+          null
+        ],
+        "ctx0": [
+          1.0,
+          1.0
+        ],
+        "ctx50": [
+          1.0,
+          1.0
+        ],
+        "ctx300": [
+          1.0,
+          1.0
+        ],
+        "cal": [
+          null,
+          0
+        ],
+        "empty": [
+          null,
+          null
+        ],
+        "A": [
+          null,
+          null
+        ],
+        "B": [
+          null,
+          null
+        ],
+        "C": [
+          null,
+          null
+        ],
+        "D": [
+          null,
+          null
+        ],
+        "AB": [
+          null,
+          null
+        ],
+        "AC": [
+          null,
+          null
+        ],
+        "AD": [
+          null,
+          null
+        ],
+        "BC": [
+          null,
+          null
+        ],
+        "BD": [
+          null,
+          null
+        ],
+        "CD": [
+          null,
+          null
+        ]
+      },
+      "avg": {
+        "param": 1.0,
+        "ctx0": 1.0,
+        "ctx50": 1.0,
+        "ctx300": 1.0
+      },
+      "h": {},
+      "J": {},
+      "costs": {
+        "probe": {
+          "n": 12,
+          "failed": 3,
+          "unknown": 0,
+          "knownTokens": 7877,
+          "workMs": 46471
+        },
+        "full": {
+          "n": 10,
+          "failed": 10,
+          "unknown": 0,
+          "knownTokens": 6874,
+          "workMs": 97041
+        },
+        "interaction": {
+          "n": 12,
+          "failed": 12,
+          "unknown": 0,
+          "knownTokens": 8664,
+          "workMs": 113430
+        }
+      }
+    }
+  ],
+  "forecast": {
+    "abstain": true
+  },
+  "screen": {},
+  "confirmedCount": null,
+  "total": {
+    "n": 80,
+    "failed": 61,
+    "unknown": 36,
+    "knownTokens": 47210,
+    "workMs": 2760070
+  },
+  "wallMs": 774516,
+  "topology": {
+    "0-1": null,
+    "0-2": null,
+    "1-2": null
+  }
+}

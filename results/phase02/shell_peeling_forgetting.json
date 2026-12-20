@@ -1,0 +1,323 @@
+{
+  "experiment": "phase02_shell_peeling_and_forgetting_forecast",
+  "standard": {
+    "label": "S1_sparse_structural_with_crowding_and_saturation",
+    "nUnits": 12,
+    "totalSubsets": 4096,
+    "trainSubsets": 79,
+    "unseenSubsets": 4017,
+    "nSeeds": 20,
+    "obsNoiseSd": 0.08,
+    "mobiusSparsityAudit": {
+      "rawLowOrderEnergyFrac": 0.00033,
+      "peeledLowOrderEnergyFrac": 0.99916,
+      "rawTop20EnergyFrac": 0.07483,
+      "peeledTop20EnergyFrac": 0.99941
+    },
+    "trueForgettingLandscape": {
+      "meanTrueFStar": 0.5375,
+      "meanMaxGainOverFull": 16.56169
+    },
+    "models": {
+      "M0_naive_additive": {
+        "unseenMae": 2.3797,
+        "unseenMaeSd": 0.14755,
+        "unseenRmse": 3.25792,
+        "unseenSignAcc": 0.84976,
+        "unseenSpearman": 0.26302,
+        "fStarAbsErr": 0.31667,
+        "kStarAbsErr": 3.8,
+        "retentionRegret": 6.5909,
+        "peakGainCapturedFrac": 0.60108
+      },
+      "M1_naive_pairwise": {
+        "unseenMae": 2.91056,
+        "unseenMaeSd": 0.63221,
+        "unseenRmse": 3.93088,
+        "unseenSignAcc": 0.8525,
+        "unseenSpearman": 0.30578,
+        "fStarAbsErr": 0.325,
+        "kStarAbsErr": 3.9,
+        "retentionRegret": 7.80424,
+        "peakGainCapturedFrac": 0.526
+      },
+      "M2_peeled_additive": {
+        "unseenMae": 0.41783,
+        "unseenMaeSd": 0.01889,
+        "unseenRmse": 0.54497,
+        "unseenSignAcc": 0.95845,
+        "unseenSpearman": 0.94318,
+        "fStarAbsErr": 0.04167,
+        "kStarAbsErr": 0.5,
+        "retentionRegret": 0.31429,
+        "peakGainCapturedFrac": 0.98058
+      },
+      "M3_noesis_peeled_hypergraph": {
+        "unseenMae": 0.10573,
+        "unseenMaeSd": 0.02622,
+        "unseenRmse": 0.13143,
+        "unseenSignAcc": 0.9859,
+        "unseenSpearman": 0.99729,
+        "fStarAbsErr": 0.01667,
+        "kStarAbsErr": 0.2,
+        "retentionRegret": 0.0109,
+        "peakGainCapturedFrac": 0.99935
+      }
+    },
+    "exampleCurve": {
+      "seed": 20260200,
+      "trueKStar": 6,
+      "predKStar": 6,
+      "trueFStar": 0.5,
+      "predFStar": 0.5,
+      "byK": [
+        {
+          "k": 0,
+          "f": 1,
+          "trueGainOverFull": 9.769,
+          "predGainOverFull": 9.7426
+        },
+        {
+          "k": 1,
+          "f": 0.9167,
+          "trueGainOverFull": 11.0626,
+          "predGainOverFull": 11.0512
+        },
+        {
+          "k": 2,
+          "f": 0.8333,
+          "trueGainOverFull": 13.0671,
+          "predGainOverFull": 13.0443
+        },
+        {
+          "k": 3,
+          "f": 0.75,
+          "trueGainOverFull": 14.9553,
+          "predGainOverFull": 15.0243
+        },
+        {
+          "k": 4,
+          "f": 0.6667,
+          "trueGainOverFull": 16.1745,
+          "predGainOverFull": 16.1718
+        },
+        {
+          "k": 5,
+          "f": 0.5833,
+          "trueGainOverFull": 16.1948,
+          "predGainOverFull": 16.325
+        },
+        {
+          "k": 6,
+          "f": 0.5,
+          "trueGainOverFull": 16.4974,
+          "predGainOverFull": 16.5009
+        },
+        {
+          "k": 7,
+          "f": 0.4167,
+          "trueGainOverFull": 15.3286,
+          "predGainOverFull": 15.3324
+        },
+        {
+          "k": 8,
+          "f": 0.3333,
+          "trueGainOverFull": 13.6654,
+          "predGainOverFull": 13.6666
+        },
+        {
+          "k": 9,
+          "f": 0.25,
+          "trueGainOverFull": 11.1803,
+          "predGainOverFull": 11.1972
+        },
+        {
+          "k": 10,
+          "f": 0.1667,
+          "trueGainOverFull": 8.1091,
+          "predGainOverFull": 8.2195
+        },
+        {
+          "k": 11,
+          "f": 0.0833,
+          "trueGainOverFull": 4.4496,
+          "predGainOverFull": 4.5348
+        },
+        {
+          "k": 12,
+          "f": 0,
+          "trueGainOverFull": 0,
+          "predGainOverFull": 0
+        }
+      ]
+    }
+  },
+  "breakdown": {
+    "label": "S2_breakdown_dense_third_order_nonlocal",
+    "nUnits": 12,
+    "totalSubsets": 4096,
+    "trainSubsets": 79,
+    "unseenSubsets": 4017,
+    "nSeeds": 20,
+    "obsNoiseSd": 0.08,
+    "mobiusSparsityAudit": {
+      "rawLowOrderEnergyFrac": 0.00033,
+      "peeledLowOrderEnergyFrac": 0.50056,
+      "rawTop20EnergyFrac": 0.07479,
+      "peeledTop20EnergyFrac": 0.93147
+    },
+    "trueForgettingLandscape": {
+      "meanTrueFStar": 0.58333,
+      "meanMaxGainOverFull": 18.75556
+    },
+    "models": {
+      "M0_naive_additive": {
+        "unseenMae": 2.47644,
+        "unseenMaeSd": 0.13709,
+        "unseenRmse": 3.41277,
+        "unseenSignAcc": 0.8295,
+        "unseenSpearman": 0.20779,
+        "fStarAbsErr": 0.3625,
+        "kStarAbsErr": 4.35,
+        "retentionRegret": 9.46158,
+        "peakGainCapturedFrac": 0.49473
+      },
+      "M1_naive_pairwise": {
+        "unseenMae": 2.96015,
+        "unseenMaeSd": 0.60666,
+        "unseenRmse": 4.04487,
+        "unseenSignAcc": 0.83201,
+        "unseenSpearman": 0.26716,
+        "fStarAbsErr": 0.37083,
+        "kStarAbsErr": 4.45,
+        "retentionRegret": 9.71209,
+        "peakGainCapturedFrac": 0.48018
+      },
+      "M2_peeled_additive": {
+        "unseenMae": 0.82394,
+        "unseenMaeSd": 0.01227,
+        "unseenRmse": 1.09881,
+        "unseenSignAcc": 0.91501,
+        "unseenSpearman": 0.82094,
+        "fStarAbsErr": 0.04583,
+        "kStarAbsErr": 0.55,
+        "retentionRegret": 2.4827,
+        "peakGainCapturedFrac": 0.86656
+      },
+      "M3_noesis_peeled_hypergraph": {
+        "unseenMae": 0.61745,
+        "unseenMaeSd": 0.0154,
+        "unseenRmse": 0.87811,
+        "unseenSignAcc": 0.92936,
+        "unseenSpearman": 0.89072,
+        "fStarAbsErr": 0.07917,
+        "kStarAbsErr": 0.95,
+        "retentionRegret": 1.07519,
+        "peakGainCapturedFrac": 0.94266
+      }
+    },
+    "exampleCurve": {
+      "seed": 20260200,
+      "trueKStar": 5,
+      "predKStar": 6,
+      "trueFStar": 0.5833,
+      "predFStar": 0.5,
+      "byK": [
+        {
+          "k": 0,
+          "f": 1,
+          "trueGainOverFull": 9.8463,
+          "predGainOverFull": 9.7426
+        },
+        {
+          "k": 1,
+          "f": 0.9167,
+          "trueGainOverFull": 11.1399,
+          "predGainOverFull": 11.0512
+        },
+        {
+          "k": 2,
+          "f": 0.8333,
+          "trueGainOverFull": 13.1444,
+          "predGainOverFull": 13.0443
+        },
+        {
+          "k": 3,
+          "f": 0.75,
+          "trueGainOverFull": 16.5125,
+          "predGainOverFull": 15.0243
+        },
+        {
+          "k": 4,
+          "f": 0.6667,
+          "trueGainOverFull": 17.5732,
+          "predGainOverFull": 16.1718
+        },
+        {
+          "k": 5,
+          "f": 0.5833,
+          "trueGainOverFull": 18.6753,
+          "predGainOverFull": 16.325
+        },
+        {
+          "k": 6,
+          "f": 0.5,
+          "trueGainOverFull": 17.699,
+          "predGainOverFull": 16.5009
+        },
+        {
+          "k": 7,
+          "f": 0.4167,
+          "trueGainOverFull": 16.2638,
+          "predGainOverFull": 15.3324
+        },
+        {
+          "k": 8,
+          "f": 0.3333,
+          "trueGainOverFull": 14.4196,
+          "predGainOverFull": 13.6666
+        },
+        {
+          "k": 9,
+          "f": 0.25,
+          "trueGainOverFull": 11.8371,
+          "predGainOverFull": 11.1972
+        },
+        {
+          "k": 10,
+          "f": 0.1667,
+          "trueGainOverFull": 8.6672,
+          "predGainOverFull": 8.2195
+        },
+        {
+          "k": 11,
+          "f": 0.0833,
+          "trueGainOverFull": 4.9073,
+          "predGainOverFull": 4.5348
+        },
+        {
+          "k": 12,
+          "f": 0,
+          "trueGainOverFull": 0,
+          "predGainOverFull": 0
+        }
+      ]
+    }
+  },
+  "looCounterexample": {
+    "maxFullAndLooDiff": 0,
+    "landscapeA_kStar": 3,
+    "landscapeB_kStar": 1,
+    "landscapeA_maxUtil": 2.5,
+    "landscapeB_maxUtil": 4.5,
+    "looIdenticalYetOptimaDiffer": true
+  },
+  "checks": {
+    "shellPeelingRestoresSparsity": true,
+    "noesisBeatsAllBaselinesOnUnseenMae": true,
+    "noesisHighUnseenSignAndRank": true,
+    "noesisForecastsForgettingPeakAccurately": true,
+    "looNonIdentifiabilityVerified": true,
+    "breakdownRegimeDegradesPairwiseModel": true
+  }
+}

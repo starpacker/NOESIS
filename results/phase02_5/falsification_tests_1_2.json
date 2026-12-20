@@ -1,0 +1,160 @@
+{
+  "experiment": "phase02_5_falsification_tests_1_2",
+  "test1": {
+    "nSkills": 23,
+    "totalPairs": 253,
+    "meanPredicatesPerSkill": 48.43,
+    "rawLexical": {
+      "meanJaccard": 0.2596,
+      "densityGe015": 1,
+      "densityGe020": 0.9921
+    },
+    "structuredPredicates": {
+      "meanJaccard": 0.0522,
+      "densityGt0": 1,
+      "densityGe010": 0.1028,
+      "densityGe015": 0.0079,
+      "densityGe020": 0.004,
+      "maxDegreeAt010": 8,
+      "meanDegreeAt010": 2.26,
+      "top8Pairs": [
+        {
+          "a": "oracle-da-14-1",
+          "b": "oracle-da-14-3",
+          "jaccard": 0.2075
+        },
+        {
+          "a": "oracle-da-14-3",
+          "b": "oracle-da-26-4",
+          "jaccard": 0.1515
+        },
+        {
+          "a": "oracle-da-14-3",
+          "b": "oracle-da-4-6",
+          "jaccard": 0.1481
+        },
+        {
+          "a": "oracle-da-12-4",
+          "b": "oracle-da-4-6",
+          "jaccard": 0.1474
+        },
+        {
+          "a": "oracle-da-19-3",
+          "b": "oracle-da-19-4",
+          "jaccard": 0.1443
+        },
+        {
+          "a": "oracle-da-14-3",
+          "b": "oracle-da-17-3",
+          "jaccard": 0.1408
+        },
+        {
+          "a": "oracle-da-14-1",
+          "b": "oracle-da-26-4",
+          "jaccard": 0.1333
+        },
+        {
+          "a": "oracle-da-14-3",
+          "b": "oracle-da-5-1",
+          "jaccard": 0.1333
+        }
+      ]
+    },
+    "verdict": "SPARSE_RESTORED: structured domain predicates reduce pairwise density below 25% (vs 100% raw lexical)"
+  },
+  "test2": {
+    "phase01AnchoredParams": {
+      "judgeModel": "Vendor3/qwen3.5-plus",
+      "realJudgeSdPass": 0.22055,
+      "realJudgeSdFail": 0.25809,
+      "realJudgeSdPooled": 0.2393,
+      "realJudgeSignalSep": 0.11304
+    },
+    "stressResults": [
+      {
+        "name": "low_noise_oracle_like",
+        "sigma": 0.08,
+        "styleBiasOnHarmful": 0,
+        "nReps": 1,
+        "effObsSd": 0.08,
+        "unseenMae": 0.10605,
+        "fStarAbsErr": 0,
+        "retentionRegret": 0,
+        "peakGainCapturedFrac": 1
+      },
+      {
+        "name": "real_qwen_sd_unbiased_1rep",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 0,
+        "nReps": 1,
+        "effObsSd": 0.2393,
+        "unseenMae": 0.30546,
+        "fStarAbsErr": 0.02604,
+        "retentionRegret": 0.08197,
+        "peakGainCapturedFrac": 0.99504
+      },
+      {
+        "name": "real_qwen_sd_unbiased_4rep",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 0,
+        "nReps": 4,
+        "effObsSd": 0.1197,
+        "unseenMae": 0.15524,
+        "fStarAbsErr": 0,
+        "retentionRegret": 0,
+        "peakGainCapturedFrac": 1
+      },
+      {
+        "name": "real_qwen_sd_moderate_bias_0.35_1rep",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 0.35,
+        "nReps": 1,
+        "effObsSd": 0.2393,
+        "unseenMae": 0.44036,
+        "fStarAbsErr": 0.02604,
+        "retentionRegret": 0.08197,
+        "peakGainCapturedFrac": 0.99504
+      },
+      {
+        "name": "real_qwen_sd_bias_0.90_1rep_sub_cliff",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 0.9,
+        "nReps": 1,
+        "effObsSd": 0.2393,
+        "unseenMae": 0.93447,
+        "fStarAbsErr": 0.03125,
+        "retentionRegret": 0.1935,
+        "peakGainCapturedFrac": 0.98831
+      },
+      {
+        "name": "real_qwen_sd_super_cliff_bias_1.60_1rep_BREAKDOWN",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 1.6,
+        "nReps": 1,
+        "effObsSd": 0.2393,
+        "unseenMae": 1.64622,
+        "fStarAbsErr": 0.04687,
+        "retentionRegret": 0.57094,
+        "peakGainCapturedFrac": 0.96547
+      },
+      {
+        "name": "real_qwen_sd_super_cliff_bias_1.60_plus_Sigma_quarantine",
+        "sigma": 0.2393,
+        "styleBiasOnHarmful": 1.6,
+        "nReps": 1,
+        "sigmaQuarantineHarmful": true,
+        "effObsSd": 0.2393,
+        "unseenMae": 0.3707,
+        "fStarAbsErr": 0.02604,
+        "retentionRegret": 0.08197,
+        "peakGainCapturedFrac": 0.99504
+      }
+    ]
+  },
+  "checks": {
+    "test1StructuredPredicatesRestoreSparsity": true,
+    "test2SurvivesRealJudgeVariance": true,
+    "test2BreaksUnderSuperCliffStyleBias": true,
+    "test2SigmaQuarantineRescuesForecast": true
+  }
+}

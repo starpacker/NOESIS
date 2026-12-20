@@ -1,0 +1,824 @@
+{
+  "experiment": "phase01_closed_loop_ratchet",
+  "baseParams": {
+    "capacity": 40,
+    "steps": 1000,
+    "burnIn": 500,
+    "gGood": 0.6,
+    "gBad": 0.6,
+    "deltaGood": 0,
+    "sigma": 0.5,
+    "rho": 0.6,
+    "eta": 0.85,
+    "piBad": 0.35,
+    "gammaCorrupt": 0.08,
+    "gammaFix": 0
+  },
+  "deltas": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8
+  ],
+  "summary": [
+    {
+      "name": "R1_unpaired_no_invariant",
+      "effectiveSd": 0.5,
+      "predDeltaZero": 1.1079,
+      "obsDeltaZero": 1.1438,
+      "crossingError": 0.03589,
+      "rmseHarmFrac": 0.02185,
+      "minObsUtility": -0.17813,
+      "maxObsHarmFrac": 0.64844
+    },
+    {
+      "name": "R2_counterfactual_paired_n4",
+      "effectiveSd": 0.44721,
+      "predDeltaZero": 1.13519,
+      "obsDeltaZero": 1.16808,
+      "crossingError": 0.0329,
+      "rmseHarmFrac": 0.02432,
+      "minObsUtility": -0.18252,
+      "maxObsHarmFrac": 0.6521
+    },
+    {
+      "name": "R3_counterfactual_plus_invariant_Sigma",
+      "effectiveSd": 0.44721,
+      "predDeltaZero": "Infinity",
+      "obsDeltaZero": "Infinity",
+      "crossingError": 0,
+      "rmseHarmFrac": 0.00224,
+      "minObsUtility": 0.54848,
+      "maxObsHarmFrac": 0.04293
+    },
+    {
+      "name": "R4_breakdown_correlated_judge_shock",
+      "effectiveSd": 0.5,
+      "predDeltaZero": 1.1079,
+      "obsDeltaZero": 1.16401,
+      "crossingError": 0.0561,
+      "rmseHarmFrac": 0.05228,
+      "minObsUtility": -0.29652,
+      "maxObsHarmFrac": 0.7471
+    }
+  ],
+  "checks": {
+    "r1FiniteCrossingAndAccurate": true,
+    "r1RmseWithin004": true,
+    "r2FiniteCrossingAndAccurate": true,
+    "r2PredictsStillCollapsesWithoutSigma": true,
+    "r2RmseWithin004": true,
+    "r3NoCollapseAndHighUtility": true,
+    "r3RmseWithin004": true,
+    "r4BreakdownShowsLargerErrorThanR1": true
+  },
+  "regimes": [
+    {
+      "name": "R1_unpaired_no_invariant",
+      "effectiveSd": 0.5,
+      "predDeltaZero": 1.1079,
+      "obsDeltaZero": 1.1438,
+      "crossingError": 0.03589,
+      "rmseHarmFrac": 0.02185,
+      "minObsUtility": -0.17813,
+      "maxObsHarmFrac": 0.64844,
+      "points": [
+        {
+          "deltaBad": 0,
+          "predHarmFrac": 0.02009,
+          "obsHarmFrac": 0.02204,
+          "seHarmFrac": 0.00323,
+          "predUtility": 0.57589,
+          "obsUtility": 0.57355,
+          "absErrP": 0.00195
+        },
+        {
+          "deltaBad": 0.1,
+          "predHarmFrac": 0.02911,
+          "obsHarmFrac": 0.03046,
+          "seHarmFrac": 0.00334,
+          "predUtility": 0.56507,
+          "obsUtility": 0.56344,
+          "absErrP": 0.00136
+        },
+        {
+          "deltaBad": 0.2,
+          "predHarmFrac": 0.04142,
+          "obsHarmFrac": 0.04424,
+          "seHarmFrac": 0.00366,
+          "predUtility": 0.5503,
+          "obsUtility": 0.54692,
+          "absErrP": 0.00282
+        },
+        {
+          "deltaBad": 0.3,
+          "predHarmFrac": 0.05806,
+          "obsHarmFrac": 0.06514,
+          "seHarmFrac": 0.00656,
+          "predUtility": 0.53032,
+          "obsUtility": 0.52183,
+          "absErrP": 0.00708
+        },
+        {
+          "deltaBad": 0.4,
+          "predHarmFrac": 0.08041,
+          "obsHarmFrac": 0.08851,
+          "seHarmFrac": 0.00616,
+          "predUtility": 0.50351,
+          "obsUtility": 0.49378,
+          "absErrP": 0.0081
+        },
+        {
+          "deltaBad": 0.5,
+          "predHarmFrac": 0.11022,
+          "obsHarmFrac": 0.1091,
+          "seHarmFrac": 0.0063,
+          "predUtility": 0.46773,
+          "obsUtility": 0.46908,
+          "absErrP": 0.00113
+        },
+        {
+          "deltaBad": 0.6,
+          "predHarmFrac": 0.14969,
+          "obsHarmFrac": 0.14975,
+          "seHarmFrac": 0.01103,
+          "predUtility": 0.42037,
+          "obsUtility": 0.4203,
+          "absErrP": 0.00006
+        },
+        {
+          "deltaBad": 0.7,
+          "predHarmFrac": 0.20113,
+          "obsHarmFrac": 0.20151,
+          "seHarmFrac": 0.01143,
+          "predUtility": 0.35864,
+          "obsUtility": 0.35819,
+          "absErrP": 0.00038
+        },
+        {
+          "deltaBad": 0.8,
+          "predHarmFrac": 0.26591,
+          "obsHarmFrac": 0.2688,
+          "seHarmFrac": 0.01745,
+          "predUtility": 0.28091,
+          "obsUtility": 0.27744,
+          "absErrP": 0.00289
+        },
+        {
+          "deltaBad": 0.9,
+          "predHarmFrac": 0.34211,
+          "obsHarmFrac": 0.37701,
+          "seHarmFrac": 0.02444,
+          "predUtility": 0.18947,
+          "obsUtility": 0.14759,
+          "absErrP": 0.0349
+        },
+        {
+          "deltaBad": 1,
+          "predHarmFrac": 0.42211,
+          "obsHarmFrac": 0.44045,
+          "seHarmFrac": 0.02379,
+          "predUtility": 0.09346,
+          "obsUtility": 0.07146,
+          "absErrP": 0.01833
+        },
+        {
+          "deltaBad": 1.1,
+          "predHarmFrac": 0.49483,
+          "obsHarmFrac": 0.49318,
+          "seHarmFrac": 0.02453,
+          "predUtility": 0.0062,
+          "obsUtility": 0.00819,
+          "absErrP": 0.00166
+        },
+        {
+          "deltaBad": 1.2,
+          "predHarmFrac": 0.55275,
+          "obsHarmFrac": 0.50876,
+          "seHarmFrac": 0.02226,
+          "predUtility": -0.0633,
+          "obsUtility": -0.01051,
+          "absErrP": 0.04399
+        },
+        {
+          "deltaBad": 1.3,
+          "predHarmFrac": 0.59495,
+          "obsHarmFrac": 0.54507,
+          "seHarmFrac": 0.02766,
+          "predUtility": -0.11394,
+          "obsUtility": -0.05408,
+          "absErrP": 0.04988
+        },
+        {
+          "deltaBad": 1.4,
+          "predHarmFrac": 0.62421,
+          "obsHarmFrac": 0.62459,
+          "seHarmFrac": 0.02336,
+          "predUtility": -0.14905,
+          "obsUtility": -0.14951,
+          "absErrP": 0.00039
+        },
+        {
+          "deltaBad": 1.5,
+          "predHarmFrac": 0.64391,
+          "obsHarmFrac": 0.62252,
+          "seHarmFrac": 0.02088,
+          "predUtility": -0.17269,
+          "obsUtility": -0.14703,
+          "absErrP": 0.02139
+        },
+        {
+          "deltaBad": 1.6,
+          "predHarmFrac": 0.65688,
+          "obsHarmFrac": 0.64844,
+          "seHarmFrac": 0.02006,
+          "predUtility": -0.18826,
+          "obsUtility": -0.17813,
+          "absErrP": 0.00844
+        },
+        {
+          "deltaBad": 1.7,
+          "predHarmFrac": 0.66523,
+          "obsHarmFrac": 0.62186,
+          "seHarmFrac": 0.02158,
+          "predUtility": -0.19828,
+          "obsUtility": -0.14623,
+          "absErrP": 0.04337
+        },
+        {
+          "deltaBad": 1.8,
+          "predHarmFrac": 0.67047,
+          "obsHarmFrac": 0.64726,
+          "seHarmFrac": 0.02226,
+          "predUtility": -0.20456,
+          "obsUtility": -0.17671,
+          "absErrP": 0.02321
+        }
+      ]
+    },
+    {
+      "name": "R2_counterfactual_paired_n4",
+      "effectiveSd": 0.44721,
+      "predDeltaZero": 1.13519,
+      "obsDeltaZero": 1.16808,
+      "crossingError": 0.0329,
+      "rmseHarmFrac": 0.02432,
+      "minObsUtility": -0.18252,
+      "maxObsHarmFrac": 0.6521,
+      "points": [
+        {
+          "deltaBad": 0,
+          "predHarmFrac": 0.00001,
+          "obsHarmFrac": 0,
+          "seHarmFrac": 0,
+          "predUtility": 0.59999,
+          "obsUtility": 0.6,
+          "absErrP": 0.00001
+        },
+        {
+          "deltaBad": 0.1,
+          "predHarmFrac": 0.00006,
+          "obsHarmFrac": 0,
+          "seHarmFrac": 0,
+          "predUtility": 0.59993,
+          "obsUtility": 0.6,
+          "absErrP": 0.00006
+        },
+        {
+          "deltaBad": 0.2,
+          "predHarmFrac": 0.00027,
+          "obsHarmFrac": 0.00007,
+          "seHarmFrac": 0.00007,
+          "predUtility": 0.59968,
+          "obsUtility": 0.59992,
+          "absErrP": 0.0002
+        },
+        {
+          "deltaBad": 0.3,
+          "predHarmFrac": 0.00102,
+          "obsHarmFrac": 0.00122,
+          "seHarmFrac": 0.00044,
+          "predUtility": 0.59878,
+          "obsUtility": 0.59853,
+          "absErrP": 0.0002
+        },
+        {
+          "deltaBad": 0.4,
+          "predHarmFrac": 0.00328,
+          "obsHarmFrac": 0.00449,
+          "seHarmFrac": 0.00105,
+          "predUtility": 0.59606,
+          "obsUtility": 0.59461,
+          "absErrP": 0.00121
+        },
+        {
+          "deltaBad": 0.5,
+          "predHarmFrac": 0.00905,
+          "obsHarmFrac": 0.00901,
+          "seHarmFrac": 0.00122,
+          "predUtility": 0.58914,
+          "obsUtility": 0.58918,
+          "absErrP": 0.00003
+        },
+        {
+          "deltaBad": 0.6,
+          "predHarmFrac": 0.02185,
+          "obsHarmFrac": 0.02283,
+          "seHarmFrac": 0.00226,
+          "predUtility": 0.57378,
+          "obsUtility": 0.57261,
+          "absErrP": 0.00098
+        },
+        {
+          "deltaBad": 0.7,
+          "predHarmFrac": 0.04759,
+          "obsHarmFrac": 0.05246,
+          "seHarmFrac": 0.00361,
+          "predUtility": 0.54289,
+          "obsUtility": 0.53705,
+          "absErrP": 0.00487
+        },
+        {
+          "deltaBad": 0.8,
+          "predHarmFrac": 0.09615,
+          "obsHarmFrac": 0.09585,
+          "seHarmFrac": 0.00611,
+          "predUtility": 0.48462,
+          "obsUtility": 0.48497,
+          "absErrP": 0.00029
+        },
+        {
+          "deltaBad": 0.9,
+          "predHarmFrac": 0.18269,
+          "obsHarmFrac": 0.16219,
+          "seHarmFrac": 0.01162,
+          "predUtility": 0.38077,
+          "obsUtility": 0.40537,
+          "absErrP": 0.02049
+        },
+        {
+          "deltaBad": 1,
+          "predHarmFrac": 0.31684,
+          "obsHarmFrac": 0.31761,
+          "seHarmFrac": 0.01876,
+          "predUtility": 0.21979,
+          "obsUtility": 0.21887,
+          "absErrP": 0.00077
+        },
+        {
+          "deltaBad": 1.1,
+          "predHarmFrac": 0.46049,
+          "obsHarmFrac": 0.43016,
+          "seHarmFrac": 0.02132,
+          "predUtility": 0.04741,
+          "obsUtility": 0.08381,
+          "absErrP": 0.03033
+        },
+        {
+          "deltaBad": 1.2,
+          "predHarmFrac": 0.55275,
+          "obsHarmFrac": 0.53274,
+          "seHarmFrac": 0.01883,
+          "predUtility": -0.0633,
+          "obsUtility": -0.03929,
+          "absErrP": 0.02001
+        },
+        {
+          "deltaBad": 1.3,
+          "predHarmFrac": 0.59515,
+          "obsHarmFrac": 0.5626,
+          "seHarmFrac": 0.02118,
+          "predUtility": -0.11418,
+          "obsUtility": -0.07512,
+          "absErrP": 0.03255
+        },
+        {
+          "deltaBad": 1.4,
+          "predHarmFrac": 0.61148,
+          "obsHarmFrac": 0.53985,
+          "seHarmFrac": 0.02294,
+          "predUtility": -0.13378,
+          "obsUtility": -0.04783,
+          "absErrP": 0.07163
+        },
+        {
+          "deltaBad": 1.5,
+          "predHarmFrac": 0.61685,
+          "obsHarmFrac": 0.6521,
+          "seHarmFrac": 0.0153,
+          "predUtility": -0.14022,
+          "obsUtility": -0.18252,
+          "absErrP": 0.03525
+        },
+        {
+          "deltaBad": 1.6,
+          "predHarmFrac": 0.61833,
+          "obsHarmFrac": 0.60335,
+          "seHarmFrac": 0.02193,
+          "predUtility": -0.14199,
+          "obsUtility": -0.12402,
+          "absErrP": 0.01498
+        },
+        {
+          "deltaBad": 1.7,
+          "predHarmFrac": 0.61866,
+          "obsHarmFrac": 0.5768,
+          "seHarmFrac": 0.02489,
+          "predUtility": -0.1424,
+          "obsUtility": -0.09216,
+          "absErrP": 0.04186
+        },
+        {
+          "deltaBad": 1.8,
+          "predHarmFrac": 0.61873,
+          "obsHarmFrac": 0.6112,
+          "seHarmFrac": 0.01894,
+          "predUtility": -0.14247,
+          "obsUtility": -0.13343,
+          "absErrP": 0.00753
+        }
+      ]
+    },
+    {
+      "name": "R3_counterfactual_plus_invariant_Sigma",
+      "effectiveSd": 0.44721,
+      "predDeltaZero": "Infinity",
+      "obsDeltaZero": "Infinity",
+      "crossingError": 0,
+      "rmseHarmFrac": 0.00224,
+      "minObsUtility": 0.54848,
+      "maxObsHarmFrac": 0.04293,
+      "points": [
+        {
+          "deltaBad": 0,
+          "predHarmFrac": 0,
+          "obsHarmFrac": 0,
+          "seHarmFrac": 0,
+          "predUtility": 0.6,
+          "obsUtility": 0.6,
+          "absErrP": 0
+        },
+        {
+          "deltaBad": 0.1,
+          "predHarmFrac": 0.00001,
+          "obsHarmFrac": 0,
+          "seHarmFrac": 0,
+          "predUtility": 0.59999,
+          "obsUtility": 0.6,
+          "absErrP": 0.00001
+        },
+        {
+          "deltaBad": 0.2,
+          "predHarmFrac": 0.00006,
+          "obsHarmFrac": 0,
+          "seHarmFrac": 0,
+          "predUtility": 0.59993,
+          "obsUtility": 0.6,
+          "absErrP": 0.00006
+        },
+        {
+          "deltaBad": 0.3,
+          "predHarmFrac": 0.00021,
+          "obsHarmFrac": 0.00024,
+          "seHarmFrac": 0.00024,
+          "predUtility": 0.59974,
+          "obsUtility": 0.59971,
+          "absErrP": 0.00003
+        },
+        {
+          "deltaBad": 0.4,
+          "predHarmFrac": 0.00068,
+          "obsHarmFrac": 0.00043,
+          "seHarmFrac": 0.00022,
+          "predUtility": 0.59918,
+          "obsUtility": 0.59948,
+          "absErrP": 0.00025
+        },
+        {
+          "deltaBad": 0.5,
+          "predHarmFrac": 0.00182,
+          "obsHarmFrac": 0.00245,
+          "seHarmFrac": 0.00065,
+          "predUtility": 0.59781,
+          "obsUtility": 0.59705,
+          "absErrP": 0.00063
+        },
+        {
+          "deltaBad": 0.6,
+          "predHarmFrac": 0.00414,
+          "obsHarmFrac": 0.00377,
+          "seHarmFrac": 0.00073,
+          "predUtility": 0.59503,
+          "obsUtility": 0.59547,
+          "absErrP": 0.00037
+        },
+        {
+          "deltaBad": 0.7,
+          "predHarmFrac": 0.00809,
+          "obsHarmFrac": 0.00801,
+          "seHarmFrac": 0.0013,
+          "predUtility": 0.59029,
+          "obsUtility": 0.59038,
+          "absErrP": 0.00008
+        },
+        {
+          "deltaBad": 0.8,
+          "predHarmFrac": 0.01371,
+          "obsHarmFrac": 0.01157,
+          "seHarmFrac": 0.00155,
+          "predUtility": 0.58355,
+          "obsUtility": 0.58611,
+          "absErrP": 0.00214
+        },
+        {
+          "deltaBad": 0.9,
+          "predHarmFrac": 0.02037,
+          "obsHarmFrac": 0.02295,
+          "seHarmFrac": 0.00328,
+          "predUtility": 0.57556,
+          "obsUtility": 0.57246,
+          "absErrP": 0.00258
+        },
+        {
+          "deltaBad": 1,
+          "predHarmFrac": 0.02687,
+          "obsHarmFrac": 0.02924,
+          "seHarmFrac": 0.00307,
+          "predUtility": 0.56776,
+          "obsUtility": 0.56492,
+          "absErrP": 0.00237
+        },
+        {
+          "deltaBad": 1.1,
+          "predHarmFrac": 0.03202,
+          "obsHarmFrac": 0.03214,
+          "seHarmFrac": 0.00337,
+          "predUtility": 0.56158,
+          "obsUtility": 0.56144,
+          "absErrP": 0.00012
+        },
+        {
+          "deltaBad": 1.2,
+          "predHarmFrac": 0.03531,
+          "obsHarmFrac": 0.03024,
+          "seHarmFrac": 0.00252,
+          "predUtility": 0.55763,
+          "obsUtility": 0.56372,
+          "absErrP": 0.00508
+        },
+        {
+          "deltaBad": 1.3,
+          "predHarmFrac": 0.03701,
+          "obsHarmFrac": 0.03621,
+          "seHarmFrac": 0.00281,
+          "predUtility": 0.55559,
+          "obsUtility": 0.55655,
+          "absErrP": 0.0008
+        },
+        {
+          "deltaBad": 1.4,
+          "predHarmFrac": 0.03772,
+          "obsHarmFrac": 0.0346,
+          "seHarmFrac": 0.0029,
+          "predUtility": 0.55474,
+          "obsUtility": 0.55847,
+          "absErrP": 0.00311
+        },
+        {
+          "deltaBad": 1.5,
+          "predHarmFrac": 0.03796,
+          "obsHarmFrac": 0.03831,
+          "seHarmFrac": 0.00259,
+          "predUtility": 0.55445,
+          "obsUtility": 0.55403,
+          "absErrP": 0.00035
+        },
+        {
+          "deltaBad": 1.6,
+          "predHarmFrac": 0.03803,
+          "obsHarmFrac": 0.04293,
+          "seHarmFrac": 0.00303,
+          "predUtility": 0.55437,
+          "obsUtility": 0.54848,
+          "absErrP": 0.00491
+        },
+        {
+          "deltaBad": 1.7,
+          "predHarmFrac": 0.03804,
+          "obsHarmFrac": 0.04065,
+          "seHarmFrac": 0.00337,
+          "predUtility": 0.55435,
+          "obsUtility": 0.55121,
+          "absErrP": 0.00261
+        },
+        {
+          "deltaBad": 1.8,
+          "predHarmFrac": 0.03804,
+          "obsHarmFrac": 0.04134,
+          "seHarmFrac": 0.00287,
+          "predUtility": 0.55435,
+          "obsUtility": 0.55039,
+          "absErrP": 0.0033
+        }
+      ]
+    },
+    {
+      "name": "R4_breakdown_correlated_judge_shock",
+      "effectiveSd": 0.5,
+      "predDeltaZero": 1.1079,
+      "obsDeltaZero": 1.16401,
+      "crossingError": 0.0561,
+      "rmseHarmFrac": 0.05228,
+      "minObsUtility": -0.29652,
+      "maxObsHarmFrac": 0.7471,
+      "points": [
+        {
+          "deltaBad": 0,
+          "predHarmFrac": 0.02009,
+          "obsHarmFrac": 0.07523,
+          "seHarmFrac": 0.00874,
+          "predUtility": 0.57589,
+          "obsUtility": 0.50972,
+          "absErrP": 0.05514
+        },
+        {
+          "deltaBad": 0.1,
+          "predHarmFrac": 0.02911,
+          "obsHarmFrac": 0.08256,
+          "seHarmFrac": 0.00592,
+          "predUtility": 0.56507,
+          "obsUtility": 0.50092,
+          "absErrP": 0.05346
+        },
+        {
+          "deltaBad": 0.2,
+          "predHarmFrac": 0.04142,
+          "obsHarmFrac": 0.09461,
+          "seHarmFrac": 0.00869,
+          "predUtility": 0.5503,
+          "obsUtility": 0.48646,
+          "absErrP": 0.0532
+        },
+        {
+          "deltaBad": 0.3,
+          "predHarmFrac": 0.05806,
+          "obsHarmFrac": 0.12999,
+          "seHarmFrac": 0.01011,
+          "predUtility": 0.53032,
+          "obsUtility": 0.44401,
+          "absErrP": 0.07193
+        },
+        {
+          "deltaBad": 0.4,
+          "predHarmFrac": 0.08041,
+          "obsHarmFrac": 0.14578,
+          "seHarmFrac": 0.00968,
+          "predUtility": 0.50351,
+          "obsUtility": 0.42507,
+          "absErrP": 0.06537
+        },
+        {
+          "deltaBad": 0.5,
+          "predHarmFrac": 0.11022,
+          "obsHarmFrac": 0.18736,
+          "seHarmFrac": 0.01913,
+          "predUtility": 0.46773,
+          "obsUtility": 0.37516,
+          "absErrP": 0.07714
+        },
+        {
+          "deltaBad": 0.6,
+          "predHarmFrac": 0.14969,
+          "obsHarmFrac": 0.22781,
+          "seHarmFrac": 0.01989,
+          "predUtility": 0.42037,
+          "obsUtility": 0.32663,
+          "absErrP": 0.07811
+        },
+        {
+          "deltaBad": 0.7,
+          "predHarmFrac": 0.20113,
+          "obsHarmFrac": 0.25861,
+          "seHarmFrac": 0.02379,
+          "predUtility": 0.35864,
+          "obsUtility": 0.28966,
+          "absErrP": 0.05748
+        },
+        {
+          "deltaBad": 0.8,
+          "predHarmFrac": 0.26591,
+          "obsHarmFrac": 0.2999,
+          "seHarmFrac": 0.02749,
+          "predUtility": 0.28091,
+          "obsUtility": 0.24012,
+          "absErrP": 0.03399
+        },
+        {
+          "deltaBad": 0.9,
+          "predHarmFrac": 0.34211,
+          "obsHarmFrac": 0.35375,
+          "seHarmFrac": 0.01466,
+          "predUtility": 0.18947,
+          "obsUtility": 0.1755,
+          "absErrP": 0.01164
+        },
+        {
+          "deltaBad": 1,
+          "predHarmFrac": 0.42211,
+          "obsHarmFrac": 0.40572,
+          "seHarmFrac": 0.03157,
+          "predUtility": 0.09346,
+          "obsUtility": 0.11313,
+          "absErrP": 0.01639
+        },
+        {
+          "deltaBad": 1.1,
+          "predHarmFrac": 0.49483,
+          "obsHarmFrac": 0.45636,
+          "seHarmFrac": 0.02365,
+          "predUtility": 0.0062,
+          "obsUtility": 0.05237,
+          "absErrP": 0.03848
+        },
+        {
+          "deltaBad": 1.2,
+          "predHarmFrac": 0.55275,
+          "obsHarmFrac": 0.52454,
+          "seHarmFrac": 0.02512,
+          "predUtility": -0.0633,
+          "obsUtility": -0.02945,
+          "absErrP": 0.02821
+        },
+        {
+          "deltaBad": 1.3,
+          "predHarmFrac": 0.59495,
+          "obsHarmFrac": 0.55242,
+          "seHarmFrac": 0.02103,
+          "predUtility": -0.11394,
+          "obsUtility": -0.0629,
+          "absErrP": 0.04254
+        },
+        {
+          "deltaBad": 1.4,
+          "predHarmFrac": 0.62421,
+          "obsHarmFrac": 0.6506,
+          "seHarmFrac": 0.01861,
+          "predUtility": -0.14905,
+          "obsUtility": -0.18072,
+          "absErrP": 0.02639
+        },
+        {
+          "deltaBad": 1.5,
+          "predHarmFrac": 0.64391,
+          "obsHarmFrac": 0.66031,
+          "seHarmFrac": 0.02238,
+          "predUtility": -0.17269,
+          "obsUtility": -0.19237,
+          "absErrP": 0.0164
+        },
+        {
+          "deltaBad": 1.6,
+          "predHarmFrac": 0.65688,
+          "obsHarmFrac": 0.68924,
+          "seHarmFrac": 0.02187,
+          "predUtility": -0.18826,
+          "obsUtility": -0.22709,
+          "absErrP": 0.03236
+        },
+        {
+          "deltaBad": 1.7,
+          "predHarmFrac": 0.66523,
+          "obsHarmFrac": 0.73498,
+          "seHarmFrac": 0.02594,
+          "predUtility": -0.19828,
+          "obsUtility": -0.28197,
+          "absErrP": 0.06974
+        },
+        {
+          "deltaBad": 1.8,
+          "predHarmFrac": 0.67047,
+          "obsHarmFrac": 0.7471,
+          "seHarmFrac": 0.02406,
+          "predUtility": -0.20456,
+          "obsUtility": -0.29652,
+          "absErrP": 0.07663
+        }
+      ]
+    }
+  ]
+}
