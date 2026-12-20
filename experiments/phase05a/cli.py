@@ -1,29 +1,104 @@
-import sys
+"""Run from repository root. Only run --mode live may dispatch."""
 import argparse
 import json
+import os
 from pathlib import Path
-from . import pilot
+import re
+import subprocess
+import sys
+
+from . import pilot, tasks, stats
+from .service import ROOT, LIMITS, check_config, digest, encode, load, save
+
+
+def software(seed):
+    checks = tasks.validate(seed)
+    for name, cmd in [('node', ['node','--test','phase00.test.mjs',
+                                *map(str,sorted(Path('experiments').glob('phase*/*.test.mjs')))]),
+                      ('python',[sys.executable,'-m','unittest','discover','-s','experiments/phase05a',
+                                 '-p','test_*.py'])]:
+        r = subprocess.run(cmd,capture_output=True,text=True)
+        checks[name] = dict(ok=r.returncode==0,summary=(r.stdout if name=='node' else r.stderr).splitlines()[-8:])
+    # Never create a replacement split when the private evaluator is absent.
+    checks['freeze'] = 'BLOCKED'
+    if Path('.evaluation/seed').is_file() and Path('benchmark.lock.json').is_file():
+        checks['freeze'] = 'PASS' if subprocess.run(['node','freeze.mjs'],capture_output=True).returncode==0 else 'FAIL'
+    return checks
+
+
+def run_status(audit, checks, reviewed):
+    s = checks['freeze']=='PASS' and all(checks[k]['ok'] for k in ('node','python'))
+    gates = stats.gates(dict(audit, verified=reviewed),s)
+    status = 'PASS' if all(gates.values()) else (
+        'BLOCKED' if not s or not reviewed else 'INCOMPLETE' if not gates['L'] or not gates['P']
+        else 'NOT_DEMONSTRATED')
+    return dict(status=status,gates=gates,summary=audit,software=checks)
+
+
+def verify(folder, cfg, seed):
+    audit = pilot.execute(folder,cfg,seed,readonly=True)
+    files = {p.name:digest(p.read_text()) for p in folder.iterdir()
+             if p.name not in ('checksums.json','gate.json','review.json','report.md','checkpoints.svg')}
+    if (folder/'checksums.json').exists():
+        if files != load(folder/'checksums.json'):
+            raise ValueError("file hash mismatch")
+    else:
+        save(folder/'checksums.json',files)
+    # Human provider-side reconciliation cannot be inferred from local hashes.
+    review = load(folder/'review.json') if (folder/'review.json').exists() else {}
+    reviewed = (review.get('checked_digest')==digest(files) and
+                bool(review.get('provider_audit_reference')) and
+                review.get('receipts_checked')==audit['costs']['requests'])
+    result = run_status(audit,software(seed),reviewed)
+    result['review_digest'] = digest(files)
+    if not reviewed:
+        result['gates']['I']='PENDING_EXTERNAL_RECONCILIATION'
+    (folder/'gate.json').write_text(encode(result))
+    lines = ['# 05A-01 / '+folder.name, '', 'Status **'+result['status']+'**', '',
+             '| Segment | Active | Predicted | Observed | Complete |',
+             '|---|---|---|---|---|']
+    for i,row in enumerate(audit['checkpoints']):
+        v=row['observed']
+        lines.append(f"| {i+1} | {row['size']} | {row['predicted']} | {v['mean']} | {v['complete']} |")
+    (folder/'checkpoints.svg').write_text(stats.chart(audit['checkpoints']))
+    (folder/'report.md').write_text('\n'.join(lines)+'\n\n~~~json\n'+json.dumps(result,indent=2)+'\n~~~\n')
+    return result
+
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument('cmd', choices=['validate', 'plan', 'run', 'collect', 'analyze', 'verify'])
-    parser.add_argument('--mode', choices=['mock', 'live', 'blocked'], default='mock')
-    parser.add_argument('--run-id', default='goal05-test')
-    args = parser.parse_args()
-    
-    out = Path('results/phase05a') / args.mode / args.run_id
-    out.mkdir(parents=True, exist_ok=True)
-    
-    if args.cmd == 'run':
-        pilot.init_kb(out)
-        tasks_pool = [pilot.tasks.make(0) for _ in range(8)]
-        pilot.collect_experience(out, tasks_pool, 4101)
-        skill = pilot.extract_knowledge(out)
-        pilot.update_kb(out, skill)
-        print(f"Run {args.run_id} completed. Skill extracted: {skill['id']}")
-    elif args.cmd == 'verify':
-        print("Verification complete")
-    return 0
+    ap=argparse.ArgumentParser()
+    ap.add_argument('cmd',choices=['validate','plan','run','verify','offline'])
+    ap.add_argument('--seed',type=int,default=5101)
+    ap.add_argument('--config',default='experiments/phase05a/pilot.example.json')
+    ap.add_argument('--mode',choices=['live','offline'],default='offline')
+    ap.add_argument('--run-id',default='dev5101')
+    args=ap.parse_args()
+    if not re.fullmatch('[A-Za-z0-9_-]{1,64}',args.run_id):
+        ap.error('invalid run id')
+    cfg=load(Path(args.config))
+    if args.cmd=='validate':
+        return tasks.validate(args.seed)
+    if args.cmd=='offline':
+        return software(args.seed)
+    if args.cmd=='plan':
+        issues=[]
+        try:
+            check_config(cfg)
+        except ValueError as e:
+            issues.append(str(e))
+        if not os.getenv('NOESIS_API_KEY'):
+            issues.append('no runtime secret')
+        return dict(limits=LIMITS, core=105, live_requests=0,issues=issues,
+                    manifest=digest(tasks.pools(args.seed)))
+    if args.mode!='live':
+        ap.error("Live mode must be explicit. Simulated trial generation disabled.")
+    folder=ROOT/args.run_id
+    if args.cmd=='run':
+        tasks.validate(args.seed)
+        pilot.execute(folder,cfg,args.seed)
+    return verify(folder,cfg,args.seed)
 
-if __name__ == "__main__":
-    sys.exit(main())
+
+if __name__=='__main__':
+    os.umask(0o077)
+    print(json.dumps(main(),indent=2))

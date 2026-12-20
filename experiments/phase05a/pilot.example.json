@@ -1,8 +1,8 @@
 {
-    "models": [{"version": "qwen3.6-plus", "family": "qwen", "alias": "qwen3.6"}],
-    "inputMax": 8000,
-    "outputMax": 1000,
-    "timeoutMs": 60000,
-    "cpuMaxMs": 5000,
-    "budget": 5.0
+  "model":"qwen3.6-plus",
+  "served":"qwen3.6-plus",
+  "usd_per_million_input":null,
+  "usd_per_million_output":null,
+  "tariff_evidence":null,
+  "requests":120,"tokens":300000,"usd":5,"seconds":5400
 }

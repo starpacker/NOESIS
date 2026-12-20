@@ -1,0 +1,7 @@
+[
+  {"path":"/v1/models","method":"GET","authenticated":false,"http":503},
+  {"path":"/v1/models","method":"GET","authenticated":false,"http":503,"response_date_utc":"2026-12-20T08:22:09Z","error":"upstream connection timeout"},
+  {"path":"/v1/chat/completions","method":"POST","body":{},"authenticated":false,"http":503,"response_date_utc":"2026-12-20T08:22:25Z","error":"upstream connection timeout"},
+  {"path":"/v1/models","method":"GET","authenticated":false,"http":503,"response_date_utc":"2026-12-20T08:23:26Z","error":"upstream connection timeout"},
+  {"path":"/v1/chat/completions","method":"POST","body":{},"authenticated":false,"http":503,"response_date_utc":"2026-12-20T08:27:12Z","error":"upstream connection timeout"}
+]

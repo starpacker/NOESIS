@@ -1,0 +1,169 @@
+"""Single live campaign. Persist dispatch intent before I/O. No fake provider."""
+import fcntl
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import time
+import urllib.request
+import urllib.error
+
+URL = "https://api.gpugeek.com/v1/chat/completions"
+ROOT = Path("results/phase05a/live")
+LIMITS = dict(requests=120, tokens=300000, usd=5, seconds=5400)
+MAX_OUTPUT = 768
+MAX_INPUT = 1536
+
+
+def encode(obj):
+    return json.dumps(obj, sort_keys=True, separators=(',', ':'), allow_nan=False)
+
+
+def digest(obj):
+    return hashlib.sha256(encode(obj).encode()).hexdigest()
+
+
+def save(path, obj):
+    with path.open('x') as file:
+        file.write(encode(obj))
+        file.flush()
+        os.fsync(file.fileno())
+
+
+def load(path):
+    return json.loads(path.read_text())
+
+
+def check_config(config):
+    for k, v in LIMITS.items():
+        if not 0 < config[k] <= v:
+            raise ValueError("invalid cap " + k)
+    for k in ('usd_per_million_input', 'usd_per_million_output'):
+        if not config.get(k) or not math.isfinite(config[k]) or config[k] <= 0:
+            raise ValueError("Missing audited rate: " + k)
+    if not config.get('tariff_evidence') or not config['served'] or not config['model']:
+        raise ValueError("No version or tariff evidence")
+
+
+def fee(c, i, o):
+    return (i*c['usd_per_million_input'] + o*c['usd_per_million_output']) / 1e6
+
+
+def reserve(c, rows, count, elapsed):
+    total = sum(r['input']+r['output'] for r in rows)
+    money = sum(r['usd'] for r in rows)
+    if (len(rows)+count > c['requests'] or elapsed+60*count > c['seconds']
+            or total+count*(MAX_INPUT+MAX_OUTPUT) > c['tokens']
+            or money+count*fee(c,MAX_INPUT,MAX_OUTPUT) > c['usd']):
+        raise RuntimeError("budget reservation refused")
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def parse(obj, c):
+    if obj.get('model') != c['served'] or not obj.get('id'):
+        raise ValueError('identity or receipt missing')
+    usage = obj['usage']
+    i, o = usage['prompt_tokens'], usage['completion_tokens']
+    cached = (usage.get('prompt_tokens_details') or {}).get('cached_tokens', 0)
+    if (not all(type(x) is int for x in [i,o,cached]) or not 0 < i <= MAX_INPUT
+            or not 0 <= o <= MAX_OUTPUT or not 0 <= cached <= i
+            or usage['total_tokens'] != i+o):
+        raise ValueError('unknown or out of range usage')
+    choice = obj['choices'][0]
+    answer = choice['message'].get('content')
+    if choice['finish_reason'] != 'stop' or not isinstance(answer, str):
+        answer = None
+    return dict(receipt=obj['id'], model=obj['model'], input=i, output=o, cached=cached,
+                usd=fee(c,i,o), finish=choice['finish_reason'], answer=answer)
+
+
+class Campaign:
+    def __init__(self, folder, protocol, readonly=False):
+        self.path, self.protocol, self.readonly = folder, protocol, readonly
+        self.c = protocol['config']
+        check_config(self.c)
+        if not readonly:
+            if not os.getenv('NOESIS_API_KEY'):
+                raise RuntimeError("NOESIS_API_KEY unavailable")
+            ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
+            self.lock = (ROOT/'.lock').open('a')
+            fcntl.flock(self.lock, fcntl.LOCK_EX|fcntl.LOCK_NB)
+            # Fail closed: one campaign across run IDs, including restarts.
+            if not (ROOT/'campaign.json').exists():
+                save(ROOT/'campaign.json', dict(run=folder.name, start=time.time()))
+            meta = load(ROOT/'campaign.json')
+            if meta['run'] != folder.name:
+                raise RuntimeError('another campaign exists')
+            self.start = meta['start']
+            folder.mkdir(exist_ok=True, mode=0o700)
+            if not (folder/'protocol.json').exists():
+                save(folder/'protocol.json', protocol)
+        if load(folder/'protocol.json') != protocol or (folder/'pending').exists():
+            raise RuntimeError("protocol drift or unresolved request, reconcile before continuing")
+        self.history = [json.loads(s) for s in (folder/'attempts.jsonl').read_text().splitlines()] if (
+            folder/'attempts.jsonl').exists() else []
+        self.used = []
+        self.receipts = set()
+
+    def seal(self, name, value):
+        path = self.path / (name + '.json')
+        if not path.exists() and not self.readonly:
+            save(path, value)
+        if load(path) != value:
+            raise ValueError("replay mismatch: " + name)
+
+    def call(self, label, prompt, block=1):
+        if len(prompt.encode())+256 > MAX_INPUT:
+            raise ValueError('prompt exceeds locked limit')
+        payload = dict(model=self.c['model'], temperature=0, max_tokens=MAX_OUTPUT,
+                       messages=[dict(role='user', content=prompt)])
+        index = len(self.used)
+        planned = dict(id=label, mode='live', request=digest(payload),
+                       previous=digest(self.used[-1] if self.used else self.protocol))
+        raw = self.path / f'receipt-{index:03}.json'
+        if index < len(self.history):
+            row = self.history[index]
+            obj = load(raw)
+            if (any(row[k]!=v for k,v in planned.items()) or digest(obj)!=row['response']
+                    or any(row[k]!=v for k,v in parse(obj,self.c).items())):
+                raise ValueError('receipt mismatch')
+        else:
+            if self.readonly:
+                raise RuntimeError('missing attempt')
+            reserve(self.c, self.used, block, time.time()-self.start)
+            pending = self.path/'pending'
+            save(pending, planned)
+            start = time.time_ns()//10**6
+            token = os.environ['NOESIS_API_KEY']
+            req = urllib.request.Request(URL, data=encode(payload).encode(),
+                   headers={'Authorization':'Bearer '+token, 'Content-Type':'application/json'})
+            try:
+                with urllib.request.build_opener(NoRedirect()).open(req, timeout=60) as response:
+                    data = response.read()
+                if token.encode() in data:
+                    raise ValueError("credential in response")
+                obj = json.loads(data)
+            except Exception as exc:
+                save(self.path/'interrupted.json',dict(id=label, status=getattr(exc,'code','unknown'),
+                     startMs=start,endMs=time.time_ns()//10**6,usage=None))
+                raise RuntimeError("unreconciled service failure; no automatic retry") from None
+            save(raw, obj)
+            row = dict(**planned, **parse(obj,self.c), response=digest(obj), startMs=start,
+                       endMs=time.time_ns()//10**6)
+            with (self.path/'attempts.jsonl').open('a') as file:
+                file.write(encode(row)+'\n')
+                file.flush()
+                os.fsync(file.fileno())
+            pending.unlink()
+        if row['receipt'] in self.receipts or row['endMs'] < row['startMs']:
+            raise ValueError('duplicate or invalid receipt')
+        self.receipts.add(row['receipt'])
+        self.used.append(row)
+        if not self.readonly:
+            reserve(self.c,self.used,0,time.time()-self.start)
+        return row['answer']

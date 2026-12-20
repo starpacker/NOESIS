@@ -87,7 +87,7 @@ test('Phase 04 Theorem 8: O(log N) recalibration recovers unseen frontier utilit
 });
 
 test('Phase 04 Experiment A artifact satisfies all Gate 04 criteria (<15% cost, sign-reversal F1, beats ablations)', () => {
-  const data = JSON.parse(fs.readFileSync('/data/yjh/NOESIS/results/phase04/expA_scaling_and_recalibration.json', 'utf8'));
+  const data = JSON.parse(fs.readFileSync('results/phase04/expA_scaling_and_recalibration.json', 'utf8'));
   const checks = data.gate04Checks;
   for (const [k, v] of Object.entries(checks)) {
     assert.equal(v, true, `Exp A Gate 04 check failed: ${k}`);
@@ -101,7 +101,7 @@ test('Phase 04 Experiment A artifact satisfies all Gate 04 criteria (<15% cost, 
 });
 
 test('Phase 04 Experiment B artifact satisfies Gate 04 on real 6-frontier-model imaging-101 LOMO', () => {
-  const data = JSON.parse(fs.readFileSync('/data/yjh/NOESIS/results/phase04/expB_real_imaging101_lomo.json', 'utf8'));
+  const data = JSON.parse(fs.readFileSync('results/phase04/expB_real_imaging101_lomo.json', 'utf8'));
   assert.equal(data.n_models, 6);
   assert.equal(data.n_common_function_modules, 70);
   assert.equal(data.n_common_e2e_tasks, 54);
@@ -111,7 +111,7 @@ test('Phase 04 Experiment B artifact satisfies Gate 04 on real 6-frontier-model 
 });
 
 test('Phase 04 C: unmatched controls cannot identify reversals', () => {
-  const data = JSON.parse(fs.readFileSync('/data/yjh/NOESIS/results/phase04/expC_real_autoskill_cross_model.json', 'utf8'));
+  const data = JSON.parse(fs.readFileSync('results/phase04/expC_real_autoskill_cross_model.json', 'utf8'));
   assert.equal(data.n_pairs, 37);
   assert.notEqual(data.treated_model,data.control_model);
   assert.equal(data.paired_frontier_effect_identifiable,false);

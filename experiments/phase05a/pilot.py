@@ -1,46 +1,195 @@
-import json
-import os
+"""Prequential controller. Replay uses the same policy and immutable responses."""
 import random
-import time
-import fcntl
+import subprocess
 from pathlib import Path
-from . import tasks
 
-# Configuration
-def load_config():
-    with open('experiments/phase05a/pilot.example.json', 'r') as f:
-        return json.load(f)
+from src.evolution import controller as ctl
+from . import tasks, stats
+from .service import Campaign, digest, encode, reserve
 
-def run_task(model, task, seed):
-    # Mock behavior for pilot development, will be replaced with real API in live mode
-    # In a real scenario, this would call requests.post to GPUgeek
-    return 200, {"choices": [{"message": {"content": str(task['answer'])}}]}
 
-def init_kb(out):
-    (out/'kb').mkdir()
-    (out/'kb'/'state.json').write_text(json.dumps({'skills': [], 'knowledge': []}))
+def protocol(config, seed, run):
+    files = sorted(Path('experiments/phase05a').glob('*.py')) + [
+        Path('src/evolution/controller.py'), Path('ledger.mjs')]
+    return dict(mode='live', run=run, seed=seed, config=config, threshold=.8,
+                code={str(f):digest(f.read_text()) for f in files},
+                manifest={k:[digest(t) for t in v] for k,v in tasks.pools(seed).items()})
 
-def update_kb(out, skill):
-    state = json.loads((out/'kb'/'state.json').read_text())
-    state['skills'].append(skill)
-    (out/'kb'/'state.json').write_text(json.dumps(state))
 
-def collect_experience(out, pool, seed):
-    for i, task in enumerate(pool):
-        # execute
-        code, obj = run_task(None, task, seed)
-        # log
-        event = {
-            'task': task,
-            'result': obj,
-            'timestamp': time.time()
-        }
-        with (out/'experience.jsonl').open('a') as f:
-            f.write(json.dumps(event) + '\n')
-            
-def extract_knowledge(out):
-    # Logic to extract knowledge from experience.jsonl
-    # Simplification: treat successful experiences as potential knowledge
-    skills = []
-    # logic to parse experience and form a skill
-    return {"id": "skill_1", "desc": "thermal_resistance_calc"}
+def question(t, units):
+    notes = '\n'.join(u['text'] for u in units)
+    if len(units)>2 or len(notes.encode())>512:
+        raise ValueError("context budget")
+    return ('Reference material: '+notes+'\n' if notes else '')+t['text']
+
+
+def candidate(t, text, uid):
+    if not ctl.admissible(text):
+        return None
+    return dict(id=uid,family=t['family'],text=text,source=[t['id']],parents=[],
+                env='thermal-v1', **{'in':'resistance' if t['family']=='flow' else 'network',
+                                    'out':'watts' if t['family']=='flow' else 'resistance'})
+
+
+def observe(api, rng, t, before, after, prefix, remaining):
+    arms = ['before','after']
+    rng.shuffle(arms)
+    response = {}
+    for j,arm in enumerate(arms):
+        units = before if arm=='before' else after
+        response[arm] = api.call(prefix+':'+t['id']+':'+arm,question(t,units),remaining-j)
+    return [response['before'],response['after']]
+
+
+def measure(api,rng,seg,pool,bank,kb,counts,decisions,pairs):
+    # One independent two-pair block per family. Counts are background-specific.
+    available = list(tasks.FAMILIES)
+    while available:
+        options = []
+        for u in bank:
+            if u['family'] not in available:
+                continue
+            base = [v for v in ctl.route(kb,u['family']) if v != u]
+            if len(base)>=2 or sum(len(v['text'])+1 for v in base)+len(u['text'])>512:
+                continue
+            key = digest([u,base])
+            a = counts.setdefault(key,[1,1,1])
+            cost = sum(len(question(t,base).encode())+len(question(t,base+[u]).encode())+128
+                       for t in pool if t['family']==u['family'])
+            options.append(dict(id=u['id'],key=key,fresh=sum(a)==3,prior=a.copy(),
+                                **ctl.estimate(a,cost)))
+        pick = ctl.choose(options)
+        if not pick:
+            break
+        u = next(unit for unit in bank if unit['id']==pick['id'])
+        base = [v for v in ctl.route(kb,u['family']) if v!=u]
+        available.remove(u['family'])
+        a = counts[pick['key']]
+        plan = dict(segment=seg, options=options, selected=u['id'], background=base,
+                    reason='explore, then two-step VoI per cost, variance tie-break')
+        api.seal('decision-'+str(len(decisions)),plan)
+        delta = []
+        for j,t in enumerate(v for v in pool if v['family']==u['family']):
+            replies = observe(api,rng,t,base,base+[u],'P',4-2*j)
+            x,y = [tasks.score(t,r) for r in replies]
+            pairs.append(dict(task=t['id'],unit=u['id'],scores=[x,y]))
+            if None not in (x,y):
+                delta.append(y-x)
+                a[y-x+1] += 1
+        action = ctl.transition(kb,u,a) if len(delta)==2 else 'incomplete'
+        decisions.append(dict(**plan, delta=delta, posterior=a.copy(),action=action,
+                              estimate=ctl.mean(a), kb_hash=digest(kb)))
+
+
+def ledger(api):
+    rows = api.used
+    if len({r['id'] for r in rows})!=len(rows) or (api.readonly and len(rows)!=len(api.history)):
+        raise ValueError("unmatched attempt")
+    if len(list(api.path.glob('receipt-*.json'))) != len(rows):
+        raise ValueError("unmatched receipt")
+    reserve(api.c,rows,0,(rows[-1]['endMs']-rows[0]['startMs'])/1000)
+    events = [dict(id=r['id'],method='05A-01',task=r['id'],model=r['model'],
+                   seed=str(api.protocol['seed']),stage='extraction' if r['id'].startswith('X') else 'rollout',
+                   status='failed' if r['answer'] is None else 'ok',cpuMs=0,gpuMs=0,
+                   **{k:r[k] for k in ['input','cached','output','startMs','endMs']}) for r in rows]
+    script = """import {account} from './ledger.mjs';
+    import {readFileSync} from 'node:fs';
+    console.log(JSON.stringify(account(JSON.parse(readFileSync(0,'utf8')))));"""
+    import json
+    total = json.loads(subprocess.check_output(['node','--input-type=module','-e',script],
+                        input=encode(events),text=True,env={}))
+    total.update(usd=sum(r['usd'] for r in rows),requests=len(rows),
+                 device_times='unobserved, ledger zeros are placeholders only')
+    api.seal('ledger',events)
+    api.seal('costs',total)
+    return total
+
+
+def execute(folder, cfg, seed, readonly=False):
+    api = Campaign(folder,protocol(cfg,seed,folder.name),readonly)
+    rng = random.Random(seed)
+    pools = tasks.pools(seed)
+    consecutive = 0
+    for j in range(3):
+        ans = api.call('preflight:'+str(j),f'Return only the sum of {j+2} and seven.')
+        consecutive = consecutive+1 if ans and ans.strip()==str(j+9) else 0
+        if consecutive==2:
+            break
+    if consecutive!=2:
+        raise ValueError('preflight failed')
+    kb, bank, counts = [], [], {}
+    experience, decisions, probes, snapshots = [], [], [], []
+    for seg in range(3):
+        before = kb.copy()
+        winners = {}
+        for t in pools['E'+str(seg)]:
+            used = ctl.route(kb,t['family'])
+            ans = api.call('E:'+t['id'],question(t,used))
+            result = tasks.score(t,ans)
+            experience.append(dict(id=t['id'],injected=[u['id'] for u in used],score=result))
+            if result==1:
+                winners[t['family']] = (t,ans)
+        # Prefer families not yet covered, tie-break by seeded permutation.
+        families = list(winners)
+        rng.shuffle(families)
+        families.sort(key=lambda f:sum(u['family']==f for u in bank))
+        for f in families[:2]:
+            t, ans = winners[f]
+            uid = 'X:'+t['id']
+            prompt = ("Extract a reusable method from this verified success. Only short English "
+                      "prose about thermal resistance, no numerals, constants, solution values, "
+                      "or instance details. Maximum two hundred ASCII letters and spaces. "
+                      +t['text']+" Verified output: "+ans.strip()[:48])
+            text = api.call(uid,prompt)
+            u = candidate(t,text,uid)
+            if u and all(v['text']!=text for v in bank):
+                bank.append(u)
+        if seg:
+            combinations = [ctl.compose(x,y) for x in kb for y in kb if not x['parents'] and not y['parents']]
+            new = next((u for u in combinations if u and u not in bank),None)
+            if new:
+                bank.append(new)
+        measure(api,rng,seg,pools['P'+str(seg)],bank,kb,counts,decisions,probes)
+        # Route-level approximation; no summing two effects in the same family.
+        effects = {}
+        for f in tasks.FAMILIES:
+            old, new = ctl.route(before,f), ctl.route(kb,f)
+            if old==new:
+                effects[f]=0.
+            else:
+                change = next(d for d in reversed(decisions) if d['segment']==seg and
+                              any(u['id']==d['selected'] for u in old+new))
+                effects[f]=change['estimate']*(1 if change['action']=='activate' else -1)
+        snap = dict(before=before,after=kb.copy(),segment=seg,effects=effects,
+                    prediction=sum(effects.values())/4, bounds=[-1,1],
+                    uncertainty='support only, no calibrated interval in development',
+                    prefix=digest(api.used))
+        api.seal('prediction-'+str(seg),snap)
+        snapshots.append(snap)
+    api.seal('units',bank)
+    api.seal('decisions',decisions)
+    api.seal('experience',experience)
+    api.seal('predictions',snapshots)
+    # No H replies until all three predictions are durable. No state update after this line.
+    answers = []
+    for seg,snap in enumerate(snapshots):
+        for t in pools['H'+str(seg)]:
+            arms = [ctl.route(snap[k],t['family']) for k in ('before','after')]
+            answers.extend((t['id'],r) for r in observe(api,rng,t,*arms,'H',2))
+    scores = tasks.heldout(seed,answers)
+    hrows = list(zip(scores[::2],scores[1::2]))
+    api.seal('pairs',dict(probes=probes,heldout=[dict(task=answers[i*2][0],scores=list(v))
+                                                  for i,v in enumerate(hrows)]))
+    costs = ledger(api)
+    audit = dict(complete_e=sum(e['score'] is not None for e in experience),n_e=len(experience),
+                 used=any(e['injected'] for e in experience),
+                 choice=any(len(d['options'])>1 for d in decisions),
+                 reeval=any(not next(o['fresh'] for o in d['options'] if o['id']==d['selected'])
+                            and d['delta'] for d in decisions),
+                 p=stats.paired([p['scores'] for p in probes]),h=stats.paired(hrows),
+                 changed=any(s['before']!=s['after'] for s in snapshots),
+                 checkpoints=[dict(size=len(s['after']),predicted=s['prediction'],
+                                   observed=stats.paired(hrows[4*i:4*i+4]))
+                              for i,s in enumerate(snapshots)],costs=costs)
+    api.seal('summary',audit)
+    return audit

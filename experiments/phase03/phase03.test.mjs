@@ -11,7 +11,7 @@ import {
   buildHypergraphProbeSchedule,
 } from '../../src/measurement/index.mjs';
 
-const ROOT = '/data/yjh/NOESIS';
+const ROOT = process.cwd();
 const RES_A = path.join(ROOT, 'results/phase03/complexity_and_pareto.json');
 const RES_B = path.join(ROOT, 'results/phase03/real_hypergraph_and_val_recovery.json');
 const RES_C = path.join(ROOT, 'results/phase03/breakdown_and_bias_stress.json');

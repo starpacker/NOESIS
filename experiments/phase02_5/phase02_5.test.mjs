@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = '/data/yjh/NOESIS';
+const ROOT = process.cwd();
 const RES_12 = path.join(ROOT, 'results/phase02_5/falsification_tests_1_2.json');
 const RES_3 = path.join(ROOT, 'results/phase02_5/falsification_test_3_cross_model.json');
 
