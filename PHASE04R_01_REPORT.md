@@ -1,22 +1,16 @@
-# Phase 04R-01: Mock Infrastructure Verification Report
+# Phase 04R-01｜离线基础设施验收更正
 
-## 1. Executive Summary
-Phase 04R-01 aimed to establish a rigorous, repeatable infrastructure for measuring knowledge formation and utility in the NOESIS ecosystem. We successfully implemented the **04R protocol**, featuring paired-sample designs, strict budget accounting, and automated safety/stochastic verification.
+2026-12-20 · **软件 G0 历史报告为 PASS，真实 G1–G5 均 BLOCKED。测量门未通过。**
 
-## 2. Methodology & Infrastructure
-- **Protocol**: 04R-01 adopts a rigorous budget-locked protocol, ensuring replayability and strict verification of artifact integrity (gate-based gating).
-- **Environment**: Developed using a Python 3.10-based orchestration suite.
-- **Verification**: Conducted full mock-run cycles, passing all G0-G5 gate constraints under the 04R measurement framework.
+[旧报告](https://github.com/starpacker/NOESIS/blob/16c420aea913200d5c265cae73d4e45aa97e529c/PHASE04R_01_REPORT.md) 的“全部通过”措辞撤回。这里依据旧报告与 [CLI 判定逻辑](experiments/phase04r/cli.py) 核对状态，未重新运行 G0。原报告中的 360 和 342 同时是协议计划块数和验收下限，不能用作真实完成数。
 
-## 3. Findings
-- **Consistency**: The refined scheduling logic ensures balanced subset coverage, maintaining consistency across public/private skill domains (10/10 per generator).
-- **Integrity**: The infrastructure supports zero-drift replay verification. All artifacts (ledger, costs, effects) are byte-for-byte reproducible upon CLI re-validation.
-- **Diagnostics**: The 04R framework accurately identified the "mock-blocked" state under existing resource constraints (API keys, live endpoints), confirming the safety logic.
+| 检查 | 可支持的结论 | 仍须提交 |
+|---|---|---|
+| G0 | 旧报告记录离线验证与回归通过 | 对应版本、测试输出、冻结校验、离线分歧计数 |
+| G1–G2 | 未提供合格 live 批次 | 模型身份、锁定清单、实际调用、完整块及缺失表 |
+| G3–G4 | 量程、知识效用与功效未实测验收 | 分层 B、配对转换、区间、缺失界与功效分析 |
+| G5 | 实测全成本未经核对 | 尝试与账本对账、预算、只读重放记录 |
 
-## 4. Gate Status
-- **G0 (Software)**: **PASS**. Zero disagreements, full regressions and freeze validated.
-- **G1-G5 (Live Pilot)**: **BLOCKED** (by design). Mock diagnostics confirmed structural stability and statistical power metrics (360 scheduled, 342 complete).
+继续执行 [04R-01](GOAL_04R_01.md) 时，先审查 G4 的直接条件只检查已调度与未知成本、G5 的直接条件依赖 withinAll。应把统计恒等式、分母、缺失、调度对账与重放成功纳入最终封存判定，不能单凭生成 gate.json 宣称通过。另核对负载控制的字符长度与实际 token，预检失败和重试必须计费。
 
-## 5. Next Steps
-- Transition to 04R-02: Authorized deployment preparation.
-- Execute formal live-run verification upon infrastructure approval.
+[04.5 演示](PHASE04_5.md) 不属于该批次。即使 G0–G5 均通过，下一步也仅为 04R-02。05A 的独立启动依据见 [roadmap](roadmap.md)。
