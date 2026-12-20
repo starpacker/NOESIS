@@ -112,7 +112,8 @@ def ledger(api):
     import json
     total = json.loads(subprocess.check_output(['node','--input-type=module','-e',script],
                         input=encode(events),text=True,env={}))
-    total.update(usd_upper_bound=sum(r['usd'] for r in rows),requests=len(rows),
+    usd = None if api.c.get('accounting') == 'tokens' else sum(r['usd'] for r in rows)
+    total.update(usd_upper_bound=usd,requests=len(rows),
                  reasoning=sum(r['reasoning'] for r in rows),
                  device_times='unobserved, ledger zeros are placeholders only')
     api.seal('ledger',events)

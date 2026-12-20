@@ -27,11 +27,11 @@ def prior(now):
                 tokens=None, usd=None, evidence=digest(records))
 
 
-def require_budget(now):
+def require_budget(now, tokens_only=False):
     history = prior(now)
     if history['expired']:
         raise RuntimeError('cross-run collection window exhausted')
-    if history['tokens'] is None or history['usd'] is None:
+    if history['tokens'] is None or (not tokens_only and history['usd'] is None):
         raise RuntimeError('unreconciled historical diagnostics')
 
 
@@ -55,9 +55,16 @@ def load(path):
 
 
 def check_config(config):
+    tokens_only = config.get('accounting') == 'tokens'
     for k, v in LIMITS.items():
+        if tokens_only and k == 'usd':
+            continue
         if not 0 < config[k] <= v:
             raise ValueError("invalid cap " + k)
+    if tokens_only:
+        if config['usd'] is not None or not config['model'] or not config['served']:
+            raise ValueError('invalid token accounting configuration')
+        return
     for k in ('usd_per_million_input', 'usd_per_million_output'):
         if not config.get(k) or not math.isfinite(config[k]) or config[k] <= 0:
             raise ValueError("Missing audited rate: " + k)
@@ -66,15 +73,17 @@ def check_config(config):
 
 
 def fee(c, i, o):
+    if c.get('accounting') == 'tokens':
+        return None
     return (i*c['usd_per_million_input'] + o*c['usd_per_million_output']) / 1e6
 
 
 def reserve(c, rows, count, elapsed):
     total = sum(r['input']+r['output'] for r in rows)
-    money = sum(r['usd'] for r in rows)
+    priced = c.get('accounting') != 'tokens'
     if (len(rows)+count > c['requests'] or elapsed+60*count > c['seconds']
             or total+count*(MAX_INPUT+MAX_OUTPUT) > c['tokens']
-            or money+count*fee(c,MAX_INPUT,MAX_OUTPUT) > c['usd']):
+            or (priced and sum(r['usd'] for r in rows)+count*fee(c,MAX_INPUT,MAX_OUTPUT) > c['usd'])):
         raise RuntimeError("budget reservation refused")
 
 
@@ -110,7 +119,7 @@ class Campaign:
         self.c = protocol['config']
         check_config(self.c)
         if not readonly:
-            require_budget(time.time())
+            require_budget(time.time(), self.c.get('accounting') == 'tokens')
             if not os.getenv('NOESIS_API_KEY'):
                 raise RuntimeError("NOESIS_API_KEY unavailable")
             ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)

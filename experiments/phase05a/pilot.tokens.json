@@ -1,0 +1,9 @@
+{
+  "accounting": "tokens",
+  "model": "qwen3.6-plus",
+  "served": "qwen3.6-plus",
+  "requests": 120,
+  "tokens": 300000,
+  "seconds": 5400,
+  "usd": null
+}

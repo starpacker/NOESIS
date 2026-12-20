@@ -6,6 +6,13 @@ from src.evolution import controller
 
 class Audit(unittest.TestCase):
 	def test_elapsed(self):
+		from pathlib import Path
+		cfg = service.load(Path('experiments/phase05a/pilot.tokens.json'))
+		service.check_config(cfg)
+		self.assertIsNone(service.fee(cfg,10,20))
+		service.reserve(cfg,[dict(input=10,output=20,usd=None)],1,0)
+		with self.assertRaises(RuntimeError):
+			service.reserve(cfg,[dict(input=299999,output=1,usd=None)],1,0)
 		now = datetime.fromisoformat('2026-12-20T10:02:00+00:00').timestamp()
 		history = service.prior(now)
 		self.assertEqual(history['requests'], 5)

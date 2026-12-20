@@ -98,9 +98,12 @@ def main():
         history = prior(time.time())
         if history['expired']:
             issues.append('cross-run collection window exhausted')
-        if history['usd'] is None:
-            issues.append('diagnostic usage not reconciled')
-        return dict(limits=LIMITS, core=105, prior=history,issues=issues,
+        accounting = cfg.get('accounting','usd')
+        if history['tokens'] is None:
+            issues.append('diagnostic token usage unknown')
+        if accounting!='tokens' and history['usd'] is None:
+            issues.append('diagnostic cost unknown')
+        return dict(limits={k:cfg[k] for k in LIMITS}, accounting=accounting, core=105, prior=history,issues=issues,
                     manifest=digest(tasks.pools(args.seed)))
     if args.mode!='live':
         ap.error("Live mode must be explicit. Simulated trial generation disabled.")
