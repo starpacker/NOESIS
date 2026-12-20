@@ -1,0 +1,17 @@
+{
+  "protocol": "PHASE04_5",
+  "endpoint": "https://api.gpugeek.com/v1/chat/completions",
+  "live": true,
+  "inputMax": 4096,
+  "outputMax": 512,
+  "timeoutMs": 30000,
+  "cpuMaxMs": 10000,
+  "excludedFamilies": ["o1", "r1"],
+  "models": [
+    {"version": "qwen3.6-plus", "alias": "qwen3.6-plus", "family": "qwen", "context": 32768, "seed": true},
+    {"version": "GLM-5.3", "alias": "GLM-5.3", "family": "glm", "context": 32768, "seed": true},
+    {"version": "Claude-5-opus", "alias": "Claude-5-opus", "family": "claude", "context": 32768, "seed": true}
+  ],
+  "microUSDperToken": [2, 1, 10],
+  "caps": {"requests": 1600, "tokens": 1000000, "rollouts": 1600, "cpuMs": 10000000, "wallMs": 1000000}
+}
