@@ -15,6 +15,17 @@ ROOT = Path("results/phase05a/live")
 LIMITS = dict(requests=120, tokens=300000, usd=5, seconds=5400)
 MAX_OUTPUT = 768
 MAX_INPUT = 1536
+RETRYABLE = {404, 429, 500, 502, 503, 504}
+
+
+def amended(c):
+    return c.get('window') == 'owner-2h-v1' and c.get('accounting') == 'tokens'
+
+
+def carry(c):
+    if not amended(c):
+        return 0
+    return prior(time.time())['requests']
 
 
 def prior(now):
@@ -57,6 +68,8 @@ def load(path):
 def check_config(config):
     tokens_only = config.get('accounting') == 'tokens'
     for k, v in LIMITS.items():
+        if amended(config) and k == 'seconds':
+            v = 7200
         if tokens_only and k == 'usd':
             continue
         if not 0 < config[k] <= v:
@@ -78,10 +91,11 @@ def fee(c, i, o):
     return (i*c['usd_per_million_input'] + o*c['usd_per_million_output']) / 1e6
 
 
-def reserve(c, rows, count, elapsed):
-    total = sum(r['input']+r['output'] for r in rows)
+def reserve(c, rows, count, elapsed, failures=0):
+    held = carry(c)+failures
+    total = sum(r['input']+r['output'] for r in rows)+held*(MAX_INPUT+MAX_OUTPUT)
     priced = c.get('accounting') != 'tokens'
-    if (len(rows)+count > c['requests'] or elapsed+60*count > c['seconds']
+    if (held+len(rows)+count > c['requests'] or elapsed+60*count > c['seconds']
             or total+count*(MAX_INPUT+MAX_OUTPUT) > c['tokens']
             or (priced and sum(r['usd'] for r in rows)+count*fee(c,MAX_INPUT,MAX_OUTPUT) > c['usd'])):
         raise RuntimeError("budget reservation refused")
@@ -119,7 +133,8 @@ class Campaign:
         self.c = protocol['config']
         check_config(self.c)
         if not readonly:
-            require_budget(time.time(), self.c.get('accounting') == 'tokens')
+            if not amended(self.c):
+                require_budget(time.time(), self.c.get('accounting') == 'tokens')
             if not os.getenv('NOESIS_API_KEY'):
                 raise RuntimeError("NOESIS_API_KEY unavailable")
             ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
@@ -141,6 +156,7 @@ class Campaign:
             folder/'attempts.jsonl').exists() else []
         self.used = []
         self.receipts = set()
+        self.failures = []
 
     def seal(self, name, value):
         path = self.path / (name + '.json')
@@ -159,6 +175,14 @@ class Campaign:
                    retry_parent=None, request=digest(payload),
                        previous=digest(self.used[-1] if self.used else self.protocol))
         raw = self.path / f'receipt-{index:03}.json'
+        failed = self.path / f'failed-{index:03}.json'
+        if failed.exists():
+            error = load(failed)
+            if (not amended(self.c) or error['attempt'] != planned or error['http'] not in RETRYABLE
+                    or error['endMs'] < error['startMs'] or carry(self.c)+len(self.failures)>=15):
+                raise RuntimeError('invalid retry history')
+            self.failures.append(error)
+            planned.update(id=label+':retry1',retry_parent=label,previous=digest(error))
         if index < len(self.history):
             row = self.history[index]
             obj = load(raw)
@@ -168,7 +192,7 @@ class Campaign:
         else:
             if self.readonly:
                 raise RuntimeError('missing attempt')
-            reserve(self.c, self.used, block, time.time()-self.start)
+            reserve(self.c, self.used, block, time.time()-self.start,len(self.failures))
             pending = self.path/'pending'
             save(pending, planned)
             start = time.time_ns()//10**6
@@ -183,6 +207,14 @@ class Campaign:
                     raise ValueError("credential in response")
                 obj = json.loads(data)
             except Exception as exc:
+                if (amended(self.c) and isinstance(exc,urllib.error.HTTPError) and exc.code in RETRYABLE
+                        and not failed.exists() and carry(self.c)+len(self.failures)<15):
+                    save(failed,dict(attempt=planned,http=exc.code,startMs=start,
+                                     endMs=time.time_ns()//10**6,usage=None))
+                    exc.close()
+                    pending.unlink()
+                    time.sleep(2)
+                    return self.call(label,prompt,block)
                 save(self.path/'interrupted.json',dict(id=label, status=getattr(exc,'code','unknown'),
                      startMs=start,endMs=time.time_ns()//10**6,usage=None))
                 raise RuntimeError("unreconciled service failure; no automatic retry") from None
@@ -201,5 +233,5 @@ class Campaign:
         self.receipts.add(row['receipt'])
         self.used.append(row)
         if not self.readonly:
-            reserve(self.c,self.used,0,time.time()-self.start)
+            reserve(self.c,self.used,0,time.time()-self.start,len(self.failures))
         return row['answer']

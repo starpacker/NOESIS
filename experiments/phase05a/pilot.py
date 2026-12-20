@@ -7,7 +7,7 @@ from pathlib import Path
 
 from src.evolution import controller as ctl
 from . import tasks, stats
-from .service import Campaign, digest, encode, reserve
+from .service import Campaign, digest, encode, reserve, carry, MAX_INPUT, MAX_OUTPUT
 
 
 def protocol(config, seed, run):
@@ -101,7 +101,9 @@ def ledger(api):
         raise ValueError("unmatched attempt")
     if len(list(api.path.glob('receipt-*.json'))) != len(rows):
         raise ValueError("unmatched receipt")
-    reserve(api.c,rows,0,(rows[-1]['endMs']-rows[0]['startMs'])/1000)
+    if len(list(api.path.glob('failed-*.json'))) != len(api.failures):
+        raise ValueError('unmatched failure')
+    reserve(api.c,rows,0,(rows[-1]['endMs']-rows[0]['startMs'])/1000,len(api.failures))
     events = [dict(id=r['id'],method='05A-01',task=r['id'],model=r['model'],
                    seed=str(api.protocol['seed']),stage='extraction' if r['id'].startswith('X') else 'rollout',
                    status='failed' if r['answer'] is None else 'ok',cpuMs=0,gpuMs=0,
@@ -113,7 +115,9 @@ def ledger(api):
     total = json.loads(subprocess.check_output(['node','--input-type=module','-e',script],
                         input=encode(events),text=True,env={}))
     usd = None if api.c.get('accounting') == 'tokens' else sum(r['usd'] for r in rows)
-    total.update(usd_upper_bound=usd,requests=len(rows),
+    held = carry(api.c)+len(api.failures)
+    total.update(usd_upper_bound=usd,requests=len(rows)+held,unknown_usage_requests=held,
+                 reserved_tokens=held*(MAX_INPUT+MAX_OUTPUT),
                  reasoning=sum(r['reasoning'] for r in rows),
                  device_times='unobserved, ledger zeros are placeholders only')
     api.seal('ledger',events)

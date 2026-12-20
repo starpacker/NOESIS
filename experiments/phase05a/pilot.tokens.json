@@ -4,6 +4,7 @@
   "served": "qwen3.6-plus",
   "requests": 120,
   "tokens": 300000,
-  "seconds": 5400,
+  "seconds": 7200,
+  "window": "owner-2h-v1",
   "usd": null
 }

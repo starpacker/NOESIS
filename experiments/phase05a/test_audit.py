@@ -9,6 +9,14 @@ class Audit(unittest.TestCase):
 		from pathlib import Path
 		cfg = service.load(Path('experiments/phase05a/pilot.tokens.json'))
 		service.check_config(cfg)
+		self.assertEqual(cfg['seconds'],7200)
+		self.assertTrue({404,503} <= service.RETRYABLE)
+		self.assertFalse({401,403} & service.RETRYABLE)
+		service.reserve(cfg,[],105,0,10)
+		with self.assertRaises(RuntimeError):
+			service.reserve(cfg,[],105,0,11)
+		with self.assertRaises(RuntimeError):
+			service.reserve(cfg,[],1,7141)
 		self.assertIsNone(service.fee(cfg,10,20))
 		service.reserve(cfg,[dict(input=10,output=20,usd=None)],1,0)
 		with self.assertRaises(RuntimeError):

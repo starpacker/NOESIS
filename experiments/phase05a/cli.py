@@ -8,7 +8,7 @@ import subprocess
 import sys
 import time
 
-from . import pilot, tasks, stats
+from . import pilot, tasks, stats, service
 from .service import ROOT, LIMITS, check_config, digest, encode, load, save, prior
 
 
@@ -96,14 +96,15 @@ def main():
         if not os.getenv('NOESIS_API_KEY'):
             issues.append('no runtime secret')
         history = prior(time.time())
-        if history['expired']:
+        if history['expired'] and not service.amended(cfg):
             issues.append('cross-run collection window exhausted')
         accounting = cfg.get('accounting','usd')
-        if history['tokens'] is None:
+        if history['tokens'] is None and not service.amended(cfg):
             issues.append('diagnostic token usage unknown')
         if accounting!='tokens' and history['usd'] is None:
             issues.append('diagnostic cost unknown')
         return dict(limits={k:cfg[k] for k in LIMITS}, accounting=accounting, core=105, prior=history,issues=issues,
+                reserved_tokens=service.carry(cfg)*(service.MAX_INPUT+service.MAX_OUTPUT),
                     manifest=digest(tasks.pools(args.seed)))
     if args.mode!='live':
         ap.error("Live mode must be explicit. Simulated trial generation disabled.")

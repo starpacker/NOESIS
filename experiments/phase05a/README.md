@@ -1,5 +1,7 @@
 # NOESIS 05A-01 | Live-only development trial
 
+Latest amendment (supersedes the earlier time and retry rules only for `pilot.tokens.json`): one 7200-second campaign, persisted across resumes. HTTP 404/429/500/502/503/504 may retry once after two seconds. Five prior diagnostics count toward 120 requests and the 15 diagnostic/retry allowance. Reserve 2304 tokens per unmetered attempt, not an actual usage claim. Reconciliation remains required for integrity. Use the same token config for plan, run and verify.
+
 Owner amendment: use `--config experiments/phase05a/pilot.tokens.json` for token-only accounting. Input plus output is the cost proxy; cached and reasoning tokens are subsets. USD is unknown, not zero. This does not restart the collection window or certify the original USD gate.
 
 **Server recheck: dispatch suspended.** The five archived diagnostics count toward the same goal. The first timestamped response is already more than 5400 seconds before the recheck; billing is not independently reconciled. Neither a new run ID nor a new worktree creates a new budget. The live commands below are documentation, not authorization to restart. Budget review and a separately approved protocol amendment are required. Missing cache/reasoning detail stops collection rather than substituting zero.
