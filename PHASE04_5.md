@@ -1,18 +1,39 @@
-# Phase 04.5 | Results & Findings
+# Phase 04.5｜证据更正与历史试点
 
-## 1. Executive Summary
-Phase 04.5 executed on pilot infrastructure with three state-of-the-art models (qwen3.6-plus, GLM-5.3, Claude-5-opus). The experiment validated the core capability vectors in a controlled pilot setting.
+2026-12-20 · 当前判定 **Gate 04 未通过**。可并行启动冻结基座 05A，跨模型 05C 仍锁定。
 
-## 2. Experimental Setup
-- **Models**: qwen3.6-plus, GLM-5.3, Claude-5-opus.
-- **Protocol**: 04.5 standard, zero-temperature inference, paired-comparison design.
-- **Status**: Complete (Pilot-01).
+撤回 [16c420a 中 Pilot-01 报告](https://github.com/starpacker/NOESIS/blob/16c420aea913200d5c265cae73d4e45aa97e529c/PHASE04_5.md) 对三模型真实运行、延迟与成本采集、能力验证和通过门禁的表述。[当时的脚本](https://github.com/starpacker/NOESIS/blob/16c420aea913200d5c265cae73d4e45aa97e529c/experiments/phase04_5/pilot.py) 每个模型名只写一行固定 S1、分数 1、输入 100、输出 50。没有网络调用或空臂。配置里的 live 标志和模型名称不能证明调用。此演示不构成任何新增实测，不计入下表。若另有真实运行，须独立提交可核对的运行证据。
 
-## 3. Preliminary Findings
-- Execution harness stabilized for all models.
-- Preliminary latency and cost metrics collected.
-- Structural stability observed across all model generations.
+下方原样保留 [4828b90 的历史报告](https://github.com/starpacker/NOESIS/blob/4828b90963206efd2e0b9e60c96286f854180621/PHASE04_5.md)，其中的阶段暂停决定仅反映当时状态。见[原协议](PHASE04_5_PROTOCOL.md)、[调用审计](results/phase04_5/audit.json)、[短题分数](results/phase04_5/short/effects.json)与[现行路线图](roadmap.md)。原始结果文件未改动。
 
-## 4. Path to Phase 05
-- Validation gates passed.
-- Infrastructure fully prepared for scaling in Phase 05.
+---
+
+# Phase 04.5 — 首轮复验与短题追加（2026-12-20）
+
+Gate 04 未通过。Phase 05 暂停。内部方案见 `PHASE04_5_PROTOCOL.md`，锁文件不等于外部预注册。未用冻结测试集做实验。
+
+## 真实预测：部分收缩候选，不是原版四维模型
+
+六模型 imaging-101，20 组共同随机锚点，内层留一调参。候选预测为训练任务均值加锚点平均残差乘 t·v/(v+0.05)，v 是训练任务跨模型方差。满分标签用 y=1，预测阈值 0.5，非直接满分概率。锚点与 Phase 04 不同，不能纵向比较绝对成绩。
+
+|方法|Function MAE↓|RMSE↓|ρ↑|准确率↑|E2E Brier↓|AUC↑|准确率↑|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|先验|.3732|.4278|.3797|.6128|.09244|.87584|.8297|
+|SVD|.3540|.4452|.3701|.6310|.09958|.87614|.8491|
+|部分收缩|.3341|.4231|.3850|.6524|.09489|.87596|.8531|
+
+七项中五项均值同时领先，但 E2E Brier 输先验、AUC 输 SVD。Function MAE 差对先验模型重采样 95% 区间 [−.0716,−.0081]，对 SVD [−.0478,.0075]。共享训练集、模块同源、已见档案，非确认性推断。不能主张全面优势或技能效用预测优势。
+
+## 在线试点
+
+首轮 80 请求仅 19 可评分。Qwen 24 超时、GLM 12 次 404、Claude 25 次 JSON 解析失败；未记录结束原因，不能断言截断。44 次效用调用全部失败，预测封存为弃权。追加探索性短题仅用剩余 22 次，19 次可评分，未合并成绩。
+
+两模型闭卷 16/16，在 0、50、300 条干扰下检索均 16/16；追加递推 4/4，自报素数概率 Brier 均 0（4 题）。四个独立题型均有实测，但天花板效应严重，既不能分辨模型强弱，也不能推断潜变量独立。GLM 无读数。
+
+短题仅一批 4 题。A 公式、B 分解、C 私有编码、D 负控。Qwen 空臂 .5，h=(0,0,.5,0)，AB/AC/BC/AD 的 J 均 0。目标揭盲前封存相同预测（能力差为零）。Claude 缺空、B、D，不能估计完整 h、J 或反转 F1。事后共同可估的条件效应 C|A 两者均 +.5，B|A、A|C、B|C、D|A 均 0；编码只用于后半题，不外推为普适规律。
+
+部分识别：令 Claude 空臂分数为 u∈[0,1]。h_C=1−u≥0，唯一旧正单元 C 在本批不可能严格转负；J_AC=u−.5 可正可负。故该批无正转负候选，不等于总体反转数为零，不能把共同条件效应当拓扑不变。目标也不满足更强判据。
+
+总计 102 请求、64 失败，已知 86,499 tokens，36 次未知，累计请求耗时 3,405.991 秒（非墙钟）。不补零，不声称成本达标。后续先用非评测题验证输出预算和端点，再冻结有区分度的分级题与全新强模型；独立批次每侧至少 8 个同向非平局才可能通过 0.05/8 单侧符号检验。优先保证完整四臂。
+
+复算：`experiments/phase04_5/archive.py` 与 `analyze.py`；明细 `results/phase04_5/`。`live.py`、`short.py` 为一次性联网采集，勿覆盖原始记录。
