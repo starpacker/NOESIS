@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="315">
+<rect width="660" height="315" fill="white"/>
+<text x="24" y="28">Blue: predicted | green: observed | range -1 to +1</text>
+<path stroke="#999" d="M25 151H635"/>
+<circle cx="125" cy="131.0" r="6" fill="#275589"/>
+<circle cx="163" cy="101.0" r="6" fill="#007b54"/>
+<text x="66" y="282">Step 1 | active 2</text>
+<circle cx="325" cy="151.0" r="6" fill="#275589"/>
+<circle cx="363" cy="151.0" r="6" fill="#007b54"/>
+<text x="266" y="282">Step 2 | active 2</text>
+<circle cx="525" cy="151.0" r="6" fill="#275589"/>
+<circle cx="563" cy="151.0" r="6" fill="#007b54"/>
+<text x="466" y="282">Step 3 | active 2</text>
+</svg>

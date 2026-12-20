@@ -33,3 +33,18 @@ Run encompasses preflight, collection, checkpoint lock, H and read-only replay. 
 Only structured family predicates route references. The pilot checks text shape, source, version, type and context, then requires paired behavioral evidence. Text filtering cannot prove semantic correctness. A used skill means injected into a later request, not verified causal adherence. P measures insertion against the current eligible background using independent prompts. Each family provides one two-pair block per segment. First exposure is exploratory. Later evidence accumulates only for a matching unit and background. The action prior and exact two-step discrete expected loss replace the earlier Gaussian approximation. Cost ranking uses UTF-8 length plus a fixed completion allowance as a proxy. Accounting uses actual receipt usage. H feedback is computed in a separate process only after all snapshots. It is development data, not an inaccessible security boundary or a generalization benchmark.
 
 Timing and costs in the ledger are server usage and client elapsed time. Provider device times are unavailable. A blocked run has no live result. Never infer success from the existence of artifacts.
+
+
+## Amendment: owner-autonomous-v2 (2026-12-20)
+
+The owner canceled the earlier 120-request / 300,000-token / 5-USD caps and the
+90-minute window for this autonomous session while requiring complete accounting,
+no auto-recharge and duplicate/retry protection. The token-only config
+`pilot.gpt.json` uses `window=owner-autonomous-v2`, `model=served=GPT-5.4`,
+`requests=200`, `tokens=1000000`, `seconds=21600`, `usd=null`. The legacy
+`pilot.tokens.json` and `pilot.example.json` behavior is unchanged. Credentials
+are read from the local mode-600 file `/data/yjh/.noesis_key` (or
+`NOESIS_KEY_FILE`); no credential is written to the repo, logs or reports. The
+live run `gpt5101a` and sanitized evidence are described in
+`PHASE05A_01_REPORT.md`; `experiments/phase05a/replay.py` independently replays
+a sealed folder from raw receipts without trusting `gate.json`.
