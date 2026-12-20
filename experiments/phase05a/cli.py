@@ -6,9 +6,10 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 
 from . import pilot, tasks, stats
-from .service import ROOT, LIMITS, check_config, digest, encode, load, save
+from .service import ROOT, LIMITS, check_config, digest, encode, load, save, prior
 
 
 def software(seed):
@@ -21,13 +22,19 @@ def software(seed):
         checks[name] = dict(ok=r.returncode==0,summary=(r.stdout if name=='node' else r.stderr).splitlines()[-8:])
     # Never create a replacement split when the private evaluator is absent.
     checks['freeze'] = 'BLOCKED'
-    if Path('.evaluation/seed').is_file() and Path('benchmark.lock.json').is_file():
-        checks['freeze'] = 'PASS' if subprocess.run(['node','freeze.mjs'],capture_output=True).returncode==0 else 'FAIL'
+    trusted = Path(os.getenv('NOESIS_FREEZE_ROOT','.'))
+    files = ('benchmark.lock.json','benchmark.mjs','freeze.mjs')
+    if (trusted/'.evaluation/seed').is_file() and all((trusted/f).is_file() and
+            (trusted/f).read_bytes()==Path(f).read_bytes() for f in files):
+        run = subprocess.run(['node','freeze.mjs'],cwd=trusted,capture_output=True,env={'PATH':os.environ['PATH']})
+        checks['freeze'] = 'PASS' if run.returncode==0 else 'FAIL'
+        checks['freeze_digest'] = digest(run.stdout.decode())
     return checks
 
 
 def run_status(audit, checks, reviewed):
-    s = checks['freeze']=='PASS' and all(checks[k]['ok'] for k in ('node','python'))
+    s = (checks['freeze']=='PASS' and checks['checked']>=400 and checks['per_family']>=100
+            and checks['max_relative_error']<=1e-10 and all(checks[k]['ok'] for k in ('node','python')))
     gates = stats.gates(dict(audit, verified=reviewed),s)
     status = 'PASS' if all(gates.values()) else (
         'BLOCKED' if not s or not reviewed else 'INCOMPLETE' if not gates['L'] or not gates['P']
@@ -88,7 +95,12 @@ def main():
             issues.append(str(e))
         if not os.getenv('NOESIS_API_KEY'):
             issues.append('no runtime secret')
-        return dict(limits=LIMITS, core=105, live_requests=0,issues=issues,
+        history = prior(time.time())
+        if history['expired']:
+            issues.append('cross-run collection window exhausted')
+        if history['usd'] is None:
+            issues.append('diagnostic usage not reconciled')
+        return dict(limits=LIMITS, core=105, prior=history,issues=issues,
                     manifest=digest(tasks.pools(args.seed)))
     if args.mode!='live':
         ap.error("Live mode must be explicit. Simulated trial generation disabled.")

@@ -23,8 +23,12 @@ def probability(a):
 def estimate(a, cost):
     s = sum(a)
     v = ((a[0] + a[2]) / s - mean(a)**2) / (s + 1)
+    value = max(0., (lookahead(a)-abs(mean(a)))/2)
+    # g=(p+ + p-)(2B-1), B~Beta(a+,a-), independent of total non-tie mass.
+    positive_part = (2*a[2]*probability([a[0],a[1],a[2]+1])-(a[0]+a[2])*probability(a))/s
     return dict(mu=mean(a), variance=v, expected_variance=v*s/(s+2),
-                bias_bound=0, cost=cost, voi_per_cost=(lookahead(a)-abs(mean(a)))/2/cost,
+                loss=positive_part-max(0.,mean(a)), negative=1-probability(a), value=value,
+                bias_bound=0, cost=cost, voi_per_cost=value/cost,
                 probability=probability(a))
 
 

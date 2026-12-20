@@ -1,5 +1,7 @@
 """Prequential controller. Replay uses the same policy and immutable responses."""
 import random
+import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -12,8 +14,19 @@ def protocol(config, seed, run):
     files = sorted(Path('experiments/phase05a').glob('*.py')) + [
         Path('src/evolution/controller.py'), Path('ledger.mjs')]
     return dict(mode='live', run=run, seed=seed, config=config, threshold=.8,
+                commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
                 code={str(f):digest(f.read_text()) for f in files},
                 manifest={k:[digest(t) for t in v] for k,v in tasks.pools(seed).items()})
+
+
+def public_family(t):
+    text = t['text']
+    if 'mK/W:' in text:
+        return 'units'
+    if 'heat flow in W' in text:
+        return 'flow'
+    groups = json.loads(re.search(r'K/W: (\[.*\])\. Compute',text).group(1))
+    return 'series' if len(groups)>1 else 'parallel'
 
 
 def question(t, units):
@@ -26,7 +39,8 @@ def question(t, units):
 def candidate(t, text, uid):
     if not ctl.admissible(text):
         return None
-    return dict(id=uid,family=t['family'],text=text,source=[t['id']],parents=[],
+    return dict(id=uid,family=public_family(t),text=text,source=[t['id']],parents=[],
+                length_bytes=len(text.encode()),
                 env='thermal-v1', **{'in':'resistance' if t['family']=='flow' else 'network',
                                     'out':'watts' if t['family']=='flow' else 'resistance'})
 
@@ -55,7 +69,7 @@ def measure(api,rng,seg,pool,bank,kb,counts,decisions,pairs):
             key = digest([u,base])
             a = counts.setdefault(key,[1,1,1])
             cost = sum(len(question(t,base).encode())+len(question(t,base+[u]).encode())+128
-                       for t in pool if t['family']==u['family'])
+                       for t in pool if public_family(t)==u['family'])
             options.append(dict(id=u['id'],key=key,fresh=sum(a)==3,prior=a.copy(),
                                 **ctl.estimate(a,cost)))
         pick = ctl.choose(options)
@@ -69,8 +83,8 @@ def measure(api,rng,seg,pool,bank,kb,counts,decisions,pairs):
                     reason='explore, then two-step VoI per cost, variance tie-break')
         api.seal('decision-'+str(len(decisions)),plan)
         delta = []
-        for j,t in enumerate(v for v in pool if v['family']==u['family']):
-            replies = observe(api,rng,t,base,base+[u],'P',4-2*j)
+        for j,t in enumerate(v for v in pool if public_family(v)==u['family']):
+            replies = observe(api,rng,t,base,ctl.route(base+[u],public_family(t)),'P',4-2*j)
             x,y = [tasks.score(t,r) for r in replies]
             pairs.append(dict(task=t['id'],unit=u['id'],scores=[x,y]))
             if None not in (x,y):
@@ -98,7 +112,8 @@ def ledger(api):
     import json
     total = json.loads(subprocess.check_output(['node','--input-type=module','-e',script],
                         input=encode(events),text=True,env={}))
-    total.update(usd=sum(r['usd'] for r in rows),requests=len(rows),
+    total.update(usd_upper_bound=sum(r['usd'] for r in rows),requests=len(rows),
+                 reasoning=sum(r['reasoning'] for r in rows),
                  device_times='unobserved, ledger zeros are placeholders only')
     api.seal('ledger',events)
     api.seal('costs',total)
@@ -109,6 +124,9 @@ def execute(folder, cfg, seed, readonly=False):
     api = Campaign(folder,protocol(cfg,seed,folder.name),readonly)
     rng = random.Random(seed)
     pools = tasks.pools(seed)
+    api.seal('manifest',api.protocol['manifest'])
+    api.seal('budget',{k:cfg[k] for k in ('requests','seconds','tokens','usd')})
+    api.seal('lock',dict(protocol=digest(api.protocol)))
     consecutive = 0
     for j in range(3):
         ans = api.call('preflight:'+str(j),f'Return only the sum of {j+2} and seven.')
@@ -123,10 +141,10 @@ def execute(folder, cfg, seed, readonly=False):
         before = kb.copy()
         winners = {}
         for t in pools['E'+str(seg)]:
-            used = ctl.route(kb,t['family'])
+            used = ctl.route(kb,public_family(t))
             ans = api.call('E:'+t['id'],question(t,used))
             result = tasks.score(t,ans)
-            experience.append(dict(id=t['id'],injected=[u['id'] for u in used],score=result))
+            experience.append(dict(id=t['id'],family=public_family(t),injected=[u['id'] for u in used],score=result))
             if result==1:
                 winners[t['family']] = (t,ans)
         # Prefer families not yet covered, tie-break by seeded permutation.
@@ -174,13 +192,14 @@ def execute(folder, cfg, seed, readonly=False):
     answers = []
     for seg,snap in enumerate(snapshots):
         for t in pools['H'+str(seg)]:
-            arms = [ctl.route(snap[k],t['family']) for k in ('before','after')]
+            arms = [ctl.route(snap[k],public_family(t)) for k in ('before','after')]
             answers.extend((t['id'],r) for r in observe(api,rng,t,*arms,'H',2))
     scores = tasks.heldout(seed,answers)
     hrows = list(zip(scores[::2],scores[1::2]))
     api.seal('pairs',dict(probes=probes,heldout=[dict(task=answers[i*2][0],scores=list(v))
                                                   for i,v in enumerate(hrows)]))
     costs = ledger(api)
+    api.seal('effects',{u['id']:stats.paired([r['scores'] for r in probes if r['unit']==u['id']]) for u in bank})
     audit = dict(complete_e=sum(e['score'] is not None for e in experience),n_e=len(experience),
                  used=any(e['injected'] for e in experience),
                  choice=any(len(d['options'])>1 for d in decisions),

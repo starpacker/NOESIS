@@ -1,5 +1,6 @@
 """Single live campaign. Persist dispatch intent before I/O. No fake provider."""
 import fcntl
+from datetime import datetime
 import hashlib
 import json
 import math
@@ -14,6 +15,24 @@ ROOT = Path("results/phase05a/live")
 LIMITS = dict(requests=120, tokens=300000, usd=5, seconds=5400)
 MAX_OUTPUT = 768
 MAX_INPUT = 1536
+
+
+def prior(now):
+    records = load(Path('results/phase05a/audit-20261220/network.json'))
+    dates = [datetime.fromisoformat(r['response_date_utc'].replace('Z', '+00:00')).timestamp()
+             for r in records if 'response_date_utc' in r]
+    elapsed = int(now-min(dates))
+    return dict(requests=len(records), failed=sum(r['http'] >= 400 for r in records),
+                elapsed_lower_bound_s=elapsed, expired=elapsed >= LIMITS['seconds'],
+                tokens=None, usd=None, evidence=digest(records))
+
+
+def require_budget(now):
+    history = prior(now)
+    if history['expired']:
+        raise RuntimeError('cross-run collection window exhausted')
+    if history['tokens'] is None or history['usd'] is None:
+        raise RuntimeError('unreconciled historical diagnostics')
 
 
 def encode(obj):
@@ -69,8 +88,10 @@ def parse(obj, c):
         raise ValueError('identity or receipt missing')
     usage = obj['usage']
     i, o = usage['prompt_tokens'], usage['completion_tokens']
-    cached = (usage.get('prompt_tokens_details') or {}).get('cached_tokens', 0)
-    if (not all(type(x) is int for x in [i,o,cached]) or not 0 < i <= MAX_INPUT
+    cached = (usage.get('prompt_tokens_details') or {}).get('cached_tokens')
+    reasoning = (usage.get('completion_tokens_details') or {}).get('reasoning_tokens')
+    if (not all(type(x) is int for x in [i,o,cached,reasoning]) or not 0 < i <= MAX_INPUT
+            or not 0 <= reasoning <= o
             or not 0 <= o <= MAX_OUTPUT or not 0 <= cached <= i
             or usage['total_tokens'] != i+o):
         raise ValueError('unknown or out of range usage')
@@ -79,6 +100,7 @@ def parse(obj, c):
     if choice['finish_reason'] != 'stop' or not isinstance(answer, str):
         answer = None
     return dict(receipt=obj['id'], model=obj['model'], input=i, output=o, cached=cached,
+                reasoning=reasoning, fingerprint=obj.get('system_fingerprint'),
                 usd=fee(c,i,o), finish=choice['finish_reason'], answer=answer)
 
 
@@ -88,6 +110,7 @@ class Campaign:
         self.c = protocol['config']
         check_config(self.c)
         if not readonly:
+            require_budget(time.time())
             if not os.getenv('NOESIS_API_KEY'):
                 raise RuntimeError("NOESIS_API_KEY unavailable")
             ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
@@ -123,7 +146,8 @@ class Campaign:
         payload = dict(model=self.c['model'], temperature=0, max_tokens=MAX_OUTPUT,
                        messages=[dict(role='user', content=prompt)])
         index = len(self.used)
-        planned = dict(id=label, mode='live', request=digest(payload),
+        planned = dict(id=label, mode='live', run=self.path.name, requested=self.c['model'],
+                   retry_parent=None, request=digest(payload),
                        previous=digest(self.used[-1] if self.used else self.protocol))
         raw = self.path / f'receipt-{index:03}.json'
         if index < len(self.history):
@@ -143,7 +167,8 @@ class Campaign:
             req = urllib.request.Request(URL, data=encode(payload).encode(),
                    headers={'Authorization':'Bearer '+token, 'Content-Type':'application/json'})
             try:
-                with urllib.request.build_opener(NoRedirect()).open(req, timeout=60) as response:
+                with urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect()).open(req, timeout=60) as response:
+                    status = response.status
                     data = response.read()
                 if token.encode() in data:
                     raise ValueError("credential in response")
@@ -153,14 +178,16 @@ class Campaign:
                      startMs=start,endMs=time.time_ns()//10**6,usage=None))
                 raise RuntimeError("unreconciled service failure; no automatic retry") from None
             save(raw, obj)
-            row = dict(**planned, **parse(obj,self.c), response=digest(obj), startMs=start,
+            row = dict(**planned, **parse(obj,self.c), http=status, response=digest(obj), startMs=start,
                        endMs=time.time_ns()//10**6)
             with (self.path/'attempts.jsonl').open('a') as file:
                 file.write(encode(row)+'\n')
                 file.flush()
                 os.fsync(file.fileno())
             pending.unlink()
-        if row['receipt'] in self.receipts or row['endMs'] < row['startMs']:
+        if (row['http'] != 200 or row['receipt'] in self.receipts or row['endMs'] < row['startMs']
+            or self.used and (row['startMs'] < self.used[-1]['endMs'] or
+                      row['fingerprint'] != self.used[0]['fingerprint'])):
             raise ValueError('duplicate or invalid receipt')
         self.receipts.add(row['receipt'])
         self.used.append(row)

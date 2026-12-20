@@ -1,5 +1,9 @@
 # NOESIS 05A-01 | Live-only development trial
 
+**Server recheck: dispatch suspended.** The five archived diagnostics count toward the same goal. The first timestamped response is already more than 5400 seconds before the recheck; billing is not independently reconciled. Neither a new run ID nor a new worktree creates a new budget. The live commands below are documentation, not authorization to restart. Budget review and a separately approved protocol amendment are required. Missing cache/reasoning detail stops collection rather than substituting zero.
+
+For offline replay set `NOESIS_FREEZE_ROOT` to the trusted original checkout with matching benchmark files and run `python3 -m experiments.phase05a.server_audit`. This checks the archived timestamp, network evidence and current regressions, not any live stream.
+
 Run at the repository root with Python 3.10+ on Linux and Node 22+. No third-party Python dependency. Read [the protocol](../../GOAL_05A_01.md). The former prototype's copied answers and constant skill have been removed. No mock campaign mode is supported.
 
 ## Offline checks

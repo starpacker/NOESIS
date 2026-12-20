@@ -34,7 +34,8 @@ def pools(seed):
                 make(seed, f, start + width * segment + j)
                 for f in FAMILIES for j in range(width)]
     rows = sum(items.values(), [])
-    if len({t["text"] for t in rows}) != 60 or len({str(t["groups"]) for t in rows}) != 60:
+    if (len({t['id'] for t in rows}) != 60 or len({' '.join(t['text'].lower().split()) for t in rows}) != 60
+            or len({tuple(sorted(tuple(sorted(g)) for g in t['groups'])) for t in rows}) != 60):
         raise ValueError("duplicate instance")
     return items
 
@@ -74,9 +75,10 @@ def validate(seed):
             task = make(seed + 10000, f, i)
             v, w = reduce_network(task), nodal(task)
             diffs.append(abs(v - w) / v)
-    if max(diffs) > 1e-10:
+    if any(not math.isfinite(d) or d > 1e-10 for d in diffs):
         raise ValueError("solver disagreement")
-    return dict(checked=len(diffs), per_family=100, max_relative_error=max(diffs))
+    return dict(checked=len(diffs), per_family=100, max_relative_error=max(diffs),
+                disagreements=sum(d > 1e-10 for d in diffs))
 
 
 def score(task, answer):

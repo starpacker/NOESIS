@@ -3,7 +3,13 @@ def paired(rows):
     complete = [(x,y) for x,y in rows if x is not None and y is not None]
     lo = sum((y if y is not None else 0)-(x if x is not None else 1) for x,y in rows)
     hi = sum((y if y is not None else 1)-(x if x is not None else 0) for x,y in rows)
-    return dict(planned=len(rows), complete=len(complete),
+    n = len(complete)
+    good = sum(x for x,y in complete)
+    rescue = complete.count((0,1))
+    harm = complete.count((1,0))
+    return dict(planned=len(rows), complete=n,
+                p=good/n if n else None, r=rescue/(n-good) if n>good else None,
+                d=harm/good if good else None, unchanged=(n-rescue-harm)/n if n else None,
                 table={str(x)+str(y):complete.count((x,y)) for x in (0,1) for y in (0,1)},
                 mean=sum(y-x for x,y in complete)/len(complete) if complete else None,
                 bounds=[lo/len(rows),hi/len(rows)] if rows else None)
