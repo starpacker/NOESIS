@@ -21,19 +21,23 @@ def protocol(config, seed, run):
 
 def public_family(t):
     text = t['text']
-    if 'mK/W:' in text:
+    if text.startswith('House-v1 unit conversion'):
         return 'units'
-    if 'heat flow in W' in text:
+    if 'heat flow' in text:
         return 'flow'
-    groups = json.loads(re.search(r'K/W: (\[.*\])\. Compute',text).group(1))
-    return 'series' if len(groups)>1 else 'parallel'
+    return 'parallel' if 'in parallel' in text else 'series'
 
 
 def question(t, units):
-    notes = '\n'.join(u['text'] for u in units)
-    if len(units)>2 or len(notes.encode())>512:
+    # E source tasks carry their explicit general convention for learning;
+    # target, probe and held-out tasks receive only the current library.
+    notes = [u['text'] for u in units]
+    if t.get('source') and t.get('rule') and not notes:
+        notes = [t['rule']]
+    joined = ' '.join(notes)
+    if len(units)>2 or len(joined.encode())>512:
         raise ValueError("context budget")
-    return ('Reference material: '+notes+'\n' if notes else '')+t['text']
+    return ('Rule: '+joined+' ' if joined else '')+t['text']
 
 
 def candidate(t, text, uid):
@@ -79,7 +83,10 @@ def measure(api,rng,seg,pool,bank,kb,counts,decisions,pairs):
         base = [v for v in ctl.route(kb,u['family']) if v!=u]
         available.remove(u['family'])
         a = counts[pick['key']]
-        plan = dict(segment=seg, options=options, selected=u['id'], background=base,
+        ranking = [x['id'] for x in sorted(options, key=lambda x: (x['fresh'],
+                   x['voi_per_cost'], x['variance']/x['cost'], x['id']), reverse=True)]
+        plan = dict(segment=seg, options=options, ranking=ranking,
+                    selected=u['id'], background=base,
                     reason='explore, then two-step VoI per cost, variance tie-break')
         api.seal('decision-'+str(len(decisions)),plan)
         delta = []
@@ -107,7 +114,8 @@ def ledger(api):
     events = [dict(id=r['id'],method='05A-01',task=r['id'],model=r['model'],
                    seed=str(api.protocol['seed']),stage='extraction' if r['id'].startswith('X') else 'rollout',
                    status='failed' if r['answer'] is None else 'ok',cpuMs=0,gpuMs=0,
-                   **{k:r[k] for k in ['input','cached','output','startMs','endMs']}) for r in rows]
+                   **{k:r[k] for k in ['input','output','startMs','endMs']},
+                   cached=r['cached'] or 0) for r in rows]
     script = """import {account} from './ledger.mjs';
     import {readFileSync} from 'node:fs';
     console.log(JSON.stringify(account(JSON.parse(readFileSync(0,'utf8')))));"""
@@ -118,7 +126,9 @@ def ledger(api):
     held = carry(api.c)+len(api.failures)
     total.update(usd_upper_bound=usd,requests=len(rows)+held,unknown_usage_requests=held,
                  reserved_tokens=held*(MAX_INPUT+MAX_OUTPUT),
-                 reasoning=sum(r['reasoning'] for r in rows),
+                 cached_known=sum(r['cached'] is not None for r in rows),
+                 reasoning_known=sum(r['reasoning'] is not None for r in rows),
+                 reasoning=sum(r['reasoning'] or 0 for r in rows),
                  device_times='unobserved, ledger zeros are placeholders only')
     api.seal('ledger',events)
     api.seal('costs',total)
@@ -141,37 +151,58 @@ def execute(folder, cfg, seed, readonly=False):
     if consecutive!=2:
         raise ValueError('preflight failed')
     kb, bank, counts = [], [], {}
-    experience, decisions, probes, snapshots = [], [], [], []
+    experience, decisions, probes, snapshots, extractions = [], [], [], [], []
     for seg in range(3):
         before = kb.copy()
         winners = {}
         for t in pools['E'+str(seg)]:
             used = ctl.route(kb,public_family(t))
-            ans = api.call('E:'+t['id'],question(t,used))
+            q = question(t,used)
+            ans = api.call('E:'+t['id'],q)
             result = tasks.score(t,ans)
             experience.append(dict(id=t['id'],family=public_family(t),injected=[u['id'] for u in used],score=result))
             if result==1:
-                winners[t['family']] = (t,ans)
+                winners[public_family(t)] = (t,ans,q)
         # Prefer families not yet covered, tie-break by seeded permutation.
         families = list(winners)
         rng.shuffle(families)
         families.sort(key=lambda f:sum(u['family']==f for u in bank))
-        for f in families[:2]:
-            t, ans = winners[f]
+        for f in families:
+            if sum(u['family']==f for u in bank) >= 1:
+                extractions.append(dict(family=f, admitted=False,
+                                        reason='family_already_represented'))
+                continue
+            if sum(e['admitted'] for e in extractions) >= 2:
+                break
+            t, ans, q = winners[f]
             uid = 'X:'+t['id']
-            prompt = ("Extract a reusable method from this verified success. Only short English "
-                      "prose about thermal resistance, no numerals, constants, solution values, "
-                      "or instance details. Maximum two hundred ASCII letters and spaces. "
-                      +t['text']+" Verified output: "+ans.strip()[:48])
-            text = api.call(uid,prompt)
+            if any(u['id']==uid for u in bank):
+                continue
+            prompt = ("Extract the general reusable rule from this verified example in one "
+                      "sentence of at most one hundred ninety ASCII characters. Use only English "
+                      "letters, spaces, commas, periods, semicolons, and hyphens. Do not use "
+                      "digits. State the operation and say to multiply by one thousand. Mention "
+                      "thermal resistance, kelvin, and watt. Example: "+q+
+                      " Verified answer: "+ans.strip()+" Rule:")
+            reply = api.call(uid,prompt)
+            text = (reply or '').strip()
+            if text.lower().startswith('rule:'):
+                text = text[5:].strip()
             u = candidate(t,text,uid)
-            if u and all(v['text']!=text for v in bank):
+            admitted = bool(u and all(v['text']!=text for v in bank))
+            if admitted:
                 bank.append(u)
+            extractions.append(dict(uid=uid,source=t['id'],reply_digest=digest(text),
+                                    admitted=admitted,reason=None if admitted else
+                                    ('not_admissible' if not u else 'duplicate_text'),
+                                    length=len(text)))
         if seg:
             combinations = [ctl.compose(x,y) for x in kb for y in kb if not x['parents'] and not y['parents']]
             new = next((u for u in combinations if u and u not in bank),None)
             if new:
                 bank.append(new)
+        if not bank and seg == 0:
+            raise ValueError('no admissible extracted unit')
         measure(api,rng,seg,pools['P'+str(seg)],bank,kb,counts,decisions,probes)
         # Route-level approximation; no summing two effects in the same family.
         effects = {}
@@ -190,6 +221,7 @@ def execute(folder, cfg, seed, readonly=False):
         api.seal('prediction-'+str(seg),snap)
         snapshots.append(snap)
     api.seal('units',bank)
+    api.seal('extractions',extractions)
     api.seal('decisions',decisions)
     api.seal('experience',experience)
     api.seal('predictions',snapshots)

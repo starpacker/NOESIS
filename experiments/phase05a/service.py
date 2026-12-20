@@ -13,13 +13,27 @@ import urllib.error
 URL = "https://api.gpugeek.com/v1/chat/completions"
 ROOT = Path("results/phase05a/live")
 LIMITS = dict(requests=120, tokens=300000, usd=5, seconds=5400)
-MAX_OUTPUT = 768
+MAX_OUTPUT = 512
 MAX_INPUT = 1536
 RETRYABLE = {404, 429, 500, 502, 503, 504}
+KEY_FILE = Path(os.getenv('NOESIS_KEY_FILE', '/data/yjh/.noesis_key'))
 
 
 def amended(c):
-    return c.get('window') == 'owner-2h-v1' and c.get('accounting') == 'tokens'
+    return (c.get('window') in ('owner-2h-v1', 'owner-autonomous-v2')
+            and c.get('accounting') == 'tokens')
+
+
+def secret():
+    """Read the local credential without logging or echoing it."""
+    if not KEY_FILE.is_file():
+        raise RuntimeError('local credential file unavailable')
+    if KEY_FILE.stat().st_mode & 0o077:
+        raise RuntimeError('credential file permissions too broad')
+    value = KEY_FILE.read_text().strip()
+    if not value or any(ch.isspace() for ch in value):
+        raise RuntimeError('invalid local credential')
+    return value
 
 
 def carry(c):
@@ -65,11 +79,15 @@ def load(path):
     return json.loads(path.read_text())
 
 
+AMENDED_LIMITS = dict(requests=240, tokens=2000000, usd=None, seconds=21600)
+
+
 def check_config(config):
     tokens_only = config.get('accounting') == 'tokens'
-    for k, v in LIMITS.items():
-        if amended(config) and k == 'seconds':
-            v = 7200
+    ceiling = AMENDED_LIMITS if config.get('window') == 'owner-autonomous-v2' else LIMITS
+    for k, v in ceiling.items():
+        if k == 'seconds' and amended(config):
+            v = 7200 if config.get('window') == 'owner-2h-v1' else v
         if tokens_only and k == 'usd':
             continue
         if not 0 < config[k] <= v:
@@ -107,19 +125,23 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def parse(obj, c):
-    if obj.get('model') != c['served'] or not obj.get('id'):
+    if obj.get('model') != c['served'] or not isinstance(obj.get('id'), str) or not obj['id']:
         raise ValueError('identity or receipt missing')
     usage = obj['usage']
-    i, o = usage['prompt_tokens'], usage['completion_tokens']
+    i, o = usage.get('prompt_tokens'), usage.get('completion_tokens')
+    # Provider sometimes omits cache/reasoning detail. Record unknown as None
+    # rather than inventing zero; total is validated strictly against i+o.
     cached = (usage.get('prompt_tokens_details') or {}).get('cached_tokens')
     reasoning = (usage.get('completion_tokens_details') or {}).get('reasoning_tokens')
-    if (not all(type(x) is int for x in [i,o,cached,reasoning]) or not 0 < i <= MAX_INPUT
-            or not 0 <= reasoning <= o
-            or not 0 <= o <= MAX_OUTPUT or not 0 <= cached <= i
-            or usage['total_tokens'] != i+o):
+    if (not all(type(x) is int for x in (i, o)) or not 0 < i <= MAX_INPUT
+            or not 0 <= o <= MAX_OUTPUT or usage.get('total_tokens') != i + o
+            or (cached is not None and (type(cached) is not int or not 0 <= cached <= i))
+            or (reasoning is not None and (type(reasoning) is not int or reasoning < 0))):
         raise ValueError('unknown or out of range usage')
+    if not isinstance(obj.get('choices'), list) or len(obj['choices']) != 1:
+        raise ValueError('malformed choices')
     choice = obj['choices'][0]
-    answer = choice['message'].get('content')
+    answer = (choice.get('message') or {}).get('content')
     if choice['finish_reason'] != 'stop' or not isinstance(answer, str):
         answer = None
     return dict(receipt=obj['id'], model=obj['model'], input=i, output=o, cached=cached,
@@ -135,8 +157,7 @@ class Campaign:
         if not readonly:
             if not amended(self.c):
                 require_budget(time.time(), self.c.get('accounting') == 'tokens')
-            if not os.getenv('NOESIS_API_KEY'):
-                raise RuntimeError("NOESIS_API_KEY unavailable")
+            token = secret()
             ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
             self.lock = (ROOT/'.lock').open('a')
             fcntl.flock(self.lock, fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -196,7 +217,6 @@ class Campaign:
             pending = self.path/'pending'
             save(pending, planned)
             start = time.time_ns()//10**6
-            token = os.environ['NOESIS_API_KEY']
             req = urllib.request.Request(URL, data=encode(payload).encode(),
                    headers={'Authorization':'Bearer '+token, 'Content-Type':'application/json'})
             try:

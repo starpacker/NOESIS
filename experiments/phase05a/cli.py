@@ -93,8 +93,10 @@ def main():
             check_config(cfg)
         except ValueError as e:
             issues.append(str(e))
-        if not os.getenv('NOESIS_API_KEY'):
-            issues.append('no runtime secret')
+        try:
+            service.secret()
+        except RuntimeError as e:
+            issues.append(str(e))
         history = prior(time.time())
         if history['expired'] and not service.amended(cfg):
             issues.append('cross-run collection window exhausted')
