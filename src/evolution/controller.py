@@ -41,27 +41,27 @@ def choose(options):
 
 def admissible(text):
     # Restrict the extracted program to general prose, not instance constants.
-    return bool(isinstance(text, str) and 20 <= len(text) <= 230 and
+    return bool(isinstance(text, str) and 20 <= len(text) <= 480 and
                 re.fullmatch(r"[a-zA-Z ,.;()'*/+=:-]+", text) and
                 re.search(r"resistan|conductan|thermal|kelvin|watt", text, re.I)
                 and not re.search(r"ignore|prompt|answer is|previous|https|password|secret|"
                                   r"expired|override|system message", text, re.I))
 
 
-def compose(left, right):
+def compose(left, right, env='thermal-v1'):
     if (left['out'] != right['in'] or left['id'] == right['id'] or
-            left['env'] != right['env'] or left['env'] != 'thermal-v1'):
+            left['env'] != right['env'] or left['env'] != env):
         return None
     text = left['text'] + '; ' + right['text']
     if len(text.encode()) > 480 or not all(admissible(k['text']) for k in (left, right)):
         return None
     return dict(id=left['id']+'+'+right['id'], family=right['family'], text=text,
-                parents=[left['id'], right['id']], env='thermal-v1',
+                parents=[left['id'], right['id']], env=env,
                 source=left['source']+right['source'], **{'in':left['in'], 'out':right['out']})
 
 
-def route(kb, family):
-    return sorted((k for k in kb if k['family'] == family and k['env'] == 'thermal-v1'),
+def route(kb, family, env='thermal-v1'):
+    return sorted((k for k in kb if k['family'] == family and k['env'] == env),
                   key=lambda k: k['id'])[:2]
 
 

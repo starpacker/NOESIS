@@ -1,0 +1,1198 @@
+{
+  "folder": "results/phase05a02/live/gpt5302",
+  "attempts": 270,
+  "input": 23586,
+  "output": 1484,
+  "tokens": 25070,
+  "receipts_unique": 270,
+  "experience_scores": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "probes": [
+    {
+      "task": "units-1006",
+      "unit": "X:units-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "units-1007",
+      "unit": "X:units-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1004",
+      "unit": "X:flow-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1005",
+      "unit": "X:flow-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1002",
+      "unit": "X:parallel-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1003",
+      "unit": "X:parallel-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1000",
+      "unit": "X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1001",
+      "unit": "X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "units-1014",
+      "unit": "X:parallel-100+X:units-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "units-1015",
+      "unit": "X:parallel-100+X:units-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1012",
+      "unit": "X:units-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "flow-1013",
+      "unit": "X:units-100+X:flow-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1010",
+      "unit": "X:units-100+X:parallel-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1011",
+      "unit": "X:units-100+X:parallel-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1008",
+      "unit": "X:units-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1009",
+      "unit": "X:units-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1020",
+      "unit": "X:parallel-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "flow-1021",
+      "unit": "X:parallel-100+X:flow-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1016",
+      "unit": "X:parallel-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1017",
+      "unit": "X:parallel-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "units-1022",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "units-1023",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1018",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1019",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "flow-1028",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "flow-1029",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "units-1030",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "units-1031",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1026",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1027",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "series-1024",
+      "unit": "X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1025",
+      "unit": "X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1036",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "flow-1037",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "units-1038",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "units-1039",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1034",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1035",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "series-1032",
+      "unit": "X:units-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1033",
+      "unit": "X:units-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "flow-1044",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "flow-1045",
+      "unit": "X:series-100+X:flow-100",
+      "scores": [
+        0,
+        0
+      ]
+    },
+    {
+      "task": "units-1046",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "units-1047",
+      "unit": "X:units-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1042",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "parallel-1043",
+      "unit": "X:parallel-100",
+      "scores": [
+        1,
+        1
+      ]
+    },
+    {
+      "task": "series-1040",
+      "unit": "X:parallel-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": "series-1041",
+      "unit": "X:parallel-100+X:series-100",
+      "scores": [
+        0,
+        1
+      ]
+    }
+  ],
+  "heldout": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "p": {
+    "planned": 48,
+    "complete": 48,
+    "p": 0.3333333333333333,
+    "r": 0.75,
+    "d": 0.0,
+    "unchanged": 0.5,
+    "table": {
+      "00": 8,
+      "01": 24,
+      "10": 0,
+      "11": 16
+    },
+    "mean": 0.5,
+    "bounds": [
+      0.5,
+      0.5
+    ]
+  },
+  "h": {
+    "planned": 24,
+    "complete": 24,
+    "p": 0.8333333333333334,
+    "r": 1.0,
+    "d": 0.0,
+    "unchanged": 0.8333333333333334,
+    "table": {
+      "00": 0,
+      "01": 4,
+      "10": 0,
+      "11": 20
+    },
+    "mean": 0.16666666666666666,
+    "bounds": [
+      0.16666666666666666,
+      0.16666666666666666
+    ]
+  },
+  "complete_e": 120,
+  "n_e": 120,
+  "used": true,
+  "traced": true,
+  "choice": true,
+  "reeval": true,
+  "changed": true,
+  "decisions": 24,
+  "decisions_detail": [
+    {
+      "segment": 0,
+      "selected": "X:units-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 0,
+      "selected": "X:flow-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 0,
+      "selected": "X:parallel-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 0,
+      "selected": "X:series-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 1,
+      "selected": "X:parallel-100+X:units-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 1,
+      "selected": "X:units-100+X:flow-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        2,
+        2
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 1,
+      "selected": "X:units-100+X:parallel-100",
+      "action": "activate",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 1,
+      "selected": "X:units-100+X:series-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 2,
+      "selected": "X:parallel-100+X:flow-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        2,
+        2
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 2,
+      "selected": "X:parallel-100+X:series-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        1,
+        3
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 2,
+      "selected": "X:units-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        3,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "units",
+          "id": "X:parallel-100+X:units-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:parallel-100",
+            "X:units-100"
+          ],
+          "source": [
+            "parallel-100",
+            "units-100"
+          ],
+          "text": "For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt.; Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "selected": "X:parallel-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        3,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "parallel",
+          "id": "X:units-100+X:parallel-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:units-100",
+            "X:parallel-100"
+          ],
+          "source": [
+            "units-100",
+            "parallel-100"
+          ],
+          "text": "Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt.; For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "selected": "X:series-100+X:flow-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        3,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": []
+    },
+    {
+      "segment": 3,
+      "selected": "X:units-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        5,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "units",
+          "id": "X:parallel-100+X:units-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:parallel-100",
+            "X:units-100"
+          ],
+          "source": [
+            "parallel-100",
+            "units-100"
+          ],
+          "text": "For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt.; Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "selected": "X:parallel-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        5,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "parallel",
+          "id": "X:units-100+X:parallel-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:units-100",
+            "X:parallel-100"
+          ],
+          "source": [
+            "units-100",
+            "parallel-100"
+          ],
+          "text": "Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt.; For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "selected": "X:series-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        1,
+        5
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 4,
+      "selected": "X:series-100+X:flow-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        5,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": []
+    },
+    {
+      "segment": 4,
+      "selected": "X:units-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        7,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "units",
+          "id": "X:parallel-100+X:units-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:parallel-100",
+            "X:units-100"
+          ],
+          "source": [
+            "parallel-100",
+            "units-100"
+          ],
+          "text": "For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt.; Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 4,
+      "selected": "X:parallel-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        7,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "parallel",
+          "id": "X:units-100+X:parallel-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:units-100",
+            "X:parallel-100"
+          ],
+          "source": [
+            "units-100",
+            "parallel-100"
+          ],
+          "text": "Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt.; For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 4,
+      "selected": "X:units-100+X:series-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        1,
+        5
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    },
+    {
+      "segment": 5,
+      "selected": "X:series-100+X:flow-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        7,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": []
+    },
+    {
+      "segment": 5,
+      "selected": "X:units-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        9,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "units",
+          "id": "X:parallel-100+X:units-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:parallel-100",
+            "X:units-100"
+          ],
+          "source": [
+            "parallel-100",
+            "units-100"
+          ],
+          "text": "For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt.; Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 5,
+      "selected": "X:parallel-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        9,
+        1
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "background": [
+        {
+          "env": "thermal-v2",
+          "family": "parallel",
+          "id": "X:units-100+X:parallel-100",
+          "in": "resistance",
+          "out": "resistance",
+          "parents": [
+            "X:units-100",
+            "X:parallel-100"
+          ],
+          "source": [
+            "units-100",
+            "parallel-100"
+          ],
+          "text": "Multiply thermal resistance in kelvin per watt by one thousand to convert it to House-vtwo millikelvin per watt.; For thermal resistance in kelvin per watt, add the reciprocals of parallel resistances, take the reciprocal, then multiply by one thousand to report millikelvin per watt."
+        }
+      ]
+    },
+    {
+      "segment": 5,
+      "selected": "X:parallel-100+X:series-100",
+      "action": "hold",
+      "posterior": [
+        1,
+        1,
+        5
+      ],
+      "delta": [
+        1,
+        1
+      ],
+      "background": []
+    }
+  ],
+  "composed": 7,
+  "composition": {
+    "candidates": 7,
+    "decisions": 11,
+    "activated": 2,
+    "probes": 22,
+    "legal": true
+  },
+  "checkpoints_ok": true,
+  "injected": [
+    "X:flow-100",
+    "X:parallel-100",
+    "X:parallel-100+X:units-100",
+    "X:series-100",
+    "X:units-100",
+    "X:units-100+X:parallel-100"
+  ],
+  "probed": [
+    "X:flow-100",
+    "X:parallel-100",
+    "X:parallel-100+X:flow-100",
+    "X:parallel-100+X:series-100",
+    "X:parallel-100+X:units-100",
+    "X:series-100",
+    "X:series-100+X:flow-100",
+    "X:units-100",
+    "X:units-100+X:flow-100",
+    "X:units-100+X:parallel-100",
+    "X:units-100+X:series-100"
+  ],
+  "a4": true,
+  "a5_local": true,
+  "gates_without_external_review": {
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "A4": true,
+    "A5": true
+  },
+  "replay_digest": "d228e6587977e18660a5c189d172e3b5c9a589776a37a12d15da1dd171153ef9"
+}

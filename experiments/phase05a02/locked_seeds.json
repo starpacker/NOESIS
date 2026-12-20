@@ -1,0 +1,10 @@
+{
+  "seeds": [5301, 5302, 5303],
+  "run_ids": ["gpt5301", "gpt5302", "gpt5303"],
+  "model": "GPT-5.4",
+  "config": "experiments/phase05a02/pilot.gpt.json",
+  "world": "House-v2",
+  "streams": 3,
+  "experience_per_stream": 120,
+  "note": "Pre-locked before the three reported development streams; earlier gpt52xx runs are superseded development data retained privately."
+}

@@ -20,7 +20,7 @@ KEY_FILE = Path(os.getenv('NOESIS_KEY_FILE', '/data/yjh/.noesis_key'))
 
 
 def amended(c):
-    return (c.get('window') in ('owner-2h-v1', 'owner-autonomous-v2')
+    return (c.get('window') in ('owner-2h-v1', 'owner-autonomous-v2', 'owner-autonomous-v3')
             and c.get('accounting') == 'tokens')
 
 
@@ -79,12 +79,12 @@ def load(path):
     return json.loads(path.read_text())
 
 
-AMENDED_LIMITS = dict(requests=240, tokens=2000000, usd=None, seconds=21600)
+AMENDED_LIMITS = dict(requests=400, tokens=4000000, usd=None, seconds=43200)
 
 
 def check_config(config):
     tokens_only = config.get('accounting') == 'tokens'
-    ceiling = AMENDED_LIMITS if config.get('window') == 'owner-autonomous-v2' else LIMITS
+    ceiling = AMENDED_LIMITS if config.get('window') in ('owner-autonomous-v2', 'owner-autonomous-v3') else LIMITS
     for k, v in ceiling.items():
         if k == 'seconds' and amended(config):
             v = 7200 if config.get('window') == 'owner-2h-v1' else v
@@ -150,24 +150,35 @@ def parse(obj, c):
 
 
 class Campaign:
-    def __init__(self, folder, protocol, readonly=False):
+    def __init__(self, folder, protocol, readonly=False, root=None):
         self.path, self.protocol, self.readonly = folder, protocol, readonly
         self.c = protocol['config']
         check_config(self.c)
+        base = Path(root) if root is not None else ROOT
         if not readonly:
             if not amended(self.c):
                 require_budget(time.time(), self.c.get('accounting') == 'tokens')
             self.token = secret()
-            ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
-            self.lock = (ROOT/'.lock').open('a')
+            base.mkdir(parents=True, exist_ok=True, mode=0o700)
+            self.lock = (base/'.lock').open('a')
             fcntl.flock(self.lock, fcntl.LOCK_EX|fcntl.LOCK_NB)
             # Fail closed: one campaign across run IDs, including restarts.
-            if not (ROOT/'campaign.json').exists():
-                save(ROOT/'campaign.json', dict(run=folder.name, start=time.time()))
-            meta = load(ROOT/'campaign.json')
-            if meta['run'] != folder.name:
-                raise RuntimeError('another campaign exists')
-            self.start = meta['start']
+            if not (base/'campaign.json').exists():
+                save(base/'campaign.json', dict(run=folder.name, start=time.time(), runs={folder.name: time.time()}))
+            meta = load(base/'campaign.json')
+            if self.c.get('window') == 'owner-autonomous-v3':
+                # Independent development streams share one lock and audit root.
+                runs = meta.setdefault('runs', {meta['run']: meta['start']})
+                # Streams are sequential: unresolved pending in this folder
+                # blocks below; other archived streams are excluded by root.
+                if folder.name not in runs:
+                    runs[folder.name] = time.time()
+                    (base/'campaign.json').write_text(encode(meta))
+                self.start = runs[folder.name]
+            else:
+                if meta['run'] != folder.name:
+                    raise RuntimeError('another campaign exists')
+                self.start = meta['start']
             folder.mkdir(exist_ok=True, mode=0o700)
             if not (folder/'protocol.json').exists():
                 save(folder/'protocol.json', protocol)

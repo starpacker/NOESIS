@@ -1,0 +1,10 @@
+{
+  "accounting": "tokens",
+  "model": "GPT-5.4",
+  "served": "GPT-5.4",
+  "requests": 350,
+  "tokens": 3500000,
+  "seconds": 43200,
+  "window": "owner-autonomous-v3",
+  "usd": null
+}
