@@ -157,7 +157,7 @@ class Campaign:
         if not readonly:
             if not amended(self.c):
                 require_budget(time.time(), self.c.get('accounting') == 'tokens')
-            token = secret()
+            self.token = secret()
             ROOT.mkdir(parents=True, exist_ok=True, mode=0o700)
             self.lock = (ROOT/'.lock').open('a')
             fcntl.flock(self.lock, fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -218,12 +218,12 @@ class Campaign:
             save(pending, planned)
             start = time.time_ns()//10**6
             req = urllib.request.Request(URL, data=encode(payload).encode(),
-                   headers={'Authorization':'Bearer '+token, 'Content-Type':'application/json'})
+                   headers={'Authorization':'Bearer '+self.token, 'Content-Type':'application/json'})
             try:
                 with urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect()).open(req, timeout=60) as response:
                     status = response.status
                     data = response.read()
-                if token.encode() in data:
+                if self.token.encode() in data:
                     raise ValueError("credential in response")
                 obj = json.loads(data)
             except Exception as exc:
