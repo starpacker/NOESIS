@@ -1,0 +1,11 @@
+{
+  "live":false,"endpoint":"https://example.invalid/chat/completions","excludedFamilies":[],
+  "models":[
+    {"alias":"mock-a","version":"mock-a-v1","family":"mock-X","seed":true,"context":8192},
+    {"alias":"mock-b","version":"mock-b-v1","family":"mock-X","seed":true,"context":8192},
+    {"alias":"mock-c","version":"mock-c-v1","family":"mock-Y","seed":false,"context":8192}
+  ],
+  "inputMax":4096,"outputMax":1024,"timeoutMs":120000,"cpuMaxMs":2000,
+  "microUSDperToken":[2,1,6],
+  "caps":{"requests":1600,"tokens":8192000,"microUSD":23000000,"wallMs":200000000,"cpuMs":3200000,"gpuMs":0,"rollouts":1600}
+}

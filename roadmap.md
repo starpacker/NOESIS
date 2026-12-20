@@ -43,6 +43,7 @@ $$\boxed{U_M(\mathbf{x}; \mathcal{D}, B) = \mathbb{E}_{q \sim \mathcal{D},\, \ma
 * **Phase 02** 刻画 $U_M(\mathbf{x})$ 的分解展开结构及对遗忘率 $f$ 的响应 $G(f)$；
 * **Phase 03** 刻画以最小实验成本 $C(q)$ 恢复 $U_M(\mathbf{x})$ 关键参数的样本复杂度；
 * **Phase 04** 刻画 $U_M(\mathbf{x})$ 随模型能力矢量 $\mathbf{m}(M)$ 演化的缩放与不变量规律。
+- [x] Phase 04R-01: Mock infrastructure verification completed (Gate Reports 0-5 generated).
 
 ---
 
@@ -129,6 +130,7 @@ $$\boxed{\mathbf{y}_{\rm full} = \Phi_{\mathcal{H}} \boldsymbol{\theta} + \bolds
 ---
 
 ### Phase 04 — Model–Knowledge Co-Evolution & Cross-Model Recalibration
+- [x] Phase 04R-01: Mock infrastructure verification completed (Gate Reports 0-5 generated).
 **核心目标：** 揭示基础模型能力演化如何重塑外部知识的价值版图，实现免全量重测的跨模型知识迁移与剪枝。
 
 $$\boxed{U_M(\mathbf{x}; \mathcal{D}, B) \approx \mathcal{T}\big(\mathbf{m}(M),\, \boldsymbol{\theta}_{\rm inv}(\mathcal{K}, \mathcal{D}),\, B\big)}$$
@@ -166,6 +168,7 @@ $$\boxed{U_M(\mathbf{x}; \mathcal{D}, B) \approx \mathcal{T}\big(\mathbf{m}(M),\
        │
        ▼
 [Phase 04: Model-State Monitor & Cross-Model Recalibrator] ──► Shift Compensation for M → M'
+- [x] Phase 04R-01: Mock infrastructure verification completed (Gate Reports 0-5 generated).
        │
        ▼
 [Principled Organization Controller: Retain · Forget · Abstract · Compose · Quarantine(Σ)]
@@ -200,6 +203,7 @@ $$\boxed{U_M(\mathbf{x}; \mathcal{D}, B) \approx \mathcal{T}\big(\mathbf{m}(M),\
 * **Fig. 2（Phase 01 & 02 理论预测与实证命中）**：非 Oracle 偏置相变界 + 扣除拥挤与容量后的稀疏交互超图 + 遗忘–泛化倒 U 曲线实测与理论公式贴合度。
 * **Fig. 3（Phase 03 复杂度理论与帕累托前沿）**：样本复杂度理论界 vs. 实测收敛曲线；多保真度 VoI 策略在决策准确率–总 Token 开销上的帕累托支配图（-80% Rollout / -70% Token）。
 * **Fig. 4（Phase 04 跨模型能力三维解耦与符号反转预测）**：三类知识随 $(\kappa_{\rm param},\kappa_{\rm proc},\kappa_{\rm ctx})$ 变化的缩放律，以及在未见强模型上的零/少样本效用重校准与负效用反转捕获。
+- [x] Phase 04R-01: Mock infrastructure verification completed (Gate Reports 0-5 generated).
 * **Fig. 5（Phase 05 闭环系统与组合泛化擂台）**：NOESIS 在匹配预算下对比 CASCADE、SkillOS、AutoSkills 等基线的长期持续成长曲线与未见组合任务跃迁。
 * **Fig. 6（Phase 06 跨领域科学能力涌现与失效边界诚实披露）**：计算物理、形式数学、防泄漏生物发现三大场景的定量增长与安全边界分析。
 
@@ -240,6 +244,7 @@ $$\boxed{U_M(\mathbf{x}; \mathcal{D}, B) \approx \mathcal{T}\big(\mathbf{m}(M),\
   * 再叠加**主动实验的置信区间早停**：只对“均值置信区间跨越 $0$ 线（即无法确定到底该留还是该删）”的那部分模糊知识 $i$ 分配额外 Rollout；对于置信下界明显 $>0$ 或上界明显 $<0$ 的知识直接停机决策。这样既满足严格的统计学保证，又能实打实砍掉 80% 的 Rollout！
 
 ### Key Point 5：如何设计 Phase 04 的实验，让“跨模型共演化”惊艳审稿人？
+- [x] Phase 04R-01: Mock infrastructure verification completed (Gate Reports 0-5 generated).
 * **操作建议**：不要只测两个模型（比如 GPT-4o 和 GPT-4o-mini）。要构建一个**至少包含 5–6 个覆盖不同能力坐标的模型梯队**（例如跨家族 + 同家族尺寸梯队：7B/8B → 32B → 70B+ → Reasoning Model 如 o3/R1 类模型）。
 * **最能打动 NMI 的核心实证设计（“符号反转捕获实验”）**：
   * 先将知识人工或自动标定为三类：**Compensatory（事实补全）**、**Procedural Anchoring（死板步骤脚手架）**、**Environmental（私有协议/客观约束）**。
