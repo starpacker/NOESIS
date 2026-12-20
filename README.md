@@ -2,7 +2,9 @@
 
 ## Reviewer guide · 2026-12-20
 
-**[研究路线图](./roadmap.md) → [Phase 04](./PHASE04.md) → [04.5 方案](./PHASE04_5_PROTOCOL.md) → [04.5 结果与局限](./PHASE04_5.md)**。Gate 04 尚未通过，Phase 05 暂停。路线图描述研究目标，不代表已验证结论。
+**[研究路线图](./roadmap.md) → [Phase 04](./PHASE04.md) → [04.5 方案](./PHASE04_5_PROTOCOL.md) → [04.5 结果与局限](./PHASE04_5.md)**。Gate 04 未通过。[04R-01](PHASE04R_01_REPORT.md) 的真实 G1–G5 均被阻塞。可启动[冻结基座 Phase 05A](PHASE05.md)，跨模型 05C 尚未放行。
+
+**Codex 从 [GOAL 05A-01](GOAL_05A_01.md) 开始。** 路线图描述研究目标，不代表已验证结论。
 
 前期报告：[00](./PHASE00.md) · [01](./PHASE01.md) · [02](./PHASE02.md) · [02.5 假设修订](./PHASE02_5.md) · [03](./PHASE03.md)。[实验代码](./experiments/)与[结果](./results/)一并提供；外部档案及 API 配置不在本仓库。Node 22 离线回归：`node --test phase00.test.mjs experiments/phase*/*.test.mjs`。测试通过仅说明实现检查通过。
 
