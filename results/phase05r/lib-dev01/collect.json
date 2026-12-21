@@ -1,0 +1,26 @@
+{
+  "costs": {
+    "action_evals": 2304,
+    "cached_known": 0,
+    "failed": 22,
+    "input": 202156,
+    "live_calls_this_process": 1282,
+    "model": "GPT-5.4",
+    "output": 5187,
+    "provider_calls": 1260,
+    "reasoning_known": 1260,
+    "requests": 1260,
+    "retries_this_process": 0,
+    "shared_evals": 1044,
+    "tokens": 207343,
+    "usd": null,
+    "wallMs": 1106799
+  },
+  "failed": 0,
+  "labels": 2304,
+  "mode": "live",
+  "ok": 2304,
+  "run_id": "lib-dev01",
+  "study": "library",
+  "unique_prompts": 1260
+}

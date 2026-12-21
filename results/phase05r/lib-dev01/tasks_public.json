@@ -1,0 +1,578 @@
+[
+  {
+    "id": "lib-7501-selection-series-none-40001",
+    "split": "selection",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [6, 7, 6, 7] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-series-offset-40011",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [3, 8, 8, 8] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-series-round-40021",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [7, 5, 5, 8] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-series-both-40031",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [3, 4, 9, 5] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-parallel-none-40100",
+    "split": "selection",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [10, 10] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-parallel-offset-40110",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [6, 6] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-parallel-round-40120",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [14, 14] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-parallel-both-40130",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [8, 8] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-flow-none-40201",
+    "split": "selection",
+    "text": "House-v3 thermal network. Equivalent resistance is 3 kelvin per watt. Temperature drop is 12 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-flow-offset-40211",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 5 kelvin per watt. Temperature drop is 25 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-flow-round-40221",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 5 kelvin per watt. Temperature drop is 30 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-flow-both-40231",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 42 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-units-none-40300",
+    "split": "selection",
+    "text": "House-v3 unit conversion. Convert 6 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-units-offset-40310",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 9 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-units-round-40320",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 5 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-selection-units-both-40330",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 8 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-none-50000",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [7, 7] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-none-50001",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [8, 4, 5, 4] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-offset-50010",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [5, 5] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-offset-50011",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [7, 8, 4, 7] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-round-50020",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [7, 4] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-round-50021",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [5, 5, 9, 9] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-both-50030",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [5, 9] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-series-both-50031",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [3, 8, 3, 5] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-none-50100",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [16, 16] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-none-50101",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [15, 15, 15] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-offset-50110",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [12, 12] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-offset-50111",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [9, 9, 9] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-round-50120",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [16, 16] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-round-50121",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [24, 24, 24] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-both-50130",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [18, 18] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-parallel-both-50131",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [12, 12, 12] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-none-50200",
+    "split": "verification",
+    "text": "House-v3 thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 48 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-none-50201",
+    "split": "verification",
+    "text": "House-v3 thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 64 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-offset-50210",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 48 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-offset-50211",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 30 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-round-50220",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 30 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-round-50221",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 3 kelvin per watt. Temperature drop is 15 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-both-50230",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 3 kelvin per watt. Temperature drop is 18 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-flow-both-50231",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 4 kelvin per watt. Temperature drop is 24 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-none-50300",
+    "split": "verification",
+    "text": "House-v3 unit conversion. Convert 9 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-none-50301",
+    "split": "verification",
+    "text": "House-v3 unit conversion. Convert 4 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-offset-50310",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 4 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-offset-50311",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 8 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-round-50320",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 6 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-round-50321",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 7 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-both-50330",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 6 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7501-verification-units-both-50331",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 4 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7501
+  },
+  {
+    "id": "lib-7502-selection-series-none-40000",
+    "split": "selection",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [9, 9] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-series-offset-40010",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [9, 8] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-series-round-40020",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [7, 3] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-series-both-40030",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [7, 8] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-parallel-none-40101",
+    "split": "selection",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [24, 24, 24] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-parallel-offset-40111",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [27, 27, 27] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-parallel-round-40121",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [18, 18, 18] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-parallel-both-40131",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [21, 21, 21] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-flow-none-40200",
+    "split": "selection",
+    "text": "House-v3 thermal network. Equivalent resistance is 7 kelvin per watt. Temperature drop is 28 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-flow-offset-40210",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 40 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-flow-round-40220",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 4 kelvin per watt. Temperature drop is 12 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-flow-both-40230",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 48 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-units-none-40301",
+    "split": "selection",
+    "text": "House-v3 unit conversion. Convert 5 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-units-offset-40311",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 5 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-units-round-40321",
+    "split": "selection",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 7 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-selection-units-both-40331",
+    "split": "selection",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 5 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-none-50000",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [6, 6] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-none-50001",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [6, 3, 4, 5] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-offset-50010",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [4, 6] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-offset-50011",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [5, 3, 8, 7] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-round-50020",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [4, 5] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-round-50021",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [5, 7, 6, 9] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-both-50030",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [6, 4] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-series-both-50031",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [9, 9, 6, 4] are in series. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-none-50100",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [16, 16] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-none-50101",
+    "split": "verification",
+    "text": "House-v3 thermal network. Resistances in millikelvin per watt: [18, 18, 18] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-offset-50110",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [10, 10] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-offset-50111",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Resistances in millikelvin per watt: [18, 18, 18] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-round-50120",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [18, 18] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-round-50121",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [21, 21, 21] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-both-50130",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [12, 12] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-parallel-both-50131",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Resistances in millikelvin per watt: [15, 15, 15] are in parallel. Compute the House-v3 resistance. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-none-50200",
+    "split": "verification",
+    "text": "House-v3 thermal network. Equivalent resistance is 5 kelvin per watt. Temperature drop is 25 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-none-50201",
+    "split": "verification",
+    "text": "House-v3 thermal network. Equivalent resistance is 9 kelvin per watt. Temperature drop is 45 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-offset-50210",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 42 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-offset-50211",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 thermal network. Equivalent resistance is 3 kelvin per watt. Temperature drop is 21 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-round-50220",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 5 kelvin per watt. Temperature drop is 35 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-round-50221",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 7 kelvin per watt. Temperature drop is 21 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-both-50230",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 4 kelvin per watt. Temperature drop is 16 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-flow-both-50231",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 30 kelvin. Compute the House-v3 heat flow. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-none-50300",
+    "split": "verification",
+    "text": "House-v3 unit conversion. Convert 3 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-none-50301",
+    "split": "verification",
+    "text": "House-v3 unit conversion. Convert 8 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-offset-50310",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 4 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-offset-50311",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention. House-v3 unit conversion. Convert 3 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-round-50320",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 5 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-round-50321",
+    "split": "verification",
+    "text": "Apply the House-v3 rounding convention. House-v3 unit conversion. Convert 4 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-both-50330",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 3 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  },
+  {
+    "id": "lib-7502-verification-units-both-50331",
+    "split": "verification",
+    "text": "Apply the House-v3 offset convention, then the House-v3 rounding convention. House-v3 unit conversion. Convert 6 millikelvin per watt to House-v3 units. Return only one integer.",
+    "world": 7502
+  }
+]

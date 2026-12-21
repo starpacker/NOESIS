@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "failed_rows": 0,
+  "labels": 2304,
+  "ok_rows": 2304,
+  "protocol_hash": "2bc2b3e09b89e9ec5dd5ee9c5c2698cafbfcc4834e4a25b9377a231cf1eb975f",
+  "protocol_locked_at": "2026-12-21T16:22:32Z",
+  "run_id": "lib-dev01",
+  "status": "PASS",
+  "study": "library",
+  "table_complete": true,
+  "unique_provider_prompts": 1260
+}

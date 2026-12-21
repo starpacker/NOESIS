@@ -1,0 +1,80 @@
+{
+  "condition_counts": {
+    "cross": 864,
+    "equal_length": 192,
+    "primary": 864,
+    "proxy_routing": 192,
+    "random_retirement": 192
+  },
+  "curve_gate": {
+    "bootstrap_reps": 5000,
+    "bootstrap_seed": 95101,
+    "cluster": "world x family x modifier (32 verification clusters)",
+    "mae_improvement_lb_gt": 0.0,
+    "metric": "verification primary curve relative MAE: equal-weight k mean |(pred_k-pred_8)-(obs_k-obs_8)|",
+    "primary_losses": [
+      "predicted_selection_peak_vs_verification_peak",
+      "selection_peak_vs_verification_peak",
+      "predicted_selection_peak_vs_selection_peak"
+    ],
+    "regret_ub_le": 0.02
+  },
+  "locked_at": "2026-12-21T16:22:32Z",
+  "model": {
+    "max_output": 512,
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "note": "labels are counterfactual action positions sharing identical prompt receipts; unique prompts estimate provider calls before retries",
+  "planned_labels": 2304,
+  "planned_unique_prompts": 1260,
+  "predictor": {
+    "coef": [
+      1.697527,
+      -0.886258,
+      5.399306,
+      -2.745941,
+      -0.106438,
+      -2.637678,
+      0.819683,
+      1.038263
+    ],
+    "feature_rule": "computed only from public parsed question text and activated atom set; hidden required/answer never used",
+    "features": [
+      "1",
+      "chosen_count",
+      "allreq",
+      "missing_required",
+      "other_family_units",
+      "wrong_modifier_units",
+      "right_modifier_units",
+      "other_units"
+    ],
+    "link": "logistic sigmoid",
+    "source": "old B1 development fit seeds 7601-7603 (design.json b1.predictor.coef), transferred frozen; no new-data fit",
+    "tie_rule": "smaller k or z"
+  },
+  "protocol_hash": "2bc2b3e09b89e9ec5dd5ee9c5c2698cafbfcc4834e4a25b9377a231cf1eb975f",
+  "run_id": "lib-dev01",
+  "study": "library",
+  "validation": {
+    "checked": 96,
+    "numeric_checks": [
+      {
+        "cells": 16,
+        "checked": 1600,
+        "disagreements": 0,
+        "seed": 7501
+      },
+      {
+        "cells": 16,
+        "checked": 1600,
+        "disagreements": 0,
+        "seed": 7502
+      }
+    ],
+    "offset_observable": 46,
+    "parse_mismatches": 0,
+    "round_observable": 43
+  }
+}
