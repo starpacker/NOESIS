@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -83,10 +84,11 @@ def quality(plan,events,rows):
     ok=(scheduled==360 and len(complete)>=342 and min(counts.values())>=114 and len(cells)==36 and min(cells.values())>=18
         and arm_stats['Bp']['complete']>=68 and all(v['complete'] and v['format']<=.05*v['complete'] for v in arm_stats.values()))
     return dict(scheduled=scheduled,complete=len(complete),by_model=counts,by_cell=cells,arms=arm_stats,
-                valid_pairs=sum(cells.values()),range_check=p.range_check(plan,events)),ok
+                valid_pairs=sum(cells.values()),pair_rows=len(rows),attempts=len(events),
+                planned_attempts=sum(len(b['arms']) for b in plan),range_check=p.range_check(plan,events)),ok
 
 
-def gates(pr,c,observed,acquired,summary,cost,validation,tests):
+def gates(pr,c,observed,acquired,summary,cost,validation,tests,replay_ok=False):
     mode=pr['mode']
     offline=mode!='live'
     result={}
@@ -98,24 +100,35 @@ def gates(pr,c,observed,acquired,summary,cost,validation,tests):
         result[name]=dict(observed=value,threshold=threshold,denominator=n,status=status,
                           reason=reason or ('met' if ok else 'threshold not met'),evidence_path=path)
     g0=validation['checked']>=2400 and not validation['disagreements'] and all(tests.values())
+    overall=summary.get('overall') or {}
+    g4_ok=bool(observed.get('scheduled')==360 and observed.get('pair_rows')==720
+               and len(observed.get('by_cell',{}))==36 and overall.get('status')=='ok'
+               and all(overall.get(k) is not None for k in ('h','lower','upper','R','D','p','r','d'))
+               and summary.get('bootstrap_reps')==stats.REPS)
+    g5_ok=bool(cost['withinAll'] and replay_ok and observed.get('attempts')==cost['requests']
+               and observed.get('scheduled')==360
+               and observed.get('attempts',0)>=observed.get('planned_attempts',1))
     gate('G0',dict(checked=validation['checked'],disagreements=validation['disagreements'],**tests),'2400, zero disagreements, all regressions and freeze',2400,g0,'validation.json')
     gate('G1',dict(slots=len(c['models']),generators=6,skills=12,levels=4,instances=120,lock=True),
          '3 versioned dev models, >=2 families, locked development design',120,not offline,'lock.json')
     gate('G2',observed,'360 scheduled, 342 complete, 114/model, 18/cell, 68 repeats, format <=5% per arm',360,acquired,'missing.csv')
     gate('G3',summary['range_observed'],'3 mixed generators [0.15,0.85] per model, both domains, gap >=0.10',6,summary['range_ok'],'range.csv')
-    gate('G4',dict(pairs=observed['valid_pairs'],bootstrap=summary['bootstrap_reps']),'paired algebra, missing bounds, repeat and power tables',720,
-         bool(observed['scheduled'] and not cost['unknown']),'effects.csv')
-    gate('G5',dict(attempts=cost['requests'],unknown=len(cost['unknown']),within=cost['withinAll']),
-         'all attempts reconciled, no unknown usage, within caps, replay identical',cost['requests'],cost['withinAll'],'costs.json')
+    gate('G4',dict(pairs=observed.get('pair_rows'),valid_pairs=observed['valid_pairs'],scheduled=observed['scheduled'],
+                   bootstrap=summary['bootstrap_reps'],algebra=overall.get('status'),
+                   missing_bounds=all(overall.get(k) is not None for k in ('lower','upper'))),
+         'paired algebra, missing bounds, repeat and power tables',720,g4_ok,'effects.csv')
+    gate('G5',dict(attempts=cost['requests'],known_events=observed.get('attempts'),unknown=len(cost['unknown']),
+                   within=cost['withinAll'],scheduled=observed['scheduled'],replay=replay_ok),
+         'all attempts reconciled, no unknown usage, within caps, replay identical',cost['requests'],g5_ok,'costs.json')
     passed=all(g['status']=='PASS' for g in result.values())
     action=('BLOCKED' if offline or not g0 else 'INCOMPLETE' if not acquired else
             'REVISE_RANGE' if not summary['range_ok'] else 'REVIEW' if passed else 'BLOCKED')
     return dict(mode=mode,gates=result,software_status=result['G0']['status'],live_status=result['G2']['status'],
                 measurement_status='PASS' if passed else action,cost_status=result['G5']['status'],next_action=action,
-                eligible_for_review_02=passed)
+                eligible_for_review_02=passed,replay_ok=bool(replay_ok))
 
 
-def replay(src,out):
+def replay(src,out,replay_ok=True):
     c,pr,plan=p.check(src)
     events=p.readlog(src)
     if (src/'pending').exists():
@@ -136,7 +149,7 @@ def replay(src,out):
     checks=p.load(src/'checks.json')
     p.write(out/'validation.json',validation)
     p.write(out/'summary.json',summary)
-    p.write(out/'gate.json',gates(pr,c,observed,ok,summary,cost,validation,checks))
+    p.write(out/'gate.json',gates(pr,c,observed,ok,summary,cost,validation,checks,replay_ok))
 
 
 def hashes(src):
@@ -148,22 +161,47 @@ def verify(src):
         raise ValueError('checksum mismatch')
     with tempfile.TemporaryDirectory() as tmp:
         dest=Path(tmp)
-        replay(src,dest)
+        gate=p.load(src/'gate.json') if (src/'gate.json').exists() else {}
+        replay(src,dest,replay_ok=bool(gate.get('replay_ok')))
         for f in dest.iterdir():
             if f.suffix!='.png' and f.read_bytes()!=(src/f.name).read_bytes():
                 raise ValueError('replay mismatch: '+f.name)
     print('verified',src)
 
 
+def freeze_check():
+    """Run frozen split verification only against a trusted root with seed."""
+    trusted=Path(os.getenv('NOESIS_FREEZE_ROOT','.'))
+    files=('benchmark.mjs','benchmark.lock.json','freeze.mjs')
+    if not (trusted/'.evaluation/seed').is_file():
+        return False
+    if not all((trusted/f).is_file() and (trusted/f).read_bytes()==Path(f).read_bytes() for f in files):
+        return False
+    return subprocess.run(['node','freeze.mjs'],cwd=trusted,capture_output=True).returncode==0
+
+
+def mark_replay_ok(src):
+    """After an independent replay matches, recompute gate with replay_ok=true."""
+    with tempfile.TemporaryDirectory() as tmp:
+        dest=Path(tmp)
+        replay(src,dest,replay_ok=True)
+        (src/'gate.json').write_bytes((dest/'gate.json').read_bytes())
+
+
 def analyze(src):
     if (src/'checksums.txt').exists():
         raise FileExistsError('sealed run')
     checks={}
-    for key,cmd in [('freeze',['node','freeze.mjs']),('node',['node','--test','phase00.test.mjs',*sorted(Path('experiments').glob('phase*/*.test.mjs'))]),
-                    ('python',[sys.executable,'-m','unittest','discover','-s','experiments/phase04r','-p','test_*.py'])]:
+    root=Path.cwd()
+    test_cmds=[('node',['node','--test','phase00.test.mjs',*map(str,sorted(root.glob('experiments/phase*/*.test.mjs')))]),
+               ('python',[sys.executable,'-m','unittest','discover','-s','experiments/phase04r','-p','test_*.py'])]
+    checks['freeze']=freeze_check()
+    for key,cmd in test_cmds:
         checks[key]=subprocess.run(cmd,capture_output=True).returncode==0
     p.write(src/'checks.json',checks)
-    replay(src,src)
+    replay(src,src,replay_ok=False)
+    verify(src)
+    mark_replay_ok(src)
     verify(src)
     with (src/'checksums.txt').open('x') as f:
         f.write(hashes(src))
