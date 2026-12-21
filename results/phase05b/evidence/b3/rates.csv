@@ -1,0 +1,16 @@
+condition,held_rate,held_n,seen_rate,seen_n,rule_bytes_max,prompt_bytes_max,violations
+autoskill,0.0,16,0.5,16,160,387,0
+bare,0.0,16,0.5,16,0,195,0
+composite,1.0,16,1.0,16,122,344,0
+equal_length,0.0,16,0.5,16,122,344,0
+full_memory,0.0,16,0.4375,16,99,326,0
+joint,0.0,16,1.0,16,149,375,0
+no_active_measurement,0.0,16,1.0,16,149,375,0
+no_composition,0.0,16,1.0,16,149,375,0
+no_forgetting,0.0,16,0.5,16,99,326,0
+no_interaction,0.0,16,1.0,16,149,375,0
+noesis,1.0,16,1.0,16,122,344,0
+parent_family,0.0,16,1.0,16,149,375,0
+parent_mod,0.25,16,0.0,16,95,322,0
+retrieval,0.0,16,1.0,16,149,375,0
+time_frequency,0.0,16,0.25,16,89,316,0

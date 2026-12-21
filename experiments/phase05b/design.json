@@ -1,0 +1,258 @@
+{
+  "b1": {
+    "flat_tolerance": 0.02,
+    "k_grid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "naive": "linear interpolation between the predicted G(0) and G(N)",
+    "per_cell": 6,
+    "predictor": {
+      "coef": [
+        1.697527,
+        -0.886258,
+        5.399306,
+        -2.745941,
+        -0.106438,
+        -2.637678,
+        0.819683,
+        1.038263
+      ],
+      "features": [
+        "1",
+        "k",
+        "allreq",
+        "missing_required",
+        "other_family_units",
+        "wrong_modifier_units",
+        "right_modifier_units",
+        "other_units"
+      ],
+      "interval": "cluster bootstrap over 16 cells (5000 reps) of predicted task probabilities at fixed coefficients; coefficient uncertainty reported separately via leave-one-dev-seed-out sensitivity",
+      "regularization": "ridge lambda=0.05 on non-intercept coefficients, fitted on dev seeds 7601-7603 only (48 tasks x 9 k = 432 binary observations), features fixed a priori"
+    },
+    "regret_definition": "reference peak is the k with maximum mean score on the independent verification split (ties smaller k); regret is verification mean(reference peak) minus verification mean(pre-locked predicted peak); 95% bound is a paired cell-cluster bootstrap of that fixed contrast",
+    "seed": 8501,
+    "selection_per_cell": 2,
+    "tie_rule": "smaller library",
+    "verification_per_cell": 4
+  },
+  "b2": {
+    "budgets_calls": {
+      "decision_value": 64,
+      "full_loo": 128,
+      "multi_fidelity": 64,
+      "random": 64,
+      "uncertainty": 64,
+      "uniform": 64
+    },
+    "candidates": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "V1",
+      "V2",
+      "V5",
+      "V6"
+    ],
+    "decision_rule": "include iff positive paired deltas > negative paired deltas (ties exclude)",
+    "eval_per_cell": 4,
+    "final_per_cell": 4,
+    "probe_per_candidate": 8,
+    "rule_budget_bytes": 700,
+    "seed": 8502,
+    "snapshot": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "strongest_simple": "uniform"
+  },
+  "b3": {
+    "autoskill_adaptation": "local /data/yjh/AutoSkill_work at recorded git HEAD; no LICENSE file found; render ORACLE_OP blocks for atoms, generalize_skill deterministic fallback (no API key), prune operation blocks in reverse canonical order until rule text <=160 bytes",
+    "capacity": "rule text bytes <=160 for valid methods; overflow reported separately",
+    "composition_comparator": "no_composition",
+    "conditions": [
+      "bare",
+      "retrieval",
+      "time_frequency",
+      "full_memory",
+      "autoskill",
+      "noesis",
+      "no_interaction",
+      "no_active_measurement",
+      "no_composition",
+      "no_forgetting",
+      "parent_family",
+      "parent_mod",
+      "joint",
+      "composite",
+      "equal_length"
+    ],
+    "did": "(noesis - no_composition) heldout minus (noesis - no_composition) seen_matched",
+    "experience_cells": "seen_all (8 cells x 2 tasks = 16)",
+    "experience_per_cell": 2,
+    "external_baseline": "autoskill",
+    "heldout_cells": [
+      [
+        "series",
+        "offset"
+      ],
+      [
+        "parallel",
+        "round"
+      ],
+      [
+        "flow",
+        "offset"
+      ],
+      [
+        "units",
+        "round"
+      ]
+    ],
+    "no_active_measurement": "no probes; static prior chooses joint (shortest rule-first representation)",
+    "no_interaction": "no experience feedback and no composition; uses joint atoms only",
+    "noesis_learning": "probe joint, parent_family, composite on 16 experience tasks via real LLM (48 calls max), select highest experience pass rate; ties prefer composite then parent_family then joint",
+    "primary_comparator": "strongest of frozen baselines {bare, retrieval, time_frequency, full_memory, autoskill} on heldout test set",
+    "primary_control_set": [
+      "bare",
+      "retrieval",
+      "time_frequency",
+      "full_memory",
+      "autoskill"
+    ],
+    "rule_budget_bytes": 160,
+    "seed": 8503,
+    "seen_all_cells": [
+      [
+        "series",
+        "none"
+      ],
+      [
+        "series",
+        "round"
+      ],
+      [
+        "parallel",
+        "none"
+      ],
+      [
+        "parallel",
+        "offset"
+      ],
+      [
+        "flow",
+        "none"
+      ],
+      [
+        "flow",
+        "round"
+      ],
+      [
+        "units",
+        "none"
+      ],
+      [
+        "units",
+        "offset"
+      ]
+    ],
+    "seen_degradation_comparator": "same primary control",
+    "seen_matched_cells": [
+      [
+        "series",
+        "none"
+      ],
+      [
+        "parallel",
+        "none"
+      ],
+      [
+        "flow",
+        "none"
+      ],
+      [
+        "units",
+        "none"
+      ]
+    ],
+    "test_cells": "heldout 4 cells x 4 + seen_matched 4 cells x 4 = 32",
+    "test_per_cell": 4
+  },
+  "b4": {
+    "change_window": 4,
+    "condition_definitions": {
+      "clear": "switch version only after an observed error in the previous window; starts family-only (no modifier rules), then flips old/new on errors",
+      "continue": "inherit current rule version; never adapts; starts old",
+      "local_active": "paired old/new probe after an observed error in the previous window; switch to whichever probe is correct",
+      "noesis": "paired old/new probe every window; switch to whichever probe is correct; if neither probe discriminates and previous window had errors, switch to new",
+      "periodic": "paired old/new probe every odd window; switch to whichever probe is correct; no adaptation in even windows",
+      "probe_task": "a single deterministic both-modifier task per window, disjoint from evaluation tasks; both old and new rule prompts are scored against the current true version"
+    },
+    "conditions": [
+      "continue",
+      "clear",
+      "periodic",
+      "local_active",
+      "noesis"
+    ],
+    "control_seed": 8505,
+    "controller_feedback": "after executing tasks in a window the controller receives binary correctness feedback per task (oracle outcome, no version label). Probe answers are scored against the current true convention; the controller never sees the change time or version name.",
+    "gates_note": "primary gate cumulative loss improvement 95% LB > 0 vs strongest simple; no-change degradation UB <= 2pp; zero hard violations (no answer/version leak, all prompts <=2048 bytes, all rule texts <=700 bytes, no duplicate receipt)",
+    "nochange_control": "same five conditions and reference on control seed 8505 with old rules in all windows; degradation is noesis minus strongest simple window-mean loss, 95% bootstrap upper bound",
+    "noesis": "paired old/new probe every window; switch to whichever probe answer is scored correct; if the two probe answers coincide and previous window had errors, switch to the alternative version (tie_break)",
+    "recovery_consecutive_windows": 2,
+    "reference_tolerance": 0.02,
+    "rule_budget_bytes": 700,
+    "seed": 8504,
+    "strongest_simple": "minimum cumulative loss among continue, clear, periodic, local_active on the change stream",
+    "tasks_per_window": 8,
+    "windows": 8
+  },
+  "locked_at": "2026-12-21T00:10:00Z",
+  "model": {
+    "accounting": "tokens",
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "thresholds": {
+    "b1_mae_improvement_lb_gt": 0.0,
+    "b1_regret_ub_le": 0.02,
+    "b2_decision_accuracy_ge": 0.9,
+    "b2_learning_token_reduction_ge": 0.7,
+    "b2_loss_ub_le": 0.02,
+    "b2_rollout_reduction_ge": 0.8,
+    "b2_token_saving_lb_gt": 0.0,
+    "b3_primary_lb_gt": 0.0,
+    "b3_primary_point_ge": 0.03,
+    "b3_seen_degradation_ub_le": 0.02,
+    "b4_loss_improvement_lb_gt": 0.0,
+    "b4_nochange_degradation_ub_le": 0.02
+  },
+  "utility": {
+    "lambda": 0.0,
+    "note": "token cost reported separately; no token penalty folded into pass-rate endpoints",
+    "primary": "pass_rate"
+  },
+  "version": "05B-v1"
+}

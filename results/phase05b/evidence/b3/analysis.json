@@ -1,0 +1,191 @@
+{
+  "autoskill": {
+    "autoskill/generalize.py": "2189ae050d7b2d4eef1157d59694291b44eb5b297d4c34f5d9625519c43aa300",
+    "autoskill/prune.py": "11740bdba8eec647729a1ebb4308d0504be9fa42ce75535a1ea14dc0fb1836f0",
+    "exists": true,
+    "git_head": "ccfe1669d3a9f461c20acc445eeabcbada6cc9f9",
+    "license_files": [],
+    "root": "/data/yjh/AutoSkill_work"
+  },
+  "composition_ablation": {
+    "clusters": 8,
+    "hi": 0.875,
+    "lo": 0.125,
+    "mean": 0.5,
+    "n": 32
+  },
+  "did": {
+    "hi": 1.0,
+    "lo": 1.0,
+    "point": 1.0
+  },
+  "experience": {
+    "rates": {
+      "composite": 1.0,
+      "joint": 0.5,
+      "parent_family": 0.5
+    },
+    "selected": "composite"
+  },
+  "gates": {
+    "composition_beats_no_composition": true,
+    "no_violations_or_capacity": true,
+    "primary_lb_gt_0": true,
+    "primary_point_ge_0_03": true,
+    "seen_degradation_ub_le_0_02": true
+  },
+  "primary": {
+    "clusters": 8,
+    "hi": 1.0,
+    "lo": 0.375,
+    "mean": 0.75,
+    "n": 32
+  },
+  "rates": {
+    "autoskill": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 387,
+      "rule_bytes_max": 160,
+      "seen": 0.5,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "bare": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 195,
+      "rule_bytes_max": 0,
+      "seen": 0.5,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "composite": {
+      "held": 1.0,
+      "held_n": 16,
+      "prompt_bytes_max": 344,
+      "rule_bytes_max": 122,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "equal_length": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 344,
+      "rule_bytes_max": 122,
+      "seen": 0.5,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "full_memory": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 326,
+      "rule_bytes_max": 99,
+      "seen": 0.4375,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "joint": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "no_active_measurement": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "no_composition": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "no_forgetting": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 326,
+      "rule_bytes_max": 99,
+      "seen": 0.5,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "no_interaction": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "noesis": {
+      "held": 1.0,
+      "held_n": 16,
+      "prompt_bytes_max": 344,
+      "rule_bytes_max": 122,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "parent_family": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "parent_mod": {
+      "held": 0.25,
+      "held_n": 16,
+      "prompt_bytes_max": 322,
+      "rule_bytes_max": 95,
+      "seen": 0.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "retrieval": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 375,
+      "rule_bytes_max": 149,
+      "seen": 1.0,
+      "seen_n": 16,
+      "violations": 0
+    },
+    "time_frequency": {
+      "held": 0.0,
+      "held_n": 16,
+      "prompt_bytes_max": 316,
+      "rule_bytes_max": 89,
+      "seen": 0.25,
+      "seen_n": 16,
+      "violations": 0
+    }
+  },
+  "seen_degradation": {
+    "clusters": 8,
+    "hi": -0.375,
+    "lo": -1.0,
+    "mean": -0.75,
+    "n": 32
+  },
+  "strongest_control": "bare",
+  "strongest_seen_control": "bare",
+  "violations": 0
+}

@@ -1,0 +1,15 @@
+{
+  "canonical_private_live_dirs": [
+    "results/phase05b/live/b1/seed8501",
+    "results/phase05b/live/b2/seed8502",
+    "results/phase05b/live/b3/seed8503",
+    "results/phase05b/live/b4/seed8504",
+    "results/phase05b/live/b4/seed8505"
+  ],
+  "credentials_included": false,
+  "generated_by": "experiments/phase05b/export_evidence.py",
+  "phase": "05B",
+  "raw_answers_included": false,
+  "raw_receipt_bodies_included": false,
+  "usd_known": false
+}

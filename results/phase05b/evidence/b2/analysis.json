@@ -1,0 +1,391 @@
+{
+  "decision_value": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 47954
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.40625,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 2553,
+      "output": 56,
+      "reasoning": 0,
+      "reasoning_known": 14,
+      "requests": 14,
+      "tokens": 2609,
+      "usd_upper_bound": null,
+      "wallMs": 25398
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.09375,
+      "mean": -0.03125,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 3,
+      "F": 3,
+      "G": 0,
+      "H": 0,
+      "V1": 0,
+      "V2": 0,
+      "V5": 1,
+      "V6": 0
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 16121,
+    "wrong": []
+  },
+  "full_loo": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 41533
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.4375,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 23426,
+      "output": 512,
+      "reasoning": 0,
+      "reasoning_known": 128,
+      "requests": 128,
+      "tokens": 23938,
+      "usd_upper_bound": null,
+      "wallMs": 90536
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.15625,
+      "mean": -0.0625,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 8,
+      "F": 8,
+      "G": 8,
+      "H": 8,
+      "V1": 8,
+      "V2": 8,
+      "V5": 8,
+      "V6": 8
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 37450,
+    "wrong": []
+  },
+  "gates": {
+    "decision_accuracy_ge_0_90": true,
+    "learning_token_reduction_ge_0_70": true,
+    "loss_ub_le_0_02": true,
+    "rollout_reduction_ge_0_80": true,
+    "token_saving_lb_gt_0": true
+  },
+  "label_truth": {
+    "E": 5,
+    "F": 3,
+    "G": 0,
+    "H": 0,
+    "V1": 0,
+    "V2": 0,
+    "V5": -3,
+    "V6": 0
+  },
+  "multi_fidelity": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 39470
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.390625,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11550,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 11806,
+      "usd_upper_bound": null,
+      "wallMs": 55551
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.046875,
+      "mean": -0.015625,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 10,
+      "F": 10,
+      "G": 2,
+      "H": 2,
+      "V1": 2,
+      "V2": 2,
+      "V5": 2,
+      "V6": 2
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 25318,
+    "wrong": []
+  },
+  "random": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 40663
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.40625,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11814,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 12070,
+      "usd_upper_bound": null,
+      "wallMs": 45709
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.078125,
+      "mean": -0.03125,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 4,
+      "F": 4,
+      "G": 4,
+      "H": 4,
+      "V1": 4,
+      "V2": 4,
+      "V5": 4,
+      "V6": 4
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 25582,
+    "wrong": []
+  },
+  "secondary": {
+    "decision_requests": 14,
+    "decision_tokens": 2609,
+    "full_loo_requests": 128,
+    "full_loo_tokens": 23938,
+    "rollout_reduction_vs_full_loo": 0.890625,
+    "token_reduction_vs_full_loo": 0.891010109449411
+  },
+  "token_saving_vs_uniform": {
+    "hi": 0.96875,
+    "lo": 0.53125,
+    "mean": 0.7837008787929033,
+    "rep_token_ratio": true,
+    "strategy_calls": 14,
+    "strategy_tokens": 2609,
+    "uniform_calls": 64,
+    "uniform_tokens": 12062
+  },
+  "uncertainty": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 50839
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.390625,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11726,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 11982,
+      "usd_upper_bound": null,
+      "wallMs": 66884
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.046875,
+      "mean": -0.015625,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 3,
+      "F": 3,
+      "G": 4,
+      "H": 4,
+      "V1": 4,
+      "V2": 4,
+      "V5": 5,
+      "V6": 5
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 25494,
+    "wrong": []
+  },
+  "uniform": {
+    "accuracy": 1.0,
+    "correct": 8,
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 49870
+    },
+    "decisions": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "eval_pass_rate": 0.4375,
+    "learning_costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11806,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 12062,
+      "usd_upper_bound": null,
+      "wallMs": 52216
+    },
+    "loss_vs_reference": {
+      "clusters": 16,
+      "hi": 0.0,
+      "lo": -0.15625,
+      "mean": -0.0625,
+      "reps": 5000
+    },
+    "probes": {
+      "E": 4,
+      "F": 4,
+      "G": 4,
+      "H": 4,
+      "V1": 4,
+      "V2": 4,
+      "V5": 4,
+      "V6": 4
+    },
+    "reference_pass_rate": 0.375,
+    "total_tokens": 25574,
+    "wrong": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "correction_costs": {
+    "cached_known": 0,
+    "failed": 0,
+    "input": 2852,
+    "output": 128,
+    "reasoning": 0,
+    "reasoning_known": 32,
+    "requests": 32,
+    "tokens": 2980,
+    "usd_upper_bound": null,
+    "wallMs": 9142
+  },
+  "correction_rows": 32,
+  "final_reference_by_window": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0
+  },
+  "issue": "The first control-seed reference run used new prompts in windows 4-7 while scoring against the old convention. The original control reference rows are retained as sealed; a fresh 32-call reference-correction run (windows 4-7) was collected with old prompts and is merged in the final reanalysis.",
+  "reference_correction_used": true
+}

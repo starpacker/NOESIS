@@ -1,0 +1,2268 @@
+{
+  "decision_value": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 2553,
+      "output": 56,
+      "reasoning": 0,
+      "reasoning_known": 14,
+      "requests": 14,
+      "tokens": 2609,
+      "usd_upper_bound": null,
+      "wallMs": 25398
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7003"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-offset-7011"
+          }
+        ],
+        "pos": 2,
+        "probes": 3
+      },
+      "F": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-round-7102"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7103"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          }
+        ],
+        "pos": 2,
+        "probes": 3
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [],
+        "include": false,
+        "neg": 0,
+        "observed": [],
+        "pos": 0,
+        "probes": 0
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [],
+        "include": false,
+        "neg": 0,
+        "observed": [],
+        "pos": 0,
+        "probes": 0
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [],
+        "include": false,
+        "neg": 0,
+        "observed": [],
+        "pos": 0,
+        "probes": 0
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [],
+        "include": false,
+        "neg": 0,
+        "observed": [],
+        "pos": 0,
+        "probes": 0
+      },
+      "V5": {
+        "delta_sum": -1,
+        "deltas": [
+          -1
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7600"
+          }
+        ],
+        "pos": 0,
+        "probes": 1
+      },
+      "V6": {
+        "delta_sum": 0,
+        "deltas": [],
+        "include": false,
+        "neg": 0,
+        "observed": [],
+        "pos": 0,
+        "probes": 0
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "decision_value"
+  },
+  "full_loo": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 23426,
+      "output": 512,
+      "reasoning": 0,
+      "reasoning_known": 128,
+      "requests": 128,
+      "tokens": 23938,
+      "usd_upper_bound": null,
+      "wallMs": 90536
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 4,
+        "deltas": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7003"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-offset-7011"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7013"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-offset-7021"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "flow-both-7023"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 6,
+            "task": "units-offset-7031"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7033"
+          }
+        ],
+        "pos": 4,
+        "probes": 8
+      },
+      "F": {
+        "delta_sum": 4,
+        "deltas": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-round-7102"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7103"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7113"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-round-7122"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "flow-both-7123"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 6,
+            "task": "units-round-7132"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7133"
+          }
+        ],
+        "pos": 4,
+        "probes": 8
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7200"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7201"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7202"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7203"
+          },
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 4,
+            "task": "series-none-9204"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "series-offset-9205"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "series-round-9206"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "series-both-9207"
+          }
+        ],
+        "pos": 0,
+        "probes": 8
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7300"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7301"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7302"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7303"
+          },
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 4,
+            "task": "parallel-none-7310"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "parallel-offset-7311"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "parallel-round-7312"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-7313"
+          }
+        ],
+        "pos": 0,
+        "probes": 8
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7400"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7401"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7402"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7403"
+          },
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 4,
+            "task": "series-none-9404"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "series-offset-9405"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "series-round-9406"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "series-both-9407"
+          }
+        ],
+        "pos": 0,
+        "probes": 8
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "parallel-none-7510"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "parallel-offset-7511"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "parallel-round-7512"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7513"
+          },
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 4,
+            "task": "parallel-none-9504"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "parallel-offset-9505"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "parallel-round-9506"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-9507"
+          }
+        ],
+        "pos": 0,
+        "probes": 8
+      },
+      "V5": {
+        "delta_sum": -2,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 2,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7600"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7601"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7602"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7603"
+          },
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 4,
+            "task": "parallel-none-7610"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "parallel-offset-7611"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "parallel-round-7612"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-7613"
+          }
+        ],
+        "pos": 0,
+        "probes": 8
+      },
+      "V6": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0
+        ],
+        "include": false,
+        "neg": 2,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7700"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7701"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7702"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7703"
+          },
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 4,
+            "task": "parallel-none-7710"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "parallel-offset-7711"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 6,
+            "task": "parallel-round-7712"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-7713"
+          }
+        ],
+        "pos": 1,
+        "probes": 8
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "full_loo"
+  },
+  "multi_fidelity": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11550,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 11806,
+      "usd_upper_bound": null,
+      "wallMs": 55551
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 6,
+        "deltas": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7003"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-offset-7011"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7013"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-offset-7021"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "flow-both-7023"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 6,
+            "task": "units-offset-7031"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7033"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 8,
+            "task": "series-offset-9008"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 9,
+            "task": "parallel-offset-9009"
+          }
+        ],
+        "pos": 6,
+        "probes": 10
+      },
+      "F": {
+        "delta_sum": 6,
+        "deltas": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-round-7102"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7103"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7113"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-round-7122"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "flow-both-7123"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 6,
+            "task": "units-round-7132"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7133"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 8,
+            "task": "series-round-9108"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 9,
+            "task": "parallel-round-9109"
+          }
+        ],
+        "pos": 6,
+        "probes": 10
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7200"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7201"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7300"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7301"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7400"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7401"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "parallel-none-7510"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "parallel-offset-7511"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      },
+      "V5": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7600"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7601"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      },
+      "V6": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7700"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7701"
+          }
+        ],
+        "pos": 0,
+        "probes": 2
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "multi_fidelity"
+  },
+  "random": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11814,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 12070,
+      "usd_upper_bound": null,
+      "wallMs": 45709
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-offset-7021"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "flow-both-7023"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7033"
+          }
+        ],
+        "pos": 2,
+        "probes": 4
+      },
+      "F": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7113"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 4,
+            "task": "flow-round-7122"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "units-both-7133"
+          }
+        ],
+        "pos": 2,
+        "probes": 4
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7202"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7203"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "series-offset-9205"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "series-both-9207"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7301"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7303"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 5,
+            "task": "parallel-offset-7311"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "parallel-round-7312"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7400"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7401"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7403"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "series-both-9407"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "parallel-none-7510"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "parallel-round-7512"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7513"
+          },
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 4,
+            "task": "parallel-none-9504"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V5": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7601"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7602"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 6,
+            "task": "parallel-round-7612"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-7613"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V6": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7700"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7702"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7703"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 7,
+            "task": "parallel-both-7713"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "random"
+  },
+  "uncertainty": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11726,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 11982,
+      "usd_upper_bound": null,
+      "wallMs": 66884
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7003"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-offset-7011"
+          }
+        ],
+        "pos": 2,
+        "probes": 3
+      },
+      "F": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-round-7102"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7103"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          }
+        ],
+        "pos": 2,
+        "probes": 3
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7200"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7201"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7202"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7203"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7300"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7301"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7302"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7303"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7400"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7401"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7402"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7403"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "parallel-none-7510"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "parallel-offset-7511"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "parallel-round-7512"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7513"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V5": {
+        "delta_sum": -2,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "include": false,
+        "neg": 2,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7600"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7601"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7602"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7603"
+          },
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 4,
+            "task": "parallel-none-7610"
+          }
+        ],
+        "pos": 0,
+        "probes": 5
+      },
+      "V6": {
+        "delta_sum": -2,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "include": false,
+        "neg": 2,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7700"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7701"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7702"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7703"
+          },
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 4,
+            "task": "parallel-none-7710"
+          }
+        ],
+        "pos": 0,
+        "probes": 5
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "uncertainty"
+  },
+  "uniform": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 11806,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 12062,
+      "usd_upper_bound": null,
+      "wallMs": 52216
+    },
+    "decisions": {
+      "E": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-offset-7001"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7003"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-offset-7011"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7013"
+          }
+        ],
+        "pos": 2,
+        "probes": 4
+      },
+      "F": {
+        "delta_sum": 2,
+        "deltas": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "include": true,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 0,
+            "task": "series-round-7102"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-both-7103"
+          },
+          {
+            "add": 1,
+            "base": 0,
+            "delta": 1,
+            "idx": 2,
+            "task": "parallel-round-7112"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7113"
+          }
+        ],
+        "pos": 2,
+        "probes": 4
+      },
+      "G": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7200"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7201"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7202"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7203"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "H": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7300"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7301"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7302"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7303"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V1": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "series-none-7400"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7401"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7402"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7403"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V2": {
+        "delta_sum": 0,
+        "deltas": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 0,
+        "observed": [
+          {
+            "add": 1,
+            "base": 1,
+            "delta": 0,
+            "idx": 0,
+            "task": "parallel-none-7510"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "parallel-offset-7511"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "parallel-round-7512"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "parallel-both-7513"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V5": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7600"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7601"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7602"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7603"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      },
+      "V6": {
+        "delta_sum": -1,
+        "deltas": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "include": false,
+        "neg": 1,
+        "observed": [
+          {
+            "add": 0,
+            "base": 1,
+            "delta": -1,
+            "idx": 0,
+            "task": "series-none-7700"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 1,
+            "task": "series-offset-7701"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 2,
+            "task": "series-round-7702"
+          },
+          {
+            "add": 0,
+            "base": 0,
+            "delta": 0,
+            "idx": 3,
+            "task": "series-both-7703"
+          }
+        ],
+        "pos": 0,
+        "probes": 4
+      }
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "seed": 8502,
+    "strategy": "uniform"
+  }
+}

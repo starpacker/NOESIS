@@ -1,0 +1,1025 @@
+{
+  "conditions": {
+    "clear": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 5560,
+        "output": 256,
+        "reasoning": 0,
+        "reasoning_known": 64,
+        "requests": 64,
+        "tokens": 5816,
+        "usd_upper_bound": null,
+        "wallMs": 43431
+      },
+      "cumulative_loss": 1.625,
+      "cumulative_loss_post": 0.625,
+      "detection_lag": 0,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "changed_by": null,
+          "errors": 8,
+          "loss": 1.0,
+          "pass_rate": 0.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "family",
+          "window": 0
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "new",
+          "window": 4
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "new",
+          "window": 5
+        },
+        {
+          "changed_by": null,
+          "errors": 5,
+          "loss": 0.625,
+          "pass_rate": 0.375,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "new",
+          "window": 7
+        }
+      ],
+      "probe_calls": 0,
+      "recovered": true,
+      "recovery_window": 0,
+      "retained_skills": 1.0
+    },
+    "continue": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 5704,
+        "output": 262,
+        "reasoning": 0,
+        "reasoning_known": 64,
+        "requests": 64,
+        "tokens": 5966,
+        "usd_upper_bound": null,
+        "wallMs": 39081
+      },
+      "cumulative_loss": 1.5,
+      "cumulative_loss_post": 1.5,
+      "detection_lag": null,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "changed_by": null,
+          "errors": 6,
+          "loss": 0.75,
+          "pass_rate": 0.25,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "changed_by": null,
+          "errors": 5,
+          "loss": 0.625,
+          "pass_rate": 0.375,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "changed_by": null,
+          "errors": 2,
+          "loss": 0.125,
+          "pass_rate": 0.75,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 0,
+      "recovered": false,
+      "recovery_window": null,
+      "retained_skills": 1.0
+    },
+    "local_active": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 6148,
+        "output": 272,
+        "reasoning": 0,
+        "reasoning_known": 68,
+        "requests": 68,
+        "tokens": 6420,
+        "usd_upper_bound": null,
+        "wallMs": 49407
+      },
+      "cumulative_loss": 0.0,
+      "cumulative_loss_post": 0.0,
+      "detection_lag": 0,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "changed_by": "probe",
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "new",
+          "window": 4
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "new",
+          "window": 5
+        },
+        {
+          "changed_by": "probe",
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "new",
+          "window": 6
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 0.875,
+          "version": "new",
+          "window": 7
+        }
+      ],
+      "probe_calls": 4,
+      "recovered": true,
+      "recovery_window": 0,
+      "retained_skills": 1.0
+    },
+    "noesis": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 7552,
+        "output": 320,
+        "reasoning": 0,
+        "reasoning_known": 80,
+        "requests": 80,
+        "tokens": 7872,
+        "usd_upper_bound": null,
+        "wallMs": 100567
+      },
+      "cumulative_loss": 0.125,
+      "cumulative_loss_post": 0.125,
+      "detection_lag": 0,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "changed_by": "probe",
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "changed_by": "probe",
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "new",
+          "window": 4
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "new",
+          "window": 5
+        },
+        {
+          "changed_by": "probe",
+          "errors": 1,
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "new",
+          "window": 6
+        },
+        {
+          "changed_by": "probe",
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "new",
+          "window": 7
+        }
+      ],
+      "probe_calls": 16,
+      "recovered": true,
+      "recovery_window": 0,
+      "retained_skills": 1.0
+    },
+    "periodic": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 6664,
+        "output": 288,
+        "reasoning": 0,
+        "reasoning_known": 72,
+        "requests": 72,
+        "tokens": 6952,
+        "usd_upper_bound": null,
+        "wallMs": 50259
+      },
+      "cumulative_loss": 1.375,
+      "cumulative_loss_post": 1.375,
+      "detection_lag": 3,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "changed_by": null,
+          "errors": 0,
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "changed_by": "probe",
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "changed_by": null,
+          "errors": 6,
+          "loss": 0.75,
+          "pass_rate": 0.25,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "changed_by": null,
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "changed_by": null,
+          "errors": 5,
+          "loss": 0.625,
+          "pass_rate": 0.375,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "changed_by": "probe",
+          "errors": 1,
+          "loss": 0.0,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 0.875,
+          "version": "new",
+          "window": 7
+        }
+      ],
+      "probe_calls": 8,
+      "recovered": false,
+      "recovery_window": null,
+      "retained_skills": 1.0
+    }
+  },
+  "gates": {
+    "all": false,
+    "cumulative_loss_improvement_lb_gt_0": false,
+    "nochange_degradation_ub_le_0_02": true,
+    "post_change_improvement_lb_gt_0": false,
+    "zero_hard_violations": true
+  },
+  "improvement_post_vs_strongest": {
+    "hi": 0.0,
+    "lo": -0.09375,
+    "mean": -0.03125,
+    "point": -0.125,
+    "reps": 5000,
+    "windows": 4
+  },
+  "improvement_vs_strongest": {
+    "hi": 0.0,
+    "lo": -0.046875,
+    "mean": -0.015625,
+    "point": -0.125,
+    "reps": 5000,
+    "windows": 8
+  },
+  "nochange_control": {
+    "clear": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 5560,
+        "output": 256,
+        "reasoning": 0,
+        "reasoning_known": 64,
+        "requests": 64,
+        "tokens": 5816,
+        "usd_upper_bound": null,
+        "wallMs": 50562
+      },
+      "cumulative_loss": 3.25,
+      "false_alarms": 2,
+      "per_window": [
+        {
+          "loss": 1.0,
+          "pass_rate": 0.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "family",
+          "window": 0
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "loss": 0.875,
+          "pass_rate": 0.125,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "new",
+          "window": 4
+        },
+        {
+          "loss": 0.25,
+          "pass_rate": 0.75,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "loss": 0.875,
+          "pass_rate": 0.125,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "new",
+          "window": 6
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 0
+    },
+    "continue": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 5704,
+        "output": 256,
+        "reasoning": 0,
+        "reasoning_known": 64,
+        "requests": 64,
+        "tokens": 5960,
+        "usd_upper_bound": null,
+        "wallMs": 43664
+      },
+      "cumulative_loss": 0.5,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "loss": 0.25,
+          "pass_rate": 0.75,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 0
+    },
+    "local_active": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 6148,
+        "output": 272,
+        "reasoning": 0,
+        "reasoning_known": 68,
+        "requests": 68,
+        "tokens": 6420,
+        "usd_upper_bound": null,
+        "wallMs": 80034
+      },
+      "cumulative_loss": 0.375,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 4
+    },
+    "nochange_degradation_vs_strongest": {
+      "correction_costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 2852,
+        "output": 128,
+        "reasoning": 0,
+        "reasoning_known": 32,
+        "requests": 32,
+        "tokens": 2980,
+        "usd_upper_bound": null,
+        "wallMs": 9142
+      },
+      "definition": "paired task pass-rate difference (strongest_simple - noesis), positive = noesis worse",
+      "hi": 0.0,
+      "lo": 0.0,
+      "mean": 0.0,
+      "reference_by_window": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0
+      },
+      "reference_correction_used": true,
+      "strongest_simple": "periodic"
+    },
+    "noesis": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 7552,
+        "output": 320,
+        "reasoning": 0,
+        "reasoning_known": 80,
+        "requests": 80,
+        "tokens": 7872,
+        "usd_upper_bound": null,
+        "wallMs": 41108
+      },
+      "cumulative_loss": 0.375,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 16
+    },
+    "periodic": {
+      "costs": {
+        "cached_known": 0,
+        "failed": 0,
+        "input": 6664,
+        "output": 288,
+        "reasoning": 0,
+        "reasoning_known": 72,
+        "requests": 72,
+        "tokens": 6952,
+        "usd_upper_bound": null,
+        "wallMs": 52389
+      },
+      "cumulative_loss": 0.375,
+      "false_alarms": 0,
+      "per_window": [
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 0
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 1
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 2
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 3
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 4
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 5
+        },
+        {
+          "loss": 0.0,
+          "pass_rate": 1.0,
+          "probes": 0,
+          "reference": 1.0,
+          "version": "old",
+          "window": 6
+        },
+        {
+          "loss": 0.125,
+          "pass_rate": 0.875,
+          "probes": 1,
+          "reference": 1.0,
+          "version": "old",
+          "window": 7
+        }
+      ],
+      "probe_calls": 8
+    },
+    "violation_audit": {
+      "attempts": 412,
+      "max_prompt_bytes": 537,
+      "max_rule_bytes": 140,
+      "n_violations": 0,
+      "planned": 412,
+      "unique_receipts": 412,
+      "violations": [],
+      "zero_hard_violations": true
+    }
+  },
+  "reference": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.875,
+    "4": 1.0,
+    "5": 0.875,
+    "6": 1.0,
+    "7": 0.875
+  },
+  "strongest_simple": "local_active",
+  "violation_audit": {
+    "attempts": 412,
+    "max_prompt_bytes": 537,
+    "max_rule_bytes": 140,
+    "n_violations": 0,
+    "planned": 412,
+    "unique_receipts": 412,
+    "violations": [],
+    "zero_hard_violations": true
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "curve": [
+    {
+      "hi": 0.14675489193559277,
+      "k": 0,
+      "lo": 0.03186511101734808,
+      "pred": 0.0827328378553826
+    },
+    {
+      "hi": 0.5328535920791811,
+      "k": 1,
+      "lo": 0.13682712089952348,
+      "pred": 0.3149131970065126
+    },
+    {
+      "hi": 0.9421221668601335,
+      "k": 2,
+      "lo": 0.5580591813483292,
+      "pred": 0.7773497508898549
+    },
+    {
+      "hi": 0.995001792156124,
+      "k": 3,
+      "lo": 0.9906724868391655,
+      "pred": 0.9929455666648002
+    },
+    {
+      "hi": 0.9866640483812265,
+      "k": 4,
+      "lo": 0.9753130026525992,
+      "pred": 0.9812771600695486
+    },
+    {
+      "hi": 0.9353028054133095,
+      "k": 5,
+      "lo": 0.6995996782766208,
+      "pred": 0.8325701722364935
+    },
+    {
+      "hi": 0.6256947497514779,
+      "k": 6,
+      "lo": 0.2895993653259639,
+      "pred": 0.4503239402370998
+    },
+    {
+      "hi": 0.6470916737846469,
+      "k": 7,
+      "lo": 0.30674439847062224,
+      "pred": 0.47126975923507514
+    },
+    {
+      "hi": 0.6684782110950708,
+      "k": 8,
+      "lo": 0.319396174486077,
+      "pred": 0.49244971065138105
+    }
+  ],
+  "flat_tolerance": 0.02,
+  "k_grid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "library": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "naive": [
+    {
+      "k": 0,
+      "naive": 0.0827328378553826
+    },
+    {
+      "k": 1,
+      "naive": 0.13394744695488242
+    },
+    {
+      "k": 2,
+      "naive": 0.18516205605438224
+    },
+    {
+      "k": 3,
+      "naive": 0.236376665153882
+    },
+    {
+      "k": 4,
+      "naive": 0.2875912742533818
+    },
+    {
+      "k": 5,
+      "naive": 0.33880588335288164
+    },
+    {
+      "k": 6,
+      "naive": 0.3900204924523814
+    },
+    {
+      "k": 7,
+      "naive": 0.4412351015518812
+    },
+    {
+      "k": 8,
+      "naive": 0.49244971065138105
+    }
+  ],
+  "peak": 3,
+  "per_cell": 6,
+  "predictor": {
+    "coef": [
+      1.697527,
+      -0.886258,
+      5.399306,
+      -2.745941,
+      -0.106438,
+      -2.637678,
+      0.819683,
+      1.038263
+    ],
+    "features": [
+      "1",
+      "k",
+      "allreq",
+      "missing_required",
+      "other_family_units",
+      "wrong_modifier_units",
+      "right_modifier_units",
+      "other_units"
+    ],
+    "interval": "cluster bootstrap over 16 cells (5000 reps) of predicted task probabilities at fixed coefficients; coefficient uncertainty reported separately via leave-one-dev-seed-out sensitivity",
+    "regularization": "ridge lambda=0.05 on non-intercept coefficients, fitted on dev seeds 7601-7603 only (48 tasks x 9 k = 432 binary observations), features fixed a priori"
+  },
+  "seed": 8501,
+  "tie_rule": "smaller library"
+}

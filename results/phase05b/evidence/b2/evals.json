@@ -1,0 +1,3306 @@
+{
+  "decision_value": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 47954
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "full_loo": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 41533
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "multi_fidelity": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 39470
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "family": "series",
+        "modifier": "round",
+        "score": 0,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "random": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 40663
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 0,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "reference": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 40414
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 0,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "family": "series",
+        "modifier": "round",
+        "score": 0,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "uncertainty": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 50839
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 0,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  },
+  "uniform": {
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 13256,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 13512,
+      "usd_upper_bound": null,
+      "wallMs": 49870
+    },
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "rows": [
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5000"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5001"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5002"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "none",
+        "score": 0,
+        "task": "series-none-5003"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5010"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5011"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5012"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "offset",
+        "score": 0,
+        "task": "series-offset-5013"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5020"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5021"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5022"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "round",
+        "score": 1,
+        "task": "series-round-5023"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5030"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5031"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5032"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "series",
+        "modifier": "both",
+        "score": 1,
+        "task": "series-both-5033"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5100"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5101"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5102"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "parallel",
+        "modifier": "none",
+        "score": 0,
+        "task": "parallel-none-5103"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5110"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5111"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5112"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "offset",
+        "score": 0,
+        "task": "parallel-offset-5113"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5120"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5121"
+      },
+      {
+        "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 1,
+        "task": "parallel-round-5122"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "round",
+        "score": 0,
+        "task": "parallel-round-5123"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5130"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5131"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5132"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "parallel",
+        "modifier": "both",
+        "score": 1,
+        "task": "parallel-both-5133"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5200"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5201"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5202"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "none",
+        "score": 0,
+        "task": "flow-none-5203"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5210"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5211"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5212"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "offset",
+        "score": 0,
+        "task": "flow-offset-5213"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5220"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5221"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5222"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "round",
+        "score": 1,
+        "task": "flow-round-5223"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5230"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5231"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5232"
+      },
+      {
+        "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+        "family": "flow",
+        "modifier": "both",
+        "score": 1,
+        "task": "flow-both-5233"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5300"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5301"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5302"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "none",
+        "score": 0,
+        "task": "units-none-5303"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5310"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5311"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5312"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "offset",
+        "score": 0,
+        "task": "units-offset-5313"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5320"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5321"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 1,
+        "task": "units-round-5322"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "round",
+        "score": 0,
+        "task": "units-round-5323"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5330"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5331"
+      },
+      {
+        "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5332"
+      },
+      {
+        "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "family": "units",
+        "modifier": "both",
+        "score": 1,
+        "task": "units-both-5333"
+      }
+    ]
+  }
+}

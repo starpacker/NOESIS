@@ -1,0 +1,25 @@
+{
+  "note": "Read-only audit of sealed B4 shards: planned calls, receipt reconciliation, duplicate receipts, pending/interrupted/failed markers, prompt/rule byte limits and version-leak strings. Both seeds report zero hard violations.",
+  "seeds": {
+    "8504": {
+      "attempts": 412,
+      "max_prompt_bytes": 537,
+      "max_rule_bytes": 140,
+      "n_violations": 0,
+      "planned": 412,
+      "unique_receipts": 412,
+      "violations": [],
+      "zero_hard_violations": true
+    },
+    "8505": {
+      "attempts": 412,
+      "max_prompt_bytes": 537,
+      "max_rule_bytes": 140,
+      "n_violations": 0,
+      "planned": 412,
+      "unique_receipts": 412,
+      "violations": [],
+      "zero_hard_violations": true
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "combined_05a_05b": {
+    "failed": 0,
+    "input": 1041134,
+    "output": 36036,
+    "requests": 7962,
+    "tokens": 1077170
+  },
+  "phase05a_01_live": {
+    "failed": 0,
+    "input": 4173,
+    "output": 510,
+    "requests": 76,
+    "tokens": 4683
+  },
+  "phase05a_02_clean_streams": {
+    "input": 67563,
+    "output": 4464,
+    "requests": 810,
+    "tokens": 72027
+  },
+  "phase05a_02_dev_superseded": {
+    "input": 84331,
+    "output": 6341,
+    "requests": 1084,
+    "tokens": 90672
+  },
+  "phase05a_02_total": {
+    "failed": 0,
+    "input": 151894,
+    "output": 10805,
+    "requests": 1894,
+    "tokens": 162699
+  },
+  "phase05a_total": {
+    "failed": 0,
+    "input": 156067,
+    "output": 11315,
+    "requests": 1970,
+    "tokens": 167382
+  },
+  "phase05b_confirm": {
+    "failed": 0,
+    "input": 443387,
+    "output": 13091,
+    "requests": 3222,
+    "tokens": 456478
+  },
+  "phase05b_dev": {
+    "failed": 0,
+    "input": 441680,
+    "output": 11630,
+    "requests": 2770,
+    "tokens": 453310
+  },
+  "phase05b_total": {
+    "failed": 0,
+    "input": 885067,
+    "output": 24721,
+    "requests": 5992,
+    "tokens": 909788
+  },
+  "private_ledger": {
+    "known_total_tokens": 418186,
+    "known_usage_rows": 713,
+    "note": "The private ledger is separate from the per-experiment attempts accounting and includes older/other calls; it is never committed. Earlier PHASE05A_01 reporting only counted the usage schema (392,543 tokens / 77 unknown); the corrected ledger read including usaged is 713 known rows / 418,186 tokens and 10 unknown rows.",
+    "rows": 723,
+    "unknown_rows": 10,
+    "usage_schema": {
+      "input": 88351,
+      "output": 304192,
+      "rows": 646,
+      "tokens": 392543
+    },
+    "usaged_schema": {
+      "input": 6935,
+      "output": 18708,
+      "rows": 67,
+      "tokens": 25643
+    }
+  },
+  "usd_note": "No verified provider tariff was available. All recorded costs have usd_upper_bound=null; token counts are not USD and are not a correctness claim."
+}

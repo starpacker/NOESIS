@@ -1,0 +1,8 @@
+{
+  "canonical_b4_requests": 856,
+  "canonical_b4_tokens": 80946,
+  "description": "An earlier buggy B4 live run (before the scoring/reference fixes) was deleted before the clean rerun; its calls are excluded from canonical B4 results and from the 05B confirmatory totals, but are disclosed for full accounting.",
+  "note": "Historical accounting only; raw buggy data was intentionally removed.",
+  "requests": 405,
+  "tokens": 38405
+}

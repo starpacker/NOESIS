@@ -1,0 +1,394 @@
+{
+  "costs": {
+    "cached_known": 0,
+    "failed": 0,
+    "input": 23426,
+    "output": 512,
+    "reasoning": 0,
+    "reasoning_known": 128,
+    "requests": 128,
+    "tokens": 23938,
+    "usd_upper_bound": null,
+    "wallMs": 90878
+  },
+  "high_budget_library": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "labels": {
+    "E": {
+      "add": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "base": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 5,
+      "deltas": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "include": true,
+      "neg": 0,
+      "pos": 5,
+      "tasks": [
+        "series-offset-9501",
+        "series-both-9503",
+        "parallel-offset-9511",
+        "parallel-both-9513",
+        "flow-offset-9521",
+        "flow-both-9523",
+        "units-offset-9531",
+        "units-both-9533"
+      ]
+    },
+    "F": {
+      "add": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 3,
+      "deltas": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "include": true,
+      "neg": 0,
+      "pos": 3,
+      "tasks": [
+        "series-round-9602",
+        "series-both-9603",
+        "parallel-round-9612",
+        "parallel-both-9613",
+        "flow-round-9622",
+        "flow-both-9623",
+        "units-round-9632",
+        "units-both-9633"
+      ]
+    },
+    "G": {
+      "add": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "delta_sum": 0,
+      "deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "include": false,
+      "neg": 0,
+      "pos": 0,
+      "tasks": [
+        "series-none-9700",
+        "series-offset-9701",
+        "series-round-9702",
+        "series-both-9703",
+        "series-none-9904",
+        "series-offset-9905",
+        "series-round-9906",
+        "series-both-9907"
+      ]
+    },
+    "H": {
+      "add": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 0,
+      "deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "include": false,
+      "neg": 0,
+      "pos": 0,
+      "tasks": [
+        "series-none-9800",
+        "series-offset-9801",
+        "series-round-9802",
+        "series-both-9803",
+        "parallel-none-9810",
+        "parallel-offset-9811",
+        "parallel-round-9812",
+        "parallel-both-9813"
+      ]
+    },
+    "V1": {
+      "add": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 0,
+      "deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "include": false,
+      "neg": 0,
+      "pos": 0,
+      "tasks": [
+        "series-none-9900",
+        "series-offset-9901",
+        "series-round-9902",
+        "series-both-9903",
+        "series-none-10104",
+        "series-offset-10105",
+        "series-round-10106",
+        "series-both-10107"
+      ]
+    },
+    "V2": {
+      "add": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 0,
+      "deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "include": false,
+      "neg": 0,
+      "pos": 0,
+      "tasks": [
+        "parallel-none-10010",
+        "parallel-offset-10011",
+        "parallel-round-10012",
+        "parallel-both-10013",
+        "parallel-none-10204",
+        "parallel-offset-10205",
+        "parallel-round-10206",
+        "parallel-both-10207"
+      ]
+    },
+    "V5": {
+      "add": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": -3,
+      "deltas": [
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "include": false,
+      "neg": 3,
+      "pos": 0,
+      "tasks": [
+        "series-none-10300",
+        "series-offset-10301",
+        "series-round-10302",
+        "series-both-10303",
+        "parallel-none-10310",
+        "parallel-offset-10311",
+        "parallel-round-10312",
+        "parallel-both-10313"
+      ]
+    },
+    "V6": {
+      "add": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "base": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "delta_sum": 0,
+      "deltas": [
+        -1,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "include": false,
+      "neg": 2,
+      "pos": 2,
+      "tasks": [
+        "series-none-10400",
+        "series-offset-10401",
+        "series-round-10402",
+        "series-both-10403",
+        "parallel-none-10410",
+        "parallel-offset-10411",
+        "parallel-round-10412",
+        "parallel-both-10413"
+      ]
+    }
+  },
+  "note": "high-budget paired labels on independent matched tasks",
+  "seed": 8502
+}

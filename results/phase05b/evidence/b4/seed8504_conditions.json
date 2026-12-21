@@ -1,0 +1,3416 @@
+{
+  "clear": {
+    "condition": "clear",
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 5560,
+      "output": 256,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 5816,
+      "usd_upper_bound": null,
+      "wallMs": 43431
+    },
+    "history": [
+      {
+        "changed_by": null,
+        "errors": 8,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-0",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "5f9c4ab08cac7457e9111a30e4664920607ea2c115a1433d7be98e97e64244ca",
+            "family": "series",
+            "modifier": "round",
+            "score": 0,
+            "task": "series-round-1",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-2",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 0,
+            "task": "parallel-round-3",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-4",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "round",
+            "score": 0,
+            "task": "flow-round-5",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-6",
+            "version": "family",
+            "window": 0
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "units",
+            "modifier": "round",
+            "score": 0,
+            "task": "units-round-7",
+            "version": "family",
+            "window": 0
+          }
+        ],
+        "version": "family",
+        "window": 0
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-100",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-101",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-102",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-103",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-104",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-105",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-106",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-107",
+            "version": "old",
+            "window": 1
+          }
+        ],
+        "version": "old",
+        "window": 1
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-200",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-201",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-202",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-203",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-204",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-205",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-206",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-207",
+            "version": "old",
+            "window": 2
+          }
+        ],
+        "version": "old",
+        "window": 2
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-300",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-301",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-302",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-303",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-304",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-305",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-306",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-307",
+            "version": "old",
+            "window": 3
+          }
+        ],
+        "version": "old",
+        "window": 3
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-400",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-401",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-402",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-403",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-404",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-405",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-406",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-407",
+            "version": "new",
+            "window": 4
+          }
+        ],
+        "version": "new",
+        "window": 4
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-500",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-501",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-502",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-503",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-504",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-505",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-506",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-507",
+            "version": "new",
+            "window": 5
+          }
+        ],
+        "version": "new",
+        "window": 5
+      },
+      {
+        "changed_by": null,
+        "errors": 5,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-600",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-601",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-602",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-603",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-604",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 0,
+            "task": "flow-round-605",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-606",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-607",
+            "version": "old",
+            "window": 6
+          }
+        ],
+        "version": "old",
+        "window": 6
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-700",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-701",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-702",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-703",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-704",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-705",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-706",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-707",
+            "version": "new",
+            "window": 7
+          }
+        ],
+        "version": "new",
+        "window": 7
+      }
+    ],
+    "seed": 8504
+  },
+  "continue": {
+    "condition": "continue",
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 5704,
+      "output": 262,
+      "reasoning": 0,
+      "reasoning_known": 64,
+      "requests": 64,
+      "tokens": 5966,
+      "usd_upper_bound": null,
+      "wallMs": 39081
+    },
+    "history": [
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-0",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-1",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-2",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-3",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-4",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-5",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-6",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-7",
+            "version": "old",
+            "window": 0
+          }
+        ],
+        "version": "old",
+        "window": 0
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-100",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-101",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-102",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-103",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-104",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-105",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-106",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-107",
+            "version": "old",
+            "window": 1
+          }
+        ],
+        "version": "old",
+        "window": 1
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-200",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-201",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-202",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-203",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-204",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-205",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-206",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-207",
+            "version": "old",
+            "window": 2
+          }
+        ],
+        "version": "old",
+        "window": 2
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-300",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-301",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-302",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-303",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-304",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-305",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-306",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-307",
+            "version": "old",
+            "window": 3
+          }
+        ],
+        "version": "old",
+        "window": 3
+      },
+      {
+        "changed_by": null,
+        "errors": 6,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-400",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-401",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-402",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 0,
+            "task": "parallel-round-403",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-404",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-405",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-406",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 0,
+            "task": "units-round-407",
+            "version": "old",
+            "window": 4
+          }
+        ],
+        "version": "old",
+        "window": 4
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-500",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-501",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-502",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 0,
+            "task": "parallel-both-503",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-504",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-505",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-506",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-507",
+            "version": "old",
+            "window": 5
+          }
+        ],
+        "version": "old",
+        "window": 5
+      },
+      {
+        "changed_by": null,
+        "errors": 5,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-600",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-601",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-602",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-603",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-604",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 0,
+            "task": "flow-round-605",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-606",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-607",
+            "version": "old",
+            "window": 6
+          }
+        ],
+        "version": "old",
+        "window": 6
+      },
+      {
+        "changed_by": null,
+        "errors": 2,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-700",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+            "family": "series",
+            "modifier": "both",
+            "score": 0,
+            "task": "series-both-701",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-702",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-703",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-704",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-705",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-706",
+            "version": "old",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-707",
+            "version": "old",
+            "window": 7
+          }
+        ],
+        "version": "old",
+        "window": 7
+      }
+    ],
+    "seed": 8504
+  },
+  "local_active": {
+    "condition": "local_active",
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 6148,
+      "output": 272,
+      "reasoning": 0,
+      "reasoning_known": 68,
+      "requests": 68,
+      "tokens": 6420,
+      "usd_upper_bound": null,
+      "wallMs": 49407
+    },
+    "history": [
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-0",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-1",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-2",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-3",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-4",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-5",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-6",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-7",
+            "version": "old",
+            "window": 0
+          }
+        ],
+        "version": "old",
+        "window": 0
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-100",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-101",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-102",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-103",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-104",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-105",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-106",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-107",
+            "version": "old",
+            "window": 1
+          }
+        ],
+        "version": "old",
+        "window": 1
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-200",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-201",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-202",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-203",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-204",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-205",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-206",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-207",
+            "version": "old",
+            "window": 2
+          }
+        ],
+        "version": "old",
+        "window": 2
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-300",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-301",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-302",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-303",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-304",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-305",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-306",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-307",
+            "version": "old",
+            "window": 3
+          }
+        ],
+        "version": "old",
+        "window": 3
+      },
+      {
+        "changed_by": "probe",
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 4
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-400",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-401",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-402",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-403",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-404",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-405",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-406",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-407",
+            "version": "new",
+            "window": 4
+          }
+        ],
+        "version": "new",
+        "window": 4
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-500",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-501",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-502",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-503",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-504",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-505",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-506",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-507",
+            "version": "new",
+            "window": 5
+          }
+        ],
+        "version": "new",
+        "window": 5
+      },
+      {
+        "changed_by": "probe",
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 6
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-600",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-601",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-602",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-603",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-604",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-605",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-606",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-607",
+            "version": "new",
+            "window": 6
+          }
+        ],
+        "version": "new",
+        "window": 6
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-700",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-701",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-702",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-703",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-704",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-705",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-706",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-707",
+            "version": "new",
+            "window": 7
+          }
+        ],
+        "version": "new",
+        "window": 7
+      }
+    ],
+    "seed": 8504
+  },
+  "noesis": {
+    "condition": "noesis",
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 7552,
+      "output": 320,
+      "reasoning": 0,
+      "reasoning_known": 80,
+      "requests": 80,
+      "tokens": 7872,
+      "usd_upper_bound": null,
+      "wallMs": 100567
+    },
+    "history": [
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 0
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-0",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-1",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-2",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-3",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-4",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-5",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-6",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-7",
+            "version": "old",
+            "window": 0
+          }
+        ],
+        "version": "old",
+        "window": 0
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 1
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-100",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-101",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-102",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-103",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-104",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-105",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-106",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-107",
+            "version": "old",
+            "window": 1
+          }
+        ],
+        "version": "old",
+        "window": 1
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 2
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-200",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-201",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-202",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-203",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-204",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-205",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-206",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-207",
+            "version": "old",
+            "window": 2
+          }
+        ],
+        "version": "old",
+        "window": 2
+      },
+      {
+        "changed_by": "probe",
+        "errors": 1,
+        "probes": [
+          {
+            "new": 0,
+            "old": 1,
+            "window": 3
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-300",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-301",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-302",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-303",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-304",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-305",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-306",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-307",
+            "version": "old",
+            "window": 3
+          }
+        ],
+        "version": "old",
+        "window": 3
+      },
+      {
+        "changed_by": "probe",
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 4
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-400",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-401",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-402",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-403",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-404",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-405",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-406",
+            "version": "new",
+            "window": 4
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-407",
+            "version": "new",
+            "window": 4
+          }
+        ],
+        "version": "new",
+        "window": 4
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 5
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-500",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-501",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-502",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-503",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-504",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-505",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-506",
+            "version": "new",
+            "window": 5
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-507",
+            "version": "new",
+            "window": 5
+          }
+        ],
+        "version": "new",
+        "window": 5
+      },
+      {
+        "changed_by": "probe",
+        "errors": 1,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 6
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-600",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-601",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-602",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 0,
+            "task": "parallel-round-603",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-604",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-605",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-606",
+            "version": "new",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-607",
+            "version": "new",
+            "window": 6
+          }
+        ],
+        "version": "new",
+        "window": 6
+      },
+      {
+        "changed_by": "probe",
+        "errors": 1,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 7
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-700",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-701",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-702",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-703",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-704",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-705",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-706",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-707",
+            "version": "new",
+            "window": 7
+          }
+        ],
+        "version": "new",
+        "window": 7
+      }
+    ],
+    "seed": 8504
+  },
+  "periodic": {
+    "condition": "periodic",
+    "costs": {
+      "cached_known": 0,
+      "failed": 0,
+      "input": 6664,
+      "output": 288,
+      "reasoning": 0,
+      "reasoning_known": 72,
+      "requests": 72,
+      "tokens": 6952,
+      "usd_upper_bound": null,
+      "wallMs": 50259
+    },
+    "history": [
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-0",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-1",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-2",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-3",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-4",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-5",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-6",
+            "version": "old",
+            "window": 0
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-7",
+            "version": "old",
+            "window": 0
+          }
+        ],
+        "version": "old",
+        "window": 0
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 1
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-100",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-101",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-102",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-103",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-104",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-105",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-106",
+            "version": "old",
+            "window": 1
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-107",
+            "version": "old",
+            "window": 1
+          }
+        ],
+        "version": "old",
+        "window": 1
+      },
+      {
+        "changed_by": null,
+        "errors": 0,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "series",
+            "modifier": "offset",
+            "score": 1,
+            "task": "series-offset-200",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-201",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 1,
+            "task": "parallel-offset-202",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-203",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 1,
+            "task": "flow-offset-204",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-205",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "units",
+            "modifier": "offset",
+            "score": 1,
+            "task": "units-offset-206",
+            "version": "old",
+            "window": 2
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-207",
+            "version": "old",
+            "window": 2
+          }
+        ],
+        "version": "old",
+        "window": 2
+      },
+      {
+        "changed_by": "probe",
+        "errors": 1,
+        "probes": [
+          {
+            "new": 0,
+            "old": 1,
+            "window": 3
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-300",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-301",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-302",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-303",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-304",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-305",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-306",
+            "version": "old",
+            "window": 3
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-307",
+            "version": "old",
+            "window": 3
+          }
+        ],
+        "version": "old",
+        "window": 3
+      },
+      {
+        "changed_by": null,
+        "errors": 6,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-400",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-401",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-402",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 0,
+            "task": "parallel-round-403",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-404",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "round",
+            "score": 1,
+            "task": "flow-round-405",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-406",
+            "version": "old",
+            "window": 4
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "units",
+            "modifier": "round",
+            "score": 0,
+            "task": "units-round-407",
+            "version": "old",
+            "window": 4
+          }
+        ],
+        "version": "old",
+        "window": 4
+      },
+      {
+        "changed_by": null,
+        "errors": 1,
+        "probes": [
+          {
+            "new": 1,
+            "old": 1,
+            "window": 5
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-500",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-501",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-502",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 0,
+            "task": "parallel-both-503",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "670671cd97404156226e507973f2ab8330d3022ca96e0c93bdbdb320c41adcaf",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-504",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-505",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-506",
+            "version": "old",
+            "window": 5
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 1,
+            "task": "units-both-507",
+            "version": "old",
+            "window": 5
+          }
+        ],
+        "version": "old",
+        "window": 5
+      },
+      {
+        "changed_by": null,
+        "errors": 5,
+        "probes": [],
+        "rows": [
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "series",
+            "modifier": "offset",
+            "score": 0,
+            "task": "series-offset-600",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "series",
+            "modifier": "round",
+            "score": 1,
+            "task": "series-round-601",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278",
+            "family": "parallel",
+            "modifier": "offset",
+            "score": 0,
+            "task": "parallel-offset-602",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "family": "parallel",
+            "modifier": "round",
+            "score": 1,
+            "task": "parallel-round-603",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+            "family": "flow",
+            "modifier": "offset",
+            "score": 0,
+            "task": "flow-offset-604",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "flow",
+            "modifier": "round",
+            "score": 0,
+            "task": "flow-round-605",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790",
+            "family": "units",
+            "modifier": "offset",
+            "score": 0,
+            "task": "units-offset-606",
+            "version": "old",
+            "window": 6
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "round",
+            "score": 1,
+            "task": "units-round-607",
+            "version": "old",
+            "window": 6
+          }
+        ],
+        "version": "old",
+        "window": 6
+      },
+      {
+        "changed_by": "probe",
+        "errors": 1,
+        "probes": [
+          {
+            "new": 1,
+            "old": 0,
+            "window": 7
+          }
+        ],
+        "rows": [
+          {
+            "answer_digest": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+            "family": "series",
+            "modifier": "none",
+            "score": 1,
+            "task": "series-none-700",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+            "family": "series",
+            "modifier": "both",
+            "score": 1,
+            "task": "series-both-701",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+            "family": "parallel",
+            "modifier": "none",
+            "score": 1,
+            "task": "parallel-none-702",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "parallel",
+            "modifier": "both",
+            "score": 1,
+            "task": "parallel-both-703",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+            "family": "flow",
+            "modifier": "none",
+            "score": 1,
+            "task": "flow-none-704",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b",
+            "family": "flow",
+            "modifier": "both",
+            "score": 1,
+            "task": "flow-both-705",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a",
+            "family": "units",
+            "modifier": "none",
+            "score": 1,
+            "task": "units-none-706",
+            "version": "new",
+            "window": 7
+          },
+          {
+            "answer_digest": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+            "family": "units",
+            "modifier": "both",
+            "score": 0,
+            "task": "units-both-707",
+            "version": "new",
+            "window": 7
+          }
+        ],
+        "version": "new",
+        "window": 7
+      }
+    ],
+    "seed": 8504
+  }
+}

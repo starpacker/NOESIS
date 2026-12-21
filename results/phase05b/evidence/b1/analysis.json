@@ -1,0 +1,1027 @@
+{
+  "analysis": {
+    "boundaries": {
+      "empirical_peak_interior": true,
+      "pred_peak_interior": true
+    },
+    "flat": {
+      "jaccard": 1.0,
+      "pred_f": [
+        0.625,
+        0.5
+      ],
+      "pred_near": [
+        3,
+        4
+      ],
+      "set_distance_f": 0.0,
+      "symmetric_difference": [],
+      "tol": 0.02,
+      "ver_f": [
+        0.625,
+        0.5
+      ],
+      "ver_near": [
+        3,
+        4
+      ]
+    },
+    "gates": {
+      "interior_peak_both_ends": true,
+      "mae_lb_gt_0": true,
+      "regret_ub_le_0_02": true
+    },
+    "inverted_u": {
+      "peak_vs_k0": {
+        "denom": 64,
+        "hi": 1.0,
+        "lo": 0.671875,
+        "mean": 0.859375
+      },
+      "peak_vs_kN": {
+        "denom": 64,
+        "hi": 0.75,
+        "lo": 0.3125,
+        "mean": 0.53125
+      }
+    },
+    "mae": {
+      "clusters": 16,
+      "improvement": 0.21587029065048818,
+      "improvement_hi": 0.24155143096529022,
+      "improvement_lo": 0.18679011064716172,
+      "naive": 0.5300359892019058,
+      "pred": 0.3141656985514175,
+      "reps": 5000
+    },
+    "measured": {
+      "0": {
+        "all": 0.13541666666666666,
+        "n": 96,
+        "sel": 0.125,
+        "ver": 0.140625
+      },
+      "1": {
+        "all": 0.28125,
+        "n": 96,
+        "sel": 0.28125,
+        "ver": 0.28125
+      },
+      "2": {
+        "all": 0.75,
+        "n": 96,
+        "sel": 0.75,
+        "ver": 0.75
+      },
+      "3": {
+        "all": 0.9895833333333334,
+        "n": 96,
+        "sel": 0.96875,
+        "ver": 1.0
+      },
+      "4": {
+        "all": 1.0,
+        "n": 96,
+        "sel": 1.0,
+        "ver": 1.0
+      },
+      "5": {
+        "all": 0.8020833333333334,
+        "n": 96,
+        "sel": 0.8125,
+        "ver": 0.796875
+      },
+      "6": {
+        "all": 0.46875,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.484375
+      },
+      "7": {
+        "all": 0.4479166666666667,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.453125
+      },
+      "8": {
+        "all": 0.4791666666666667,
+        "n": 96,
+        "sel": 0.5,
+        "ver": 0.46875
+      }
+    },
+    "regret": {
+      "pred_peak": 3,
+      "pred_peak_vs_sel_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "pred_peak_vs_ver_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "sel_peak": 4,
+      "sel_peak_vs_ver_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "ver_peak": 3
+    }
+  },
+  "costs": {
+    "cached_known": 0,
+    "failed": 0,
+    "input": 137508,
+    "output": 3549,
+    "reasoning": 0,
+    "reasoning_known": 0,
+    "requests": 864,
+    "tokens": 141057,
+    "usd_upper_bound": null,
+    "wallMs": 0
+  },
+  "live_analysis_file": {
+    "boundaries": {
+      "empirical_peak_interior": true,
+      "pred_peak_interior": true
+    },
+    "flat": {
+      "jaccard": 1.0,
+      "pred_f": [
+        0.625,
+        0.5
+      ],
+      "pred_near": [
+        3,
+        4
+      ],
+      "set_distance_f": 0.0,
+      "symmetric_difference": [],
+      "tol": 0.02,
+      "ver_f": [
+        0.625,
+        0.5
+      ],
+      "ver_near": [
+        3,
+        4
+      ]
+    },
+    "gates": {
+      "interior_peak_both_ends": true,
+      "mae_lb_gt_0": true,
+      "regret_ub_le_0_02": true
+    },
+    "inverted_u": {
+      "peak_vs_k0": {
+        "denom": 64,
+        "hi": 1.0,
+        "lo": 0.671875,
+        "mean": 0.859375
+      },
+      "peak_vs_kN": {
+        "denom": 64,
+        "hi": 0.75,
+        "lo": 0.3125,
+        "mean": 0.53125
+      }
+    },
+    "mae": {
+      "clusters": 16,
+      "improvement": 0.21587029065048818,
+      "improvement_hi": 0.24155143096529022,
+      "improvement_lo": 0.18679011064716172,
+      "naive": 0.5300359892019058,
+      "pred": 0.3141656985514175,
+      "reps": 5000
+    },
+    "measured": {
+      "0": {
+        "all": 0.13541666666666666,
+        "n": 96,
+        "sel": 0.125,
+        "ver": 0.140625
+      },
+      "1": {
+        "all": 0.28125,
+        "n": 96,
+        "sel": 0.28125,
+        "ver": 0.28125
+      },
+      "2": {
+        "all": 0.75,
+        "n": 96,
+        "sel": 0.75,
+        "ver": 0.75
+      },
+      "3": {
+        "all": 0.9895833333333334,
+        "n": 96,
+        "sel": 0.96875,
+        "ver": 1.0
+      },
+      "4": {
+        "all": 1.0,
+        "n": 96,
+        "sel": 1.0,
+        "ver": 1.0
+      },
+      "5": {
+        "all": 0.8020833333333334,
+        "n": 96,
+        "sel": 0.8125,
+        "ver": 0.796875
+      },
+      "6": {
+        "all": 0.46875,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.484375
+      },
+      "7": {
+        "all": 0.4479166666666667,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.453125
+      },
+      "8": {
+        "all": 0.4791666666666667,
+        "n": 96,
+        "sel": 0.5,
+        "ver": 0.46875
+      }
+    },
+    "regret": {
+      "pred_peak": 3,
+      "pred_peak_vs_sel_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "pred_peak_vs_ver_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "sel_peak": 4,
+      "sel_peak_vs_ver_peak": {
+        "clusters": 16,
+        "denom": 64,
+        "high": 0.0,
+        "low": 0.0,
+        "point": 0.0,
+        "reps": 5000
+      },
+      "ver_peak": 3
+    }
+  },
+  "note": "864 live calls completed and sealed in per-shard attempts/receipts; post-call analysis bug in runner fixed; this result rebuilt from sealed attempts without new calls",
+  "prediction": {
+    "curve": [
+      {
+        "hi": 0.14675489193559277,
+        "k": 0,
+        "lo": 0.03186511101734808,
+        "pred": 0.0827328378553826
+      },
+      {
+        "hi": 0.5328535920791811,
+        "k": 1,
+        "lo": 0.13682712089952348,
+        "pred": 0.3149131970065126
+      },
+      {
+        "hi": 0.9421221668601335,
+        "k": 2,
+        "lo": 0.5580591813483292,
+        "pred": 0.7773497508898549
+      },
+      {
+        "hi": 0.995001792156124,
+        "k": 3,
+        "lo": 0.9906724868391655,
+        "pred": 0.9929455666648002
+      },
+      {
+        "hi": 0.9866640483812265,
+        "k": 4,
+        "lo": 0.9753130026525992,
+        "pred": 0.9812771600695486
+      },
+      {
+        "hi": 0.9353028054133095,
+        "k": 5,
+        "lo": 0.6995996782766208,
+        "pred": 0.8325701722364935
+      },
+      {
+        "hi": 0.6256947497514779,
+        "k": 6,
+        "lo": 0.2895993653259639,
+        "pred": 0.4503239402370998
+      },
+      {
+        "hi": 0.6470916737846469,
+        "k": 7,
+        "lo": 0.30674439847062224,
+        "pred": 0.47126975923507514
+      },
+      {
+        "hi": 0.6684782110950708,
+        "k": 8,
+        "lo": 0.319396174486077,
+        "pred": 0.49244971065138105
+      }
+    ],
+    "flat_tolerance": 0.02,
+    "k_grid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "naive": [
+      {
+        "k": 0,
+        "naive": 0.0827328378553826
+      },
+      {
+        "k": 1,
+        "naive": 0.13394744695488242
+      },
+      {
+        "k": 2,
+        "naive": 0.18516205605438224
+      },
+      {
+        "k": 3,
+        "naive": 0.236376665153882
+      },
+      {
+        "k": 4,
+        "naive": 0.2875912742533818
+      },
+      {
+        "k": 5,
+        "naive": 0.33880588335288164
+      },
+      {
+        "k": 6,
+        "naive": 0.3900204924523814
+      },
+      {
+        "k": 7,
+        "naive": 0.4412351015518812
+      },
+      {
+        "k": 8,
+        "naive": 0.49244971065138105
+      }
+    ],
+    "peak": 3,
+    "per_cell": 6,
+    "predictor": {
+      "coef": [
+        1.697527,
+        -0.886258,
+        5.399306,
+        -2.745941,
+        -0.106438,
+        -2.637678,
+        0.819683,
+        1.038263
+      ],
+      "features": [
+        "1",
+        "k",
+        "allreq",
+        "missing_required",
+        "other_family_units",
+        "wrong_modifier_units",
+        "right_modifier_units",
+        "other_units"
+      ],
+      "interval": "cluster bootstrap over 16 cells (5000 reps) of predicted task probabilities at fixed coefficients; coefficient uncertainty reported separately via leave-one-dev-seed-out sensitivity",
+      "regularization": "ridge lambda=0.05 on non-intercept coefficients, fitted on dev seeds 7601-7603 only (48 tasks x 9 k = 432 binary observations), features fixed a priori"
+    },
+    "seed": 8501,
+    "tie_rule": "smaller library"
+  },
+  "recovered_from_attempts": true,
+  "seed": 8501,
+  "selection_ids": [
+    "flow-both-230",
+    "flow-both-231",
+    "flow-none-200",
+    "flow-none-201",
+    "flow-offset-210",
+    "flow-offset-211",
+    "flow-round-220",
+    "flow-round-221",
+    "parallel-both-130",
+    "parallel-both-131",
+    "parallel-none-100",
+    "parallel-none-101",
+    "parallel-offset-110",
+    "parallel-offset-111",
+    "parallel-round-120",
+    "parallel-round-121",
+    "series-both-30",
+    "series-both-31",
+    "series-none-0",
+    "series-none-1",
+    "series-offset-10",
+    "series-offset-11",
+    "series-round-20",
+    "series-round-21",
+    "units-both-330",
+    "units-both-331",
+    "units-none-300",
+    "units-none-301",
+    "units-offset-310",
+    "units-offset-311",
+    "units-round-320",
+    "units-round-321"
+  ],
+  "tasks": [
+    {
+      "family": "series",
+      "id": "series-none-0",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-none-1",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-none-2",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-none-3",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-none-4",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-none-5",
+      "modifier": "none"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-10",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-11",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-12",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-13",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-14",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-offset-15",
+      "modifier": "offset"
+    },
+    {
+      "family": "series",
+      "id": "series-round-20",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-round-21",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-round-22",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-round-23",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-round-24",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-round-25",
+      "modifier": "round"
+    },
+    {
+      "family": "series",
+      "id": "series-both-30",
+      "modifier": "both"
+    },
+    {
+      "family": "series",
+      "id": "series-both-31",
+      "modifier": "both"
+    },
+    {
+      "family": "series",
+      "id": "series-both-32",
+      "modifier": "both"
+    },
+    {
+      "family": "series",
+      "id": "series-both-33",
+      "modifier": "both"
+    },
+    {
+      "family": "series",
+      "id": "series-both-34",
+      "modifier": "both"
+    },
+    {
+      "family": "series",
+      "id": "series-both-35",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-100",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-101",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-102",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-103",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-104",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-none-105",
+      "modifier": "none"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-110",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-111",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-112",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-113",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-114",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-offset-115",
+      "modifier": "offset"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-120",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-121",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-122",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-123",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-124",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-round-125",
+      "modifier": "round"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-130",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-131",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-132",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-133",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-134",
+      "modifier": "both"
+    },
+    {
+      "family": "parallel",
+      "id": "parallel-both-135",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-200",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-201",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-202",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-203",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-204",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-none-205",
+      "modifier": "none"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-210",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-211",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-212",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-213",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-214",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-offset-215",
+      "modifier": "offset"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-220",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-221",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-222",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-223",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-224",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-round-225",
+      "modifier": "round"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-230",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-231",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-232",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-233",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-234",
+      "modifier": "both"
+    },
+    {
+      "family": "flow",
+      "id": "flow-both-235",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-none-300",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-none-301",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-none-302",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-none-303",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-none-304",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-none-305",
+      "modifier": "none"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-310",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-311",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-312",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-313",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-314",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-offset-315",
+      "modifier": "offset"
+    },
+    {
+      "family": "units",
+      "id": "units-round-320",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-round-321",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-round-322",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-round-323",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-round-324",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-round-325",
+      "modifier": "round"
+    },
+    {
+      "family": "units",
+      "id": "units-both-330",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-both-331",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-both-332",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-both-333",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-both-334",
+      "modifier": "both"
+    },
+    {
+      "family": "units",
+      "id": "units-both-335",
+      "modifier": "both"
+    }
+  ],
+  "verification_ids": [
+    "flow-both-232",
+    "flow-both-233",
+    "flow-both-234",
+    "flow-both-235",
+    "flow-none-202",
+    "flow-none-203",
+    "flow-none-204",
+    "flow-none-205",
+    "flow-offset-212",
+    "flow-offset-213",
+    "flow-offset-214",
+    "flow-offset-215",
+    "flow-round-222",
+    "flow-round-223",
+    "flow-round-224",
+    "flow-round-225",
+    "parallel-both-132",
+    "parallel-both-133",
+    "parallel-both-134",
+    "parallel-both-135",
+    "parallel-none-102",
+    "parallel-none-103",
+    "parallel-none-104",
+    "parallel-none-105",
+    "parallel-offset-112",
+    "parallel-offset-113",
+    "parallel-offset-114",
+    "parallel-offset-115",
+    "parallel-round-122",
+    "parallel-round-123",
+    "parallel-round-124",
+    "parallel-round-125",
+    "series-both-32",
+    "series-both-33",
+    "series-both-34",
+    "series-both-35",
+    "series-none-2",
+    "series-none-3",
+    "series-none-4",
+    "series-none-5",
+    "series-offset-12",
+    "series-offset-13",
+    "series-offset-14",
+    "series-offset-15",
+    "series-round-22",
+    "series-round-23",
+    "series-round-24",
+    "series-round-25",
+    "units-both-332",
+    "units-both-333",
+    "units-both-334",
+    "units-both-335",
+    "units-none-302",
+    "units-none-303",
+    "units-none-304",
+    "units-none-305",
+    "units-offset-312",
+    "units-offset-313",
+    "units-offset-314",
+    "units-offset-315",
+    "units-round-322",
+    "units-round-323",
+    "units-round-324",
+    "units-round-325"
+  ]
+}

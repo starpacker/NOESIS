@@ -1,0 +1,8 @@
+{
+  "accounting": "tokens",
+  "model": "GPT-5.4",
+  "served": "GPT-5.4",
+  "max_requests": 4000,
+  "max_tokens": 4000000,
+  "note": "05B token-only hard cap; no USD conversion because tariff is unverified."
+}
