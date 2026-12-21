@@ -1,0 +1,2310 @@
+{
+  "note": "deployment task texts only; hidden change windows, drift skills, true versions, reference/probe/calibration labels and answers are evaluator-private",
+  "run_id": "drift-dev01",
+  "tasks": [
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1000",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 128 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1001",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [14, 12, 10] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1002",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 35 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1003",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 24 kelvin per watt. Temperature drop is 168 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1004",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [201, 201, 201] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1005",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [60, 58, 15] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1006",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 276 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1007",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [112, 112, 112] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1020",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [116, 116, 116] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1021",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 30 kelvin per watt. Temperature drop is 90 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1022",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 68 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1023",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [205, 205, 205] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1024",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [30, 31, 44] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1025",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 9 kelvin per watt. Temperature drop is 531 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1026",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [51, 24, 9] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1027",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 89 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1040",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 49 kelvin per watt. Temperature drop is 147 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1041",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 298 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1042",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 20 kelvin per watt. Temperature drop is 540 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1043",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 14, 39] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1044",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 26 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1045",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [44, 9, 30] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1046",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [49, 49, 49] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1047",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [176, 176, 176] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1060",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [33, 53, 31] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1061",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [139, 139, 139] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1062",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [46, 7, 24] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1063",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [279, 279, 279] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1064",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 440 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1065",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 23 kelvin per watt. Temperature drop is 1265 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1066",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 55 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1067",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 319 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1080",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [175, 175, 175] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1081",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 57 kelvin per watt. Temperature drop is 2052 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1082",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [250, 250, 250] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1083",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 71 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1084",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [59, 36, 40] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1085",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 43 kelvin per watt. Temperature drop is 1118 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1086",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [13, 3, 18] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1087",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 119 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1100",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 74 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1101",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [34, 12, 48] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1102",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [44, 59, 22] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1103",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 369 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1104",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 16 kelvin per watt. Temperature drop is 864 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1105",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 20 kelvin per watt. Temperature drop is 1100 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1106",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [381, 381, 381] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1107",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [169, 169, 169] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1120",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 35, 35] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1121",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [198, 198, 198] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1122",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 17 kelvin per watt. Temperature drop is 493 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1123",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 28 kelvin per watt. Temperature drop is 532 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1124",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 244 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1125",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [37, 17, 25] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1126",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [10, 57, 58] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1127",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 240 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-round-1140",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [17, 30, 48] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-offset-1141",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [237, 237, 237] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7400-deploy-parallel-round-1142",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [108, 108, 108] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-offset-1143",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 23 kelvin per watt. Temperature drop is 874 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-offset-1144",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 260 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7400-deploy-units-round-1145",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Unit conversion. Convert 28 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7400-deploy-series-offset-1146",
+      "modifier": "offset",
+      "pair_id": "dr7400",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [31, 21, 11] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7400-deploy-flow-round-1147",
+      "modifier": "round",
+      "pair_id": "dr7400",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 39 kelvin per watt. Temperature drop is 117 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1000",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 15, 46] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1001",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [9, 18, 50] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1002",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 22 kelvin per watt. Temperature drop is 792 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1003",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [199, 199, 199] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1004",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 9 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1005",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 94 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1006",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [100, 100, 100] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1007",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 27 kelvin per watt. Temperature drop is 783 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1020",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [267, 267, 267] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1021",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [51, 56, 31] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1022",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [42, 5, 59] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1023",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 400 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1024",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 51 kelvin per watt. Temperature drop is 1326 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1025",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 53 kelvin per watt. Temperature drop is 2438 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1026",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 109 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1027",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [143, 143, 143] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1040",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [13, 32, 13] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1041",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 198 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1042",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [33, 60, 23] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1043",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 24 kelvin per watt. Temperature drop is 552 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1044",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 393 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1045",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [217, 217, 217] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1046",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 60 kelvin per watt. Temperature drop is 1620 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1047",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [260, 260, 260] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1060",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [40, 59, 60] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1061",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 27 kelvin per watt. Temperature drop is 1296 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1062",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [21, 56, 48] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1063",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 188 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1064",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [297, 297, 297] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1065",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 306 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1066",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 57 kelvin per watt. Temperature drop is 3021 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1067",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [332, 332, 332] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1080",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 349 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1081",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [326, 326, 326] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1082",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [22, 12, 33] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1083",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [252, 252, 252] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1084",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [51, 35, 53] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1085",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 3 kelvin per watt. Temperature drop is 63 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1086",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 6 kelvin per watt. Temperature drop is 72 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1087",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 300 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1100",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [168, 168, 168] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1101",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 374 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1102",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 307 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1103",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [20, 28, 53] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1104",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [14, 24, 28] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1105",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 33 kelvin per watt. Temperature drop is 1947 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1106",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 56 kelvin per watt. Temperature drop is 1848 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1107",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [164, 164, 164] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1120",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 41 kelvin per watt. Temperature drop is 123 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1121",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [392, 392, 392] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1122",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [25, 28, 30] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1123",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 285 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1124",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 26 kelvin per watt. Temperature drop is 1430 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1125",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 314 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1126",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [137, 137, 137] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1127",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [50, 16, 31] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-round-1140",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [235, 235, 235] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-round-1141",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 23 kelvin per watt. Temperature drop is 598 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7401-deploy-flow-offset-1142",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 18 kelvin per watt. Temperature drop is 234 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-round-1143",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Unit conversion. Convert 293 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7401-deploy-units-offset-1144",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 303 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-offset-1145",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [44, 44, 6] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7401-deploy-series-round-1146",
+      "modifier": "round",
+      "pair_id": "dr7401",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [8, 42, 8] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7401-deploy-parallel-offset-1147",
+      "modifier": "offset",
+      "pair_id": "dr7401",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [222, 222, 222] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1000",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [53, 40, 18] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1001",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [360, 360, 360] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1002",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [6, 35, 36] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1003",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [232, 232, 232] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1004",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 276 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1005",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 309 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1006",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 32 kelvin per watt. Temperature drop is 1888 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1007",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 13 kelvin per watt. Temperature drop is 689 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1020",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 48, 6] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1021",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [324, 324, 324] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1022",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [34, 9, 45] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1023",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 22 kelvin per watt. Temperature drop is 286 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1024",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [77, 77, 77] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1025",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 41 kelvin per watt. Temperature drop is 1558 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1026",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 302 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1027",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 189 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1040",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [288, 288, 288] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1041",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 90 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1042",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [3, 21, 14] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1043",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [101, 101, 101] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1044",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 133 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1045",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 7 kelvin per watt. Temperature drop is 413 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1046",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [6, 59, 45] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1047",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 59 kelvin per watt. Temperature drop is 2655 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1060",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 55 kelvin per watt. Temperature drop is 1375 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1061",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 59 kelvin per watt. Temperature drop is 1711 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1062",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 239 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1063",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 324 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1064",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 33, 38] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1065",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [305, 305, 305] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1066",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [345, 345, 345] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1067",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [47, 59, 6] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1080",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [29, 52, 27] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1081",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 19 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1082",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [15, 15, 15] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1083",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 27 kelvin per watt. Temperature drop is 864 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1084",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 205 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1085",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 34 kelvin per watt. Temperature drop is 952 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1086",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [206, 206, 206] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1087",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [39, 32, 7] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1100",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 299 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1101",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 20 kelvin per watt. Temperature drop is 1180 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1102",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 57 kelvin per watt. Temperature drop is 741 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1103",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [52, 32, 35] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1104",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 58 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1105",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [311, 311, 311] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1106",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [22, 19, 19] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1107",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [202, 202, 202] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1120",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 204 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1121",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [172, 172, 172] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1122",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 343 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1123",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [25, 29, 34] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1124",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 31 kelvin per watt. Temperature drop is 1302 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1125",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [25, 18, 26] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1126",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 20 kelvin per watt. Temperature drop is 300 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1127",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [34, 34, 34] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-round-1140",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [19, 45, 44] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-round-1141",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Unit conversion. Convert 88 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-offset-1142",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 8 kelvin per watt. Temperature drop is 216 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7402-deploy-series-offset-1143",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [50, 35, 7] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7402-deploy-units-offset-1144",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 366 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-round-1145",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [291, 291, 291] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7402-deploy-parallel-offset-1146",
+      "modifier": "offset",
+      "pair_id": "dr7402",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [263, 263, 263] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7402-deploy-flow-round-1147",
+      "modifier": "round",
+      "pair_id": "dr7402",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 39 kelvin per watt. Temperature drop is 624 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1000",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 271 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1001",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 41 kelvin per watt. Temperature drop is 820 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1002",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 36 kelvin per watt. Temperature drop is 432 kelvin. Compute the heat flow. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1003",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 193 millikelvin per watt to network units. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1004",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [226, 226, 226] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1005",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [83, 83, 83] are in parallel. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1006",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [53, 10, 40] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1007",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [47, 48, 60] are in series. Compute the resistance. Return one integer.",
+      "window": 0
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1020",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 10 kelvin per watt. Temperature drop is 250 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1021",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 333 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1022",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 53 kelvin per watt. Temperature drop is 1961 kelvin. Compute the heat flow. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1023",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [35, 51, 11] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1024",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 156 millikelvin per watt to network units. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1025",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [55, 55, 55] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1026",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [366, 366, 366] are in parallel. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1027",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [22, 53, 55] are in series. Compute the resistance. Return one integer.",
+      "window": 1
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1040",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [15, 44, 24] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1041",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [354, 354, 354] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1042",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 38 kelvin per watt. Temperature drop is 570 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1043",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [74, 74, 74] are in parallel. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1044",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 259 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1045",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 190 millikelvin per watt to network units. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1046",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 47 kelvin per watt. Temperature drop is 1363 kelvin. Compute the heat flow. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1047",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [38, 28, 9] are in series. Compute the resistance. Return one integer.",
+      "window": 2
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1060",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 31 kelvin per watt. Temperature drop is 93 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1061",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 217 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1062",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [266, 266, 266] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1063",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [248, 248, 248] are in parallel. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1064",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 3 millikelvin per watt to network units. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1065",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [15, 21, 35] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1066",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [53, 25, 60] are in series. Compute the resistance. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1067",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 40 kelvin per watt. Temperature drop is 1960 kelvin. Compute the heat flow. Return one integer.",
+      "window": 3
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1080",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [19, 19, 19] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1081",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [33, 12, 52] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1082",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 103 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1083",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 35 kelvin per watt. Temperature drop is 875 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1084",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [25, 54, 59] are in series. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1085",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 54 kelvin per watt. Temperature drop is 1134 kelvin. Compute the heat flow. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1086",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [195, 195, 195] are in parallel. Compute the resistance. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1087",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 186 millikelvin per watt to network units. Return one integer.",
+      "window": 4
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1100",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 18 kelvin per watt. Temperature drop is 54 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1101",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 39 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1102",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [5, 10, 12] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1103",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [110, 110, 110] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1104",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 29 kelvin per watt. Temperature drop is 1595 kelvin. Compute the heat flow. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1105",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [397, 397, 397] are in parallel. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1106",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [11, 16, 40] are in series. Compute the resistance. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1107",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 120 millikelvin per watt to network units. Return one integer.",
+      "window": 5
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1120",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [272, 272, 272] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1121",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 22 kelvin per watt. Temperature drop is 946 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1122",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 297 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1123",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 35 kelvin per watt. Temperature drop is 1820 kelvin. Compute the heat flow. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1124",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [58, 29, 29] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1125",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 13 millikelvin per watt to network units. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1126",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [388, 388, 388] are in parallel. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1127",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [12, 59, 7] are in series. Compute the resistance. Return one integer.",
+      "window": 6
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-round-1140",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [56, 56, 56] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-round-1141",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Unit conversion. Convert 123 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "units",
+      "id": "drift-dr7403-deploy-units-offset-1142",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Unit conversion. Convert 129 millikelvin per watt to network units. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-round-1143",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Resistances in millikelvin per watt: [52, 29, 16] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-offset-1144",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Equivalent resistance is 27 kelvin per watt. Temperature drop is 1350 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "parallel",
+      "id": "drift-dr7403-deploy-parallel-offset-1145",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [132, 132, 132] are in parallel. Compute the resistance. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "flow",
+      "id": "drift-dr7403-deploy-flow-round-1146",
+      "modifier": "round",
+      "pair_id": "dr7403",
+      "skill": "round",
+      "text": "Thermal network. Equivalent resistance is 15 kelvin per watt. Temperature drop is 645 kelvin. Compute the heat flow. Return one integer.",
+      "window": 7
+    },
+    {
+      "family": "series",
+      "id": "drift-dr7403-deploy-series-offset-1147",
+      "modifier": "offset",
+      "pair_id": "dr7403",
+      "skill": "offset",
+      "text": "Thermal network. Resistances in millikelvin per watt: [33, 43, 44] are in series. Compute the resistance. Return one integer.",
+      "window": 7
+    }
+  ]
+}

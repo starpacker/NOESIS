@@ -1,0 +1,38 @@
+{
+  "actual_noise": {
+    "action_rows": 52,
+    "failed": 0,
+    "input": 4290,
+    "output": 221,
+    "provider_calls": 52,
+    "tokens": 4511
+  },
+  "actual_normal": {
+    "action_rows": 1024,
+    "failed": 0,
+    "input": 82266,
+    "output": 4526,
+    "provider_calls": 1024,
+    "tokens": 86792
+  },
+  "actual_scheduler": {
+    "action_evals": 1076,
+    "cached_known": 0,
+    "failed": 4,
+    "input": 86556,
+    "live_calls_this_process": 1080,
+    "model": "GPT-5.4",
+    "output": 4747,
+    "provider_calls": 1076,
+    "reasoning_known": 1076,
+    "requests": 1076,
+    "retries_this_process": 0,
+    "shared_evals": 0,
+    "tokens": 91303,
+    "usd": null,
+    "wallMs": 640812
+  },
+  "mode": "live",
+  "note": "actual build cost; counterfactual per-method replay billing is reported separately in summary/report",
+  "run_id": "drift-dev01"
+}

@@ -1,0 +1,475 @@
+{
+  "base_seed": 7400,
+  "budgets": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "calibration": {
+    "design": "independent calibration stream disjoint from all pairs",
+    "fit_rule": "add-one smoothed empirical joint frequencies of (y_old,y_new) under old and new truth estimated only from calibration stream; frozen before simulation",
+    "private_labels": true,
+    "tasks": 64
+  },
+  "change_window_distribution": {
+    "high": 5,
+    "kind": "uniform_integer_zero_based_inclusive",
+    "low": 2,
+    "private": true
+  },
+  "cost_rule": "actual precollected response-table build cost reported separately from counterfactual per-method replay billing; identical requests share receipts across methods; replay costs are not online savings",
+  "created": "2026-12-21T12:44:57Z",
+  "families": [
+    "series",
+    "parallel",
+    "flow",
+    "units"
+  ],
+  "global_pairs": 2,
+  "h": 0.05,
+  "initial_belief": 0.0,
+  "lam": 0.02,
+  "local_pairs": 2,
+  "max_requests": 1500,
+  "max_tokens": 5000000,
+  "methodology": "b4r-drift-v1",
+  "methods": [
+    "continue",
+    "clear",
+    "periodic",
+    "local_active",
+    "paired_every_window",
+    "risk_active"
+  ],
+  "model": {
+    "max_output": 512,
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "noisy_repeat": {
+    "fraction": 0.1,
+    "n_tasks": 26,
+    "rule": "independent additional calls for both versions; not shared"
+  },
+  "observation_rule": "paired probe outcomes use four-cell joint frequencies; no within-window pseudo-replication; at most one belief update per skill per window (probe if dispatched, else one deployment window feedback observation)",
+  "pairs": [
+    {
+      "deployment_task_ids": [
+        [
+          "drift-dr7400-deploy-units-round-1000",
+          "drift-dr7400-deploy-series-round-1001",
+          "drift-dr7400-deploy-units-offset-1002",
+          "drift-dr7400-deploy-flow-offset-1003",
+          "drift-dr7400-deploy-parallel-round-1004",
+          "drift-dr7400-deploy-series-offset-1005",
+          "drift-dr7400-deploy-flow-round-1006",
+          "drift-dr7400-deploy-parallel-offset-1007"
+        ],
+        [
+          "drift-dr7400-deploy-parallel-round-1020",
+          "drift-dr7400-deploy-flow-offset-1021",
+          "drift-dr7400-deploy-units-offset-1022",
+          "drift-dr7400-deploy-parallel-offset-1023",
+          "drift-dr7400-deploy-series-round-1024",
+          "drift-dr7400-deploy-flow-round-1025",
+          "drift-dr7400-deploy-series-offset-1026",
+          "drift-dr7400-deploy-units-round-1027"
+        ],
+        [
+          "drift-dr7400-deploy-flow-round-1040",
+          "drift-dr7400-deploy-units-round-1041",
+          "drift-dr7400-deploy-flow-offset-1042",
+          "drift-dr7400-deploy-series-round-1043",
+          "drift-dr7400-deploy-units-offset-1044",
+          "drift-dr7400-deploy-series-offset-1045",
+          "drift-dr7400-deploy-parallel-round-1046",
+          "drift-dr7400-deploy-parallel-offset-1047"
+        ],
+        [
+          "drift-dr7400-deploy-series-offset-1060",
+          "drift-dr7400-deploy-parallel-round-1061",
+          "drift-dr7400-deploy-series-round-1062",
+          "drift-dr7400-deploy-parallel-offset-1063",
+          "drift-dr7400-deploy-flow-round-1064",
+          "drift-dr7400-deploy-flow-offset-1065",
+          "drift-dr7400-deploy-units-offset-1066",
+          "drift-dr7400-deploy-units-round-1067"
+        ],
+        [
+          "drift-dr7400-deploy-parallel-round-1080",
+          "drift-dr7400-deploy-flow-round-1081",
+          "drift-dr7400-deploy-parallel-offset-1082",
+          "drift-dr7400-deploy-units-offset-1083",
+          "drift-dr7400-deploy-series-round-1084",
+          "drift-dr7400-deploy-flow-offset-1085",
+          "drift-dr7400-deploy-series-offset-1086",
+          "drift-dr7400-deploy-units-round-1087"
+        ],
+        [
+          "drift-dr7400-deploy-units-round-1100",
+          "drift-dr7400-deploy-series-offset-1101",
+          "drift-dr7400-deploy-series-round-1102",
+          "drift-dr7400-deploy-units-offset-1103",
+          "drift-dr7400-deploy-flow-offset-1104",
+          "drift-dr7400-deploy-flow-round-1105",
+          "drift-dr7400-deploy-parallel-offset-1106",
+          "drift-dr7400-deploy-parallel-round-1107"
+        ],
+        [
+          "drift-dr7400-deploy-parallel-offset-1120",
+          "drift-dr7400-deploy-parallel-round-1121",
+          "drift-dr7400-deploy-flow-offset-1122",
+          "drift-dr7400-deploy-flow-round-1123",
+          "drift-dr7400-deploy-units-round-1124",
+          "drift-dr7400-deploy-series-round-1125",
+          "drift-dr7400-deploy-series-offset-1126",
+          "drift-dr7400-deploy-units-offset-1127"
+        ],
+        [
+          "drift-dr7400-deploy-series-round-1140",
+          "drift-dr7400-deploy-parallel-offset-1141",
+          "drift-dr7400-deploy-parallel-round-1142",
+          "drift-dr7400-deploy-flow-offset-1143",
+          "drift-dr7400-deploy-units-offset-1144",
+          "drift-dr7400-deploy-units-round-1145",
+          "drift-dr7400-deploy-series-offset-1146",
+          "drift-dr7400-deploy-flow-round-1147"
+        ]
+      ],
+      "families": [
+        "series",
+        "parallel",
+        "flow",
+        "units"
+      ],
+      "local": false,
+      "pair_id": "dr7400",
+      "pair_index": 0,
+      "probe_tasks_per_skill_per_window": 1,
+      "reference_tasks_per_skill_per_window": 2,
+      "skills": [
+        "offset",
+        "round"
+      ],
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "deployment_task_ids": [
+        [
+          "drift-dr7401-deploy-series-round-1000",
+          "drift-dr7401-deploy-series-offset-1001",
+          "drift-dr7401-deploy-flow-offset-1002",
+          "drift-dr7401-deploy-parallel-round-1003",
+          "drift-dr7401-deploy-units-offset-1004",
+          "drift-dr7401-deploy-units-round-1005",
+          "drift-dr7401-deploy-parallel-offset-1006",
+          "drift-dr7401-deploy-flow-round-1007"
+        ],
+        [
+          "drift-dr7401-deploy-parallel-offset-1020",
+          "drift-dr7401-deploy-series-round-1021",
+          "drift-dr7401-deploy-series-offset-1022",
+          "drift-dr7401-deploy-units-offset-1023",
+          "drift-dr7401-deploy-flow-offset-1024",
+          "drift-dr7401-deploy-flow-round-1025",
+          "drift-dr7401-deploy-units-round-1026",
+          "drift-dr7401-deploy-parallel-round-1027"
+        ],
+        [
+          "drift-dr7401-deploy-series-round-1040",
+          "drift-dr7401-deploy-units-offset-1041",
+          "drift-dr7401-deploy-series-offset-1042",
+          "drift-dr7401-deploy-flow-round-1043",
+          "drift-dr7401-deploy-units-round-1044",
+          "drift-dr7401-deploy-parallel-offset-1045",
+          "drift-dr7401-deploy-flow-offset-1046",
+          "drift-dr7401-deploy-parallel-round-1047"
+        ],
+        [
+          "drift-dr7401-deploy-series-offset-1060",
+          "drift-dr7401-deploy-flow-offset-1061",
+          "drift-dr7401-deploy-series-round-1062",
+          "drift-dr7401-deploy-units-round-1063",
+          "drift-dr7401-deploy-parallel-round-1064",
+          "drift-dr7401-deploy-units-offset-1065",
+          "drift-dr7401-deploy-flow-round-1066",
+          "drift-dr7401-deploy-parallel-offset-1067"
+        ],
+        [
+          "drift-dr7401-deploy-units-round-1080",
+          "drift-dr7401-deploy-parallel-round-1081",
+          "drift-dr7401-deploy-series-offset-1082",
+          "drift-dr7401-deploy-parallel-offset-1083",
+          "drift-dr7401-deploy-series-round-1084",
+          "drift-dr7401-deploy-flow-offset-1085",
+          "drift-dr7401-deploy-flow-round-1086",
+          "drift-dr7401-deploy-units-offset-1087"
+        ],
+        [
+          "drift-dr7401-deploy-parallel-round-1100",
+          "drift-dr7401-deploy-units-round-1101",
+          "drift-dr7401-deploy-units-offset-1102",
+          "drift-dr7401-deploy-series-offset-1103",
+          "drift-dr7401-deploy-series-round-1104",
+          "drift-dr7401-deploy-flow-offset-1105",
+          "drift-dr7401-deploy-flow-round-1106",
+          "drift-dr7401-deploy-parallel-offset-1107"
+        ],
+        [
+          "drift-dr7401-deploy-flow-round-1120",
+          "drift-dr7401-deploy-parallel-offset-1121",
+          "drift-dr7401-deploy-series-offset-1122",
+          "drift-dr7401-deploy-units-offset-1123",
+          "drift-dr7401-deploy-flow-offset-1124",
+          "drift-dr7401-deploy-units-round-1125",
+          "drift-dr7401-deploy-parallel-round-1126",
+          "drift-dr7401-deploy-series-round-1127"
+        ],
+        [
+          "drift-dr7401-deploy-parallel-round-1140",
+          "drift-dr7401-deploy-flow-round-1141",
+          "drift-dr7401-deploy-flow-offset-1142",
+          "drift-dr7401-deploy-units-round-1143",
+          "drift-dr7401-deploy-units-offset-1144",
+          "drift-dr7401-deploy-series-offset-1145",
+          "drift-dr7401-deploy-series-round-1146",
+          "drift-dr7401-deploy-parallel-offset-1147"
+        ]
+      ],
+      "families": [
+        "series",
+        "parallel",
+        "flow",
+        "units"
+      ],
+      "local": false,
+      "pair_id": "dr7401",
+      "pair_index": 1,
+      "probe_tasks_per_skill_per_window": 1,
+      "reference_tasks_per_skill_per_window": 2,
+      "skills": [
+        "offset",
+        "round"
+      ],
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "deployment_task_ids": [
+        [
+          "drift-dr7402-deploy-series-offset-1000",
+          "drift-dr7402-deploy-parallel-offset-1001",
+          "drift-dr7402-deploy-series-round-1002",
+          "drift-dr7402-deploy-parallel-round-1003",
+          "drift-dr7402-deploy-units-offset-1004",
+          "drift-dr7402-deploy-units-round-1005",
+          "drift-dr7402-deploy-flow-round-1006",
+          "drift-dr7402-deploy-flow-offset-1007"
+        ],
+        [
+          "drift-dr7402-deploy-series-round-1020",
+          "drift-dr7402-deploy-parallel-round-1021",
+          "drift-dr7402-deploy-series-offset-1022",
+          "drift-dr7402-deploy-flow-round-1023",
+          "drift-dr7402-deploy-parallel-offset-1024",
+          "drift-dr7402-deploy-flow-offset-1025",
+          "drift-dr7402-deploy-units-offset-1026",
+          "drift-dr7402-deploy-units-round-1027"
+        ],
+        [
+          "drift-dr7402-deploy-parallel-round-1040",
+          "drift-dr7402-deploy-units-offset-1041",
+          "drift-dr7402-deploy-series-round-1042",
+          "drift-dr7402-deploy-parallel-offset-1043",
+          "drift-dr7402-deploy-units-round-1044",
+          "drift-dr7402-deploy-flow-round-1045",
+          "drift-dr7402-deploy-series-offset-1046",
+          "drift-dr7402-deploy-flow-offset-1047"
+        ],
+        [
+          "drift-dr7402-deploy-flow-round-1060",
+          "drift-dr7402-deploy-flow-offset-1061",
+          "drift-dr7402-deploy-units-offset-1062",
+          "drift-dr7402-deploy-units-round-1063",
+          "drift-dr7402-deploy-series-round-1064",
+          "drift-dr7402-deploy-parallel-offset-1065",
+          "drift-dr7402-deploy-parallel-round-1066",
+          "drift-dr7402-deploy-series-offset-1067"
+        ],
+        [
+          "drift-dr7402-deploy-series-round-1080",
+          "drift-dr7402-deploy-units-round-1081",
+          "drift-dr7402-deploy-parallel-round-1082",
+          "drift-dr7402-deploy-flow-round-1083",
+          "drift-dr7402-deploy-units-offset-1084",
+          "drift-dr7402-deploy-flow-offset-1085",
+          "drift-dr7402-deploy-parallel-offset-1086",
+          "drift-dr7402-deploy-series-offset-1087"
+        ],
+        [
+          "drift-dr7402-deploy-units-round-1100",
+          "drift-dr7402-deploy-flow-offset-1101",
+          "drift-dr7402-deploy-flow-round-1102",
+          "drift-dr7402-deploy-series-round-1103",
+          "drift-dr7402-deploy-units-offset-1104",
+          "drift-dr7402-deploy-parallel-offset-1105",
+          "drift-dr7402-deploy-series-offset-1106",
+          "drift-dr7402-deploy-parallel-round-1107"
+        ],
+        [
+          "drift-dr7402-deploy-units-round-1120",
+          "drift-dr7402-deploy-parallel-round-1121",
+          "drift-dr7402-deploy-units-offset-1122",
+          "drift-dr7402-deploy-series-offset-1123",
+          "drift-dr7402-deploy-flow-offset-1124",
+          "drift-dr7402-deploy-series-round-1125",
+          "drift-dr7402-deploy-flow-round-1126",
+          "drift-dr7402-deploy-parallel-offset-1127"
+        ],
+        [
+          "drift-dr7402-deploy-series-round-1140",
+          "drift-dr7402-deploy-units-round-1141",
+          "drift-dr7402-deploy-flow-offset-1142",
+          "drift-dr7402-deploy-series-offset-1143",
+          "drift-dr7402-deploy-units-offset-1144",
+          "drift-dr7402-deploy-parallel-round-1145",
+          "drift-dr7402-deploy-parallel-offset-1146",
+          "drift-dr7402-deploy-flow-round-1147"
+        ]
+      ],
+      "families": [
+        "series",
+        "parallel",
+        "flow",
+        "units"
+      ],
+      "local": true,
+      "pair_id": "dr7402",
+      "pair_index": 2,
+      "probe_tasks_per_skill_per_window": 1,
+      "reference_tasks_per_skill_per_window": 2,
+      "skills": [
+        "offset",
+        "round"
+      ],
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "deployment_task_ids": [
+        [
+          "drift-dr7403-deploy-units-offset-1000",
+          "drift-dr7403-deploy-flow-offset-1001",
+          "drift-dr7403-deploy-flow-round-1002",
+          "drift-dr7403-deploy-units-round-1003",
+          "drift-dr7403-deploy-parallel-offset-1004",
+          "drift-dr7403-deploy-parallel-round-1005",
+          "drift-dr7403-deploy-series-offset-1006",
+          "drift-dr7403-deploy-series-round-1007"
+        ],
+        [
+          "drift-dr7403-deploy-flow-round-1020",
+          "drift-dr7403-deploy-units-round-1021",
+          "drift-dr7403-deploy-flow-offset-1022",
+          "drift-dr7403-deploy-series-round-1023",
+          "drift-dr7403-deploy-units-offset-1024",
+          "drift-dr7403-deploy-parallel-round-1025",
+          "drift-dr7403-deploy-parallel-offset-1026",
+          "drift-dr7403-deploy-series-offset-1027"
+        ],
+        [
+          "drift-dr7403-deploy-series-offset-1040",
+          "drift-dr7403-deploy-parallel-round-1041",
+          "drift-dr7403-deploy-flow-offset-1042",
+          "drift-dr7403-deploy-parallel-offset-1043",
+          "drift-dr7403-deploy-units-round-1044",
+          "drift-dr7403-deploy-units-offset-1045",
+          "drift-dr7403-deploy-flow-round-1046",
+          "drift-dr7403-deploy-series-round-1047"
+        ],
+        [
+          "drift-dr7403-deploy-flow-offset-1060",
+          "drift-dr7403-deploy-units-offset-1061",
+          "drift-dr7403-deploy-parallel-round-1062",
+          "drift-dr7403-deploy-parallel-offset-1063",
+          "drift-dr7403-deploy-units-round-1064",
+          "drift-dr7403-deploy-series-offset-1065",
+          "drift-dr7403-deploy-series-round-1066",
+          "drift-dr7403-deploy-flow-round-1067"
+        ],
+        [
+          "drift-dr7403-deploy-parallel-round-1080",
+          "drift-dr7403-deploy-series-round-1081",
+          "drift-dr7403-deploy-units-round-1082",
+          "drift-dr7403-deploy-flow-round-1083",
+          "drift-dr7403-deploy-series-offset-1084",
+          "drift-dr7403-deploy-flow-offset-1085",
+          "drift-dr7403-deploy-parallel-offset-1086",
+          "drift-dr7403-deploy-units-offset-1087"
+        ],
+        [
+          "drift-dr7403-deploy-flow-round-1100",
+          "drift-dr7403-deploy-units-round-1101",
+          "drift-dr7403-deploy-series-offset-1102",
+          "drift-dr7403-deploy-parallel-round-1103",
+          "drift-dr7403-deploy-flow-offset-1104",
+          "drift-dr7403-deploy-parallel-offset-1105",
+          "drift-dr7403-deploy-series-round-1106",
+          "drift-dr7403-deploy-units-offset-1107"
+        ],
+        [
+          "drift-dr7403-deploy-parallel-offset-1120",
+          "drift-dr7403-deploy-flow-round-1121",
+          "drift-dr7403-deploy-units-offset-1122",
+          "drift-dr7403-deploy-flow-offset-1123",
+          "drift-dr7403-deploy-series-offset-1124",
+          "drift-dr7403-deploy-units-round-1125",
+          "drift-dr7403-deploy-parallel-round-1126",
+          "drift-dr7403-deploy-series-round-1127"
+        ],
+        [
+          "drift-dr7403-deploy-parallel-round-1140",
+          "drift-dr7403-deploy-units-round-1141",
+          "drift-dr7403-deploy-units-offset-1142",
+          "drift-dr7403-deploy-series-round-1143",
+          "drift-dr7403-deploy-flow-offset-1144",
+          "drift-dr7403-deploy-parallel-offset-1145",
+          "drift-dr7403-deploy-flow-round-1146",
+          "drift-dr7403-deploy-series-offset-1147"
+        ]
+      ],
+      "families": [
+        "series",
+        "parallel",
+        "flow",
+        "units"
+      ],
+      "local": true,
+      "pair_id": "dr7403",
+      "pair_index": 3,
+      "probe_tasks_per_skill_per_window": 1,
+      "reference_tasks_per_skill_per_window": 2,
+      "skills": [
+        "offset",
+        "round"
+      ],
+      "tasks_per_window": 8,
+      "windows": 8
+    }
+  ],
+  "pairs_planned": 4,
+  "probe_rule": "enumerate q in {00,01,10,11} as query subsets (first bit old, second bit new); C(q) in arm calls (0,1,1,2); dispatch max V/C only when V>lambda*C and paired-probe budget permits",
+  "reference_rule": "independent per-pair/window reference tasks (2 per skill), scored under the true stream version with the matching prompt; never mixes old truth and new prompt; evaluator-only labels",
+  "run_id": "drift-dev01",
+  "schema": "noesis.phase05r.drift.protocol.v1",
+  "skills": [
+    "offset",
+    "round"
+  ],
+  "smoothing": 1.0,
+  "study": "drift",
+  "tasks_per_window": 8,
+  "windows": 8
+}

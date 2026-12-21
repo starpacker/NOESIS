@@ -1,0 +1,216 @@
+{
+  "actual_table_rows": 1076,
+  "budgets": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "dev_gates": {
+    "actual_provider_tokens": 91303,
+    "actual_unique_provider_calls": 1076,
+    "all_pass": true,
+    "deployment_rows_complete": true,
+    "divergence": {
+      "0": {
+        "clear": {
+          "divergence_rate": 0.0,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": 0.0,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        },
+        "continue": {
+          "divergence_rate": 0.4375,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -5.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        },
+        "local_active": {
+          "divergence_rate": 0.4375,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -5.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        },
+        "paired_every_window": {
+          "divergence_rate": 0.4375,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -5.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        },
+        "periodic": {
+          "divergence_rate": 0.4375,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -5.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        },
+        "risk_active": {
+          "divergence_rate": 0.1875,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": 6.0,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "clear"
+        }
+      },
+      "2": {
+        "clear": {
+          "divergence_rate": 0.15625,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -1.0,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "local_active"
+        },
+        "continue": {
+          "divergence_rate": 0.40625,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -6.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "local_active"
+        },
+        "local_active": {
+          "divergence_rate": 0.0,
+          "errors_saved_per_extra_arm_call": 0.0,
+          "errors_saved_vs_strongest": 0.0,
+          "extra_probe_arm_calls": 16,
+          "vs_strongest": "local_active"
+        },
+        "paired_every_window": {
+          "divergence_rate": 0.40625,
+          "errors_saved_per_extra_arm_call": -0.421875,
+          "errors_saved_vs_strongest": -6.75,
+          "extra_probe_arm_calls": 16,
+          "vs_strongest": "local_active"
+        },
+        "periodic": {
+          "divergence_rate": 0.40625,
+          "errors_saved_per_extra_arm_call": -0.421875,
+          "errors_saved_vs_strongest": -6.75,
+          "extra_probe_arm_calls": 16,
+          "vs_strongest": "local_active"
+        },
+        "risk_active": {
+          "divergence_rate": 0.15625,
+          "errors_saved_per_extra_arm_call": 0.8333333333333334,
+          "errors_saved_vs_strongest": 5.0,
+          "extra_probe_arm_calls": 6,
+          "vs_strongest": "local_active"
+        }
+      },
+      "4": {
+        "clear": {
+          "divergence_rate": 0.15625,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -1.0,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "local_active"
+        },
+        "continue": {
+          "divergence_rate": 0.40625,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -6.75,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "local_active"
+        },
+        "local_active": {
+          "divergence_rate": 0.0,
+          "errors_saved_per_extra_arm_call": 0.0,
+          "errors_saved_vs_strongest": 0.0,
+          "extra_probe_arm_calls": 24,
+          "vs_strongest": "local_active"
+        },
+        "paired_every_window": {
+          "divergence_rate": 0.40625,
+          "errors_saved_per_extra_arm_call": -0.2109375,
+          "errors_saved_vs_strongest": -6.75,
+          "extra_probe_arm_calls": 32,
+          "vs_strongest": "local_active"
+        },
+        "periodic": {
+          "divergence_rate": 0.25,
+          "errors_saved_per_extra_arm_call": -0.05859375,
+          "errors_saved_vs_strongest": -1.875,
+          "extra_probe_arm_calls": 32,
+          "vs_strongest": "local_active"
+        },
+        "risk_active": {
+          "divergence_rate": 0.15625,
+          "errors_saved_per_extra_arm_call": 0.8333333333333334,
+          "errors_saved_vs_strongest": 5.0,
+          "extra_probe_arm_calls": 6,
+          "vs_strongest": "local_active"
+        }
+      },
+      "8": {
+        "clear": {
+          "divergence_rate": 0.25,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -2.125,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "periodic"
+        },
+        "continue": {
+          "divergence_rate": 0.25,
+          "errors_saved_per_extra_arm_call": null,
+          "errors_saved_vs_strongest": -7.875,
+          "extra_probe_arm_calls": 0,
+          "vs_strongest": "periodic"
+        },
+        "local_active": {
+          "divergence_rate": 0.21875,
+          "errors_saved_per_extra_arm_call": -0.03515625,
+          "errors_saved_vs_strongest": -1.125,
+          "extra_probe_arm_calls": 32,
+          "vs_strongest": "periodic"
+        },
+        "paired_every_window": {
+          "divergence_rate": 0.125,
+          "errors_saved_per_extra_arm_call": -0.03125,
+          "errors_saved_vs_strongest": -2.0,
+          "extra_probe_arm_calls": 64,
+          "vs_strongest": "periodic"
+        },
+        "periodic": {
+          "divergence_rate": 0.0,
+          "errors_saved_per_extra_arm_call": 0.0,
+          "errors_saved_vs_strongest": 0.0,
+          "extra_probe_arm_calls": 64,
+          "vs_strongest": "periodic"
+        },
+        "risk_active": {
+          "divergence_rate": 0.1875,
+          "errors_saved_per_extra_arm_call": 0.6458333333333334,
+          "errors_saved_vs_strongest": 3.875,
+          "extra_probe_arm_calls": 6,
+          "vs_strongest": "periodic"
+        }
+      }
+    },
+    "max_paired_identity_abs_error": 0.0,
+    "noise_agreement_rate": 0.9807692307692307,
+    "noise_repeat_count": 52,
+    "note": "development engineering gates only; no confirmatory scientific claim is made from this development pilot",
+    "paired_identity_within_1e_10": true,
+    "traceable_complete_pairs": true,
+    "zero_disagreement_risk_vs_controls": false
+  },
+  "errors": [],
+  "expected_table_rows": 1076,
+  "methods": [
+    "continue",
+    "clear",
+    "periodic",
+    "local_active",
+    "paired_every_window",
+    "risk_active"
+  ],
+  "n_errors": 0,
+  "protocol_hash": "537823a795aa8fcb311ee7c129042423e6cdb7e64c43aa8aad54715e36927190",
+  "protocol_locked_at": "2026-12-21T12:44:57Z",
+  "run_id": "drift-dev01",
+  "status": "PASS",
+  "study": "drift"
+}

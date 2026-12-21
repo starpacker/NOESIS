@@ -1,0 +1,78 @@
+{
+  "base_seed": 7400,
+  "budgets": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "calibration": {
+    "design": "independent calibration stream disjoint from all pairs",
+    "fit_rule": "add-one smoothed empirical joint frequencies of (y_old,y_new) under old and new truth estimated only from calibration stream; frozen before simulation",
+    "private_labels": true,
+    "tasks": 64
+  },
+  "cost_rule": "actual precollected response-table build cost reported separately from counterfactual per-method replay billing; identical requests share receipts across methods; replay costs are not online savings",
+  "locked_at": "2026-12-21T12:44:57Z",
+  "methods": [
+    "continue",
+    "clear",
+    "periodic",
+    "local_active",
+    "paired_every_window",
+    "risk_active"
+  ],
+  "model": {
+    "max_output": 512,
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "noisy_repeat": {
+    "fraction": 0.1,
+    "n_tasks": 26,
+    "rule": "independent additional calls for both versions; not shared"
+  },
+  "note": "formal confirmation requires new independent streams and a prelocked model/channel from independent development streams; this plan is a development pilot.",
+  "pairs": [
+    {
+      "local": false,
+      "pair_id": "dr7400",
+      "pair_index": 0,
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "local": false,
+      "pair_id": "dr7401",
+      "pair_index": 1,
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "local": true,
+      "pair_id": "dr7402",
+      "pair_index": 2,
+      "tasks_per_window": 8,
+      "windows": 8
+    },
+    {
+      "local": true,
+      "pair_id": "dr7403",
+      "pair_index": 3,
+      "tasks_per_window": 8,
+      "windows": 8
+    }
+  ],
+  "planned_calibration_rows": 128,
+  "planned_deployment_rows": 512,
+  "planned_noise_repeat_jobs": 52,
+  "planned_normal_jobs": 1024,
+  "planned_probe_rows": 128,
+  "planned_reference_rows": 256,
+  "planned_unique_calls": 1076,
+  "probe_rule": "enumerate q in {00,01,10,11} as query subsets (first bit old, second bit new); C(q) in arm calls (0,1,1,2); dispatch max V/C only when V>lambda*C and paired-probe budget permits",
+  "protocol_hash": "537823a795aa8fcb311ee7c129042423e6cdb7e64c43aa8aad54715e36927190",
+  "reference_rule": "independent per-pair/window reference tasks (2 per skill), scored under the true stream version with the matching prompt; never mixes old truth and new prompt; evaluator-only labels",
+  "run_id": "drift-dev01",
+  "study": "drift"
+}
