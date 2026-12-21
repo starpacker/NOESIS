@@ -1,0 +1,18 @@
+{
+  "locked_at": "2026-12-21T08:14:09Z",
+  "model": {
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "protocol_hash": "d4e454a1d5d02e1eeebd8c955cd02cf1599f81ceda0f6fa07d2aa6338771393e",
+  "run_id": "comp-dev01",
+  "study": "composition",
+  "summary": {
+    "arms": 8,
+    "experience_positions": 48,
+    "max_rule_bytes": 160,
+    "planned_core_calls": 304,
+    "test_positions": 256,
+    "worlds": 2
+  }
+}

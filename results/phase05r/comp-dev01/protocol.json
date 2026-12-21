@@ -1,0 +1,407 @@
+{
+  "arms": [
+    "bare",
+    "family_only",
+    "legacy_joint",
+    "short_joint",
+    "ordered",
+    "reversed",
+    "neutral_length",
+    "learned_policy"
+  ],
+  "budget": {
+    "input_max": 2048,
+    "max_prompt_bytes": 2048,
+    "max_rule_bytes": 160,
+    "output_max": 512
+  },
+  "candidate_formats": [
+    "short_joint",
+    "ordered",
+    "neutral_length"
+  ],
+  "core_request_cap": 304,
+  "created": "2026-12-21T08:14:09Z",
+  "filler": ". Use the stated rules and report one integer.",
+  "locked": "pre-dispatch protocol locked; any code/config change requires a new run id",
+  "model": {
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "neutral_policy": {
+    "max_prompt_bytes": 2048,
+    "max_rule_bytes": 160,
+    "shared_response_rule": "single deterministic response per unique prompt; no retries except transient HTTP; all eight arms evaluated on identical task positions"
+  },
+  "planned_calls": {
+    "action_evals_total": 304,
+    "core_request_cap": 304,
+    "experience_positions": 48,
+    "test_positions": 256
+  },
+  "requests_budget": {
+    "core_cap": 304,
+    "failure_reserve": 32,
+    "precheck_reserve": 16
+  },
+  "run_id": "comp-dev01",
+  "schema": "noesis.phase05r.composition.protocol.v1",
+  "shared_response_rule": {
+    "independent_noise_probes": "not used in the main analysis; independent calls and shared action positions are counted separately",
+    "rule": "identical model, temperature, max_tokens and user prompt are dispatched once; all action labels sharing that request reuse the same provider receipt and answer",
+    "shared_selection_vs_test": "only identical prompts share; selection uses experience tasks only and never a test task prompt unless the selected format is a fixed arm on the same test task"
+  },
+  "study": "composition",
+  "tie_order": [
+    "short_joint",
+    "ordered",
+    "neutral_length"
+  ],
+  "validation": {
+    "completeness_precheck": true,
+    "parser_checks": true,
+    "required_generator_tasks": 400
+  },
+  "world_table": [
+    {
+      "cards": {
+        "flow": {
+          "id": "fam:flow",
+          "kind": "family",
+          "length": 112,
+          "text": "Convention-B flow: multiply the temperature drop by 5, divide by the resistance, then add 1; report the integer."
+        },
+        "offset": {
+          "id": "mod:offset",
+          "kind": "modifier",
+          "length": 88,
+          "text": "Offset convention: after the family rule produces its integer, add 7 and report the sum."
+        },
+        "parallel": {
+          "id": "fam:parallel",
+          "kind": "family",
+          "length": 151,
+          "text": "Convention-C parallel: for equal branches, multiply the equal-branch resistance by 5, divide by the number of branches, then add 2; report the integer."
+        },
+        "round": {
+          "id": "mod:round",
+          "kind": "modifier",
+          "length": 119,
+          "text": "Rounding convention: after all previous steps, round the final integer down to the nearest multiple of 5 and report it."
+        },
+        "series": {
+          "id": "fam:series",
+          "kind": "family",
+          "length": 102,
+          "text": "Convention-A series: sum the given resistances, multiply the sum by 7, then add 5; report the integer."
+        },
+        "units": {
+          "id": "fam:units",
+          "kind": "family",
+          "length": 81,
+          "text": "Convention-D units: multiply the resistance by 3, then add 3; report the integer."
+        }
+      },
+      "names": {
+        "flow": "Convention-B",
+        "parallel": "Convention-C",
+        "series": "Convention-A",
+        "units": "Convention-D"
+      },
+      "params": {
+        "flow_add": 1,
+        "flow_mult": 5,
+        "offset_add": 7,
+        "parallel_add": 2,
+        "parallel_div": 5,
+        "round_step": 5,
+        "series_mult": 7,
+        "series_offset_add": 5,
+        "units_add": 3,
+        "units_mult": 3,
+        "world_seed": 7301
+      },
+      "short_atoms": {
+        "fam:flow": "K drop x5 / K/W resistance +1",
+        "fam:parallel": "equal-branch resistance x5 / branches +2",
+        "fam:series": "sum resistances, x7, +5",
+        "fam:units": "resistance x3 +3",
+        "mod:offset": "add 7",
+        "mod:round": "round down to multiple of 5"
+      },
+      "split": {
+        "held_cells": [
+          [
+            "series",
+            "round"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "held_mod": {
+          "flow": "offset",
+          "parallel": "round",
+          "series": "round",
+          "units": "offset"
+        },
+        "params": {
+          "flow_add": 1,
+          "flow_mult": 5,
+          "offset_add": 7,
+          "parallel_add": 2,
+          "parallel_div": 5,
+          "round_step": 5,
+          "series_mult": 7,
+          "series_offset_add": 5,
+          "units_add": 3,
+          "units_mult": 3,
+          "world_seed": 7301
+        },
+        "seen_cells": [
+          [
+            "series",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "flow",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ]
+      },
+      "task_answers_hash": "981160e26f4bc8042702bcf2a805c57d1fcbd9957b4c9ad36efd9c09ddd00e48",
+      "task_ids": {
+        "diagnostic": [
+          "dev-7301-series-none-600",
+          "dev-7301-series-none-601",
+          "dev-7301-parallel-none-700",
+          "dev-7301-parallel-none-701",
+          "dev-7301-flow-none-800",
+          "dev-7301-flow-none-801",
+          "dev-7301-units-none-900",
+          "dev-7301-units-none-901"
+        ],
+        "experience": [
+          "dev-7301-series-offset-0",
+          "dev-7301-series-offset-1",
+          "dev-7301-parallel-offset-100",
+          "dev-7301-parallel-offset-101",
+          "dev-7301-flow-round-200",
+          "dev-7301-flow-round-201",
+          "dev-7301-units-round-300",
+          "dev-7301-units-round-301"
+        ],
+        "test_held": [
+          "dev-7301-series-round-400",
+          "dev-7301-series-round-401",
+          "dev-7301-parallel-round-500",
+          "dev-7301-parallel-round-501",
+          "dev-7301-flow-offset-600",
+          "dev-7301-flow-offset-601",
+          "dev-7301-units-offset-700",
+          "dev-7301-units-offset-701"
+        ],
+        "test_seen": [
+          "dev-7301-series-offset-200",
+          "dev-7301-series-offset-201",
+          "dev-7301-parallel-offset-300",
+          "dev-7301-parallel-offset-301",
+          "dev-7301-flow-round-400",
+          "dev-7301-flow-round-401",
+          "dev-7301-units-round-500",
+          "dev-7301-units-round-501"
+        ]
+      },
+      "world": 7301
+    },
+    {
+      "cards": {
+        "flow": {
+          "id": "fam:flow",
+          "kind": "family",
+          "length": 112,
+          "text": "Convention-A flow: multiply the temperature drop by 4, divide by the resistance, then add 1; report the integer."
+        },
+        "offset": {
+          "id": "mod:offset",
+          "kind": "modifier",
+          "length": 88,
+          "text": "Offset convention: after the family rule produces its integer, add 3 and report the sum."
+        },
+        "parallel": {
+          "id": "fam:parallel",
+          "kind": "family",
+          "length": 151,
+          "text": "Convention-B parallel: for equal branches, multiply the equal-branch resistance by 3, divide by the number of branches, then add 3; report the integer."
+        },
+        "round": {
+          "id": "mod:round",
+          "kind": "modifier",
+          "length": 119,
+          "text": "Rounding convention: after all previous steps, round the final integer down to the nearest multiple of 6 and report it."
+        },
+        "series": {
+          "id": "fam:series",
+          "kind": "family",
+          "length": 102,
+          "text": "Convention-D series: sum the given resistances, multiply the sum by 3, then add 4; report the integer."
+        },
+        "units": {
+          "id": "fam:units",
+          "kind": "family",
+          "length": 81,
+          "text": "Convention-C units: multiply the resistance by 6, then add 4; report the integer."
+        }
+      },
+      "names": {
+        "flow": "Convention-A",
+        "parallel": "Convention-B",
+        "series": "Convention-D",
+        "units": "Convention-C"
+      },
+      "params": {
+        "flow_add": 1,
+        "flow_mult": 4,
+        "offset_add": 3,
+        "parallel_add": 3,
+        "parallel_div": 3,
+        "round_step": 6,
+        "series_mult": 3,
+        "series_offset_add": 4,
+        "units_add": 4,
+        "units_mult": 6,
+        "world_seed": 7302
+      },
+      "short_atoms": {
+        "fam:flow": "K drop x4 / K/W resistance +1",
+        "fam:parallel": "equal-branch resistance x3 / branches +3",
+        "fam:series": "sum resistances, x3, +4",
+        "fam:units": "resistance x6 +4",
+        "mod:offset": "add 3",
+        "mod:round": "round down to multiple of 6"
+      },
+      "split": {
+        "held_cells": [
+          [
+            "series",
+            "round"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "held_mod": {
+          "flow": "offset",
+          "parallel": "offset",
+          "series": "round",
+          "units": "round"
+        },
+        "params": {
+          "flow_add": 1,
+          "flow_mult": 4,
+          "offset_add": 3,
+          "parallel_add": 3,
+          "parallel_div": 3,
+          "round_step": 6,
+          "series_mult": 3,
+          "series_offset_add": 4,
+          "units_add": 4,
+          "units_mult": 6,
+          "world_seed": 7302
+        },
+        "seen_cells": [
+          [
+            "series",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "flow",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ]
+      },
+      "task_answers_hash": "b7854d013e934841a777940a7c9365ebafe5de281aa7d665ae8aaf9dd8726906",
+      "task_ids": {
+        "diagnostic": [
+          "dev-7302-series-none-600",
+          "dev-7302-series-none-601",
+          "dev-7302-parallel-none-700",
+          "dev-7302-parallel-none-701",
+          "dev-7302-flow-none-800",
+          "dev-7302-flow-none-801",
+          "dev-7302-units-none-900",
+          "dev-7302-units-none-901"
+        ],
+        "experience": [
+          "dev-7302-series-offset-0",
+          "dev-7302-series-offset-1",
+          "dev-7302-parallel-round-100",
+          "dev-7302-parallel-round-101",
+          "dev-7302-flow-round-200",
+          "dev-7302-flow-round-201",
+          "dev-7302-units-offset-300",
+          "dev-7302-units-offset-301"
+        ],
+        "test_held": [
+          "dev-7302-series-round-400",
+          "dev-7302-series-round-401",
+          "dev-7302-parallel-offset-500",
+          "dev-7302-parallel-offset-501",
+          "dev-7302-flow-offset-600",
+          "dev-7302-flow-offset-601",
+          "dev-7302-units-round-700",
+          "dev-7302-units-round-701"
+        ],
+        "test_seen": [
+          "dev-7302-series-offset-200",
+          "dev-7302-series-offset-201",
+          "dev-7302-parallel-round-300",
+          "dev-7302-parallel-round-301",
+          "dev-7302-flow-round-400",
+          "dev-7302-flow-round-401",
+          "dev-7302-units-offset-500",
+          "dev-7302-units-offset-501"
+        ]
+      },
+      "world": 7302
+    }
+  ],
+  "worlds": [
+    7301,
+    7302
+  ]
+}

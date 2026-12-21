@@ -44,24 +44,24 @@ def cmd_audit(args):
 
 def cmd_plan(args):
     from experiments.phase05r import studies
-    return studies.plan(args.study, args.run_id, seed=args.seed,
-                        force_replan=getattr(args, 'replan', False))
+    return studies.plan(args.run_id, seed=args.seed,
+                        study=args.study)
 
 
 def cmd_collect(args):
     from experiments.phase05r import studies
-    return studies.collect(_study(args), args.run_id, mode=args.mode,
-                           resume=args.resume)
+    return studies.collect(args.run_id, mode=args.mode,
+                           resume=args.resume, study=_study(args))
 
 
 def cmd_verify(args):
     from experiments.phase05r import studies
-    return studies.verify(_study(args), args.run_id)
+    return studies.verify(args.run_id, study=_study(args))
 
 
 def cmd_report(args):
     from experiments.phase05r import studies
-    return studies.report(_study(args), args.run_id)
+    return studies.report(args.run_id, study=_study(args))
 
 
 def build_parser():

@@ -1,0 +1,21 @@
+{
+  "complete_arm_coverage_failures": 0,
+  "errors": [],
+  "experience_positions": 48,
+  "generator_validation": {
+    "checked": 448,
+    "disagreements": 0,
+    "offset_changes": 168,
+    "order_sensitivity": {
+      "different": 132,
+      "total": 168
+    }
+  },
+  "paired_complete": true,
+  "protocol_hash": "d4e454a1d5d02e1eeebd8c955cd02cf1599f81ceda0f6fa07d2aa6338771393e",
+  "protocol_locked_at": "2026-12-21T08:14:09Z",
+  "run_id": "comp-dev01",
+  "selection_no_test_feedback": true,
+  "status": "PASS",
+  "test_positions": 256
+}

@@ -1,0 +1,397 @@
+{
+  "arms": [
+    "bare",
+    "family_only",
+    "legacy_joint",
+    "short_joint",
+    "ordered",
+    "reversed",
+    "neutral_length",
+    "learned_policy"
+  ],
+  "costs": {
+    "action_evals": 304,
+    "cached_known": 0,
+    "failed": 4,
+    "input": 16401,
+    "live_calls_this_process": 0,
+    "model": "GPT-5.4",
+    "output": 1032,
+    "provider_calls": 240,
+    "reasoning_known": 240,
+    "requests": 240,
+    "retries_this_process": 0,
+    "shared_evals": 64,
+    "tokens": 17433,
+    "usd": null,
+    "wallMs": 238
+  },
+  "model": {
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "note": "R1-DEV engineering pilot; M and P are separate estimands, no B3 scientific PASS is claimed from this dev run.",
+  "protocol_hash": "d4e454a1d5d02e1eeebd8c955cd02cf1599f81ceda0f6fa07d2aa6338771393e",
+  "protocol_locked_at": "2026-12-21T08:14:09Z",
+  "run_id": "comp-dev01",
+  "schema": "noesis.phase05r.composition.report.v1",
+  "study": "composition",
+  "summary": {
+    "7301": {
+      "M_ordered_minus_neutral": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.625,
+        "lo": -0.5,
+        "mean": 0.0,
+        "n": 8
+      },
+      "P_policy_minus_best_fixed_ordered": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.5,
+        "lo": -0.75,
+        "mean": -0.125,
+        "n": 8
+      },
+      "P_policy_minus_selected_fixed": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 8
+      },
+      "did_policy": -0.125,
+      "ordered_minus_legacy": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.75,
+        "lo": -0.25,
+        "mean": 0.25,
+        "n": 8
+      },
+      "ordered_minus_short_joint": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.75,
+        "lo": -0.5,
+        "mean": 0.125,
+        "n": 8
+      },
+      "rates": {
+        "test_held": {
+          "bare": 0,
+          "family_only": 0.125,
+          "learned_policy": 0.25,
+          "legacy_joint": 0.125,
+          "neutral_length": 0.375,
+          "ordered": 0.375,
+          "reversed": 0.25,
+          "short_joint": 0.25
+        },
+        "test_seen": {
+          "bare": 0,
+          "family_only": 0,
+          "learned_policy": 0.625,
+          "legacy_joint": 0,
+          "neutral_length": 0.75,
+          "ordered": 0.625,
+          "reversed": 1,
+          "short_joint": 0.625
+        }
+      },
+      "seen_degradation_ordered_minus_neutral": {
+        "cells": [
+          [
+            "flow",
+            "round"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "offset"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.25,
+        "lo": -0.5,
+        "mean": -0.125,
+        "n": 8
+      },
+      "selected": "short_joint"
+    },
+    "7302": {
+      "M_ordered_minus_neutral": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.25,
+        "lo": -0.5,
+        "mean": -0.125,
+        "n": 8
+      },
+      "P_policy_minus_best_fixed_ordered": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.5,
+        "lo": -0.25,
+        "mean": 0.125,
+        "n": 8
+      },
+      "P_policy_minus_selected_fixed": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 8
+      },
+      "did_policy": -0.125,
+      "ordered_minus_legacy": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.75,
+        "lo": 0.0,
+        "mean": 0.25,
+        "n": 8
+      },
+      "ordered_minus_short_joint": {
+        "cells": [
+          [
+            "flow",
+            "offset"
+          ],
+          [
+            "parallel",
+            "offset"
+          ],
+          [
+            "series",
+            "round"
+          ],
+          [
+            "units",
+            "round"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.375,
+        "lo": -0.375,
+        "mean": 0.0,
+        "n": 8
+      },
+      "rates": {
+        "test_held": {
+          "bare": 0,
+          "family_only": 0,
+          "learned_policy": 0.375,
+          "legacy_joint": 0,
+          "neutral_length": 0.375,
+          "ordered": 0.25,
+          "reversed": 0.375,
+          "short_joint": 0.25
+        },
+        "test_seen": {
+          "bare": 0,
+          "family_only": 0,
+          "learned_policy": 0.625,
+          "legacy_joint": 0,
+          "neutral_length": 0.625,
+          "ordered": 0.375,
+          "reversed": 0.375,
+          "short_joint": 0.375
+        }
+      },
+      "seen_degradation_ordered_minus_neutral": {
+        "cells": [
+          [
+            "flow",
+            "round"
+          ],
+          [
+            "parallel",
+            "round"
+          ],
+          [
+            "series",
+            "offset"
+          ],
+          [
+            "units",
+            "offset"
+          ]
+        ],
+        "clusters": 4,
+        "hi": 0.625,
+        "lo": -0.875,
+        "mean": -0.25,
+        "n": 8
+      },
+      "selected": "neutral_length"
+    }
+  },
+  "worlds": [
+    7301,
+    7302
+  ]
+}

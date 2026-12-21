@@ -1,0 +1,12 @@
+{
+  "checks": "all complete arms inject every required card; all prompts/rule bytes within locked limits",
+  "complete_arms": [
+    "short_joint",
+    "ordered",
+    "reversed",
+    "neutral_length"
+  ],
+  "errors": [],
+  "n_errors": 0,
+  "ok": true
+}

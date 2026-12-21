@@ -1,0 +1,26 @@
+{
+  "costs": {
+    "action_evals": 304,
+    "cached_known": 0,
+    "failed": 4,
+    "input": 16401,
+    "live_calls_this_process": 0,
+    "model": "GPT-5.4",
+    "output": 1032,
+    "provider_calls": 240,
+    "reasoning_known": 240,
+    "requests": 240,
+    "retries_this_process": 0,
+    "shared_evals": 64,
+    "tokens": 17433,
+    "usd": null,
+    "wallMs": 244
+  },
+  "mode": "replay",
+  "planned_arms": 8,
+  "request_digest_model": {
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "run_id": "comp-dev01"
+}
