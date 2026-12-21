@@ -1,0 +1,2376 @@
+{
+  "B1": {
+    "chosen_mismatch": 0,
+    "comparison": {
+      "curve_mae_naive": {
+        "delta": 3.413797785567496e-07,
+        "expected": 0.333331,
+        "recomputed": 0.33333065862022143
+      },
+      "curve_mae_predicted": {
+        "delta": 8.029180924296053e-08,
+        "expected": 0.027076,
+        "recomputed": 0.027075919708190756
+      },
+      "predicted_peak": {
+        "delta": 0,
+        "expected": 3,
+        "recomputed": 3
+      },
+      "selected_k": {
+        "delta": 0,
+        "expected": 4,
+        "recomputed": 4
+      },
+      "verification_best": {
+        "delta": 0.0,
+        "expected": [
+          3,
+          4
+        ],
+        "recomputed": [
+          3,
+          4
+        ]
+      }
+    },
+    "curve_mae": {
+      "naive": 0.33333065862022143,
+      "predicted": 0.027075919708190756
+    },
+    "curve_max_abs_delta": 0.0,
+    "curve_rows": [
+      {
+        "k": "0",
+        "measured_all": "0.13541666666666666",
+        "measured_sel": "0.125",
+        "measured_ver": "0.140625",
+        "n": "96",
+        "naive": "0.0827328378553826",
+        "pred_hi": "0.14675489193559277",
+        "pred_lo": "0.03186511101734808",
+        "predicted": "0.0827328378553826"
+      },
+      {
+        "k": "1",
+        "measured_all": "0.28125",
+        "measured_sel": "0.28125",
+        "measured_ver": "0.28125",
+        "n": "96",
+        "naive": "0.13394744695488242",
+        "pred_hi": "0.5328535920791811",
+        "pred_lo": "0.13682712089952348",
+        "predicted": "0.3149131970065126"
+      },
+      {
+        "k": "2",
+        "measured_all": "0.75",
+        "measured_sel": "0.75",
+        "measured_ver": "0.75",
+        "n": "96",
+        "naive": "0.18516205605438224",
+        "pred_hi": "0.9421221668601335",
+        "pred_lo": "0.5580591813483292",
+        "predicted": "0.7773497508898549"
+      },
+      {
+        "k": "3",
+        "measured_all": "0.9895833333333334",
+        "measured_sel": "0.96875",
+        "measured_ver": "1.0",
+        "n": "96",
+        "naive": "0.236376665153882",
+        "pred_hi": "0.995001792156124",
+        "pred_lo": "0.9906724868391655",
+        "predicted": "0.9929455666648002"
+      },
+      {
+        "k": "4",
+        "measured_all": "1.0",
+        "measured_sel": "1.0",
+        "measured_ver": "1.0",
+        "n": "96",
+        "naive": "0.2875912742533818",
+        "pred_hi": "0.9866640483812265",
+        "pred_lo": "0.9753130026525992",
+        "predicted": "0.9812771600695486"
+      },
+      {
+        "k": "5",
+        "measured_all": "0.8020833333333334",
+        "measured_sel": "0.8125",
+        "measured_ver": "0.796875",
+        "n": "96",
+        "naive": "0.33880588335288164",
+        "pred_hi": "0.9353028054133095",
+        "pred_lo": "0.6995996782766208",
+        "predicted": "0.8325701722364935"
+      },
+      {
+        "k": "6",
+        "measured_all": "0.46875",
+        "measured_sel": "0.4375",
+        "measured_ver": "0.484375",
+        "n": "96",
+        "naive": "0.3900204924523814",
+        "pred_hi": "0.6256947497514779",
+        "pred_lo": "0.2895993653259639",
+        "predicted": "0.4503239402370998"
+      },
+      {
+        "k": "7",
+        "measured_all": "0.4479166666666667",
+        "measured_sel": "0.4375",
+        "measured_ver": "0.453125",
+        "n": "96",
+        "naive": "0.4412351015518812",
+        "pred_hi": "0.6470916737846469",
+        "pred_lo": "0.30674439847062224",
+        "predicted": "0.47126975923507514"
+      },
+      {
+        "k": "8",
+        "measured_all": "0.4791666666666667",
+        "measured_sel": "0.5",
+        "measured_ver": "0.46875",
+        "n": "96",
+        "naive": "0.49244971065138105",
+        "pred_hi": "0.6684782110950708",
+        "pred_lo": "0.319396174486077",
+        "predicted": "0.49244971065138105"
+      }
+    ],
+    "errors": [],
+    "k_grid": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "library": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    "measured": {
+      "0": {
+        "all": 0.13541666666666666,
+        "n": 96,
+        "sel": 0.125,
+        "ver": 0.140625
+      },
+      "1": {
+        "all": 0.28125,
+        "n": 96,
+        "sel": 0.28125,
+        "ver": 0.28125
+      },
+      "2": {
+        "all": 0.75,
+        "n": 96,
+        "sel": 0.75,
+        "ver": 0.75
+      },
+      "3": {
+        "all": 0.9895833333333334,
+        "n": 96,
+        "sel": 0.96875,
+        "ver": 1
+      },
+      "4": {
+        "all": 1,
+        "n": 96,
+        "sel": 1,
+        "ver": 1
+      },
+      "5": {
+        "all": 0.8020833333333334,
+        "n": 96,
+        "sel": 0.8125,
+        "ver": 0.796875
+      },
+      "6": {
+        "all": 0.46875,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.484375
+      },
+      "7": {
+        "all": 0.4479166666666667,
+        "n": 96,
+        "sel": 0.4375,
+        "ver": 0.453125
+      },
+      "8": {
+        "all": 0.4791666666666667,
+        "n": 96,
+        "sel": 0.5,
+        "ver": 0.46875
+      }
+    },
+    "old_row_mae": {
+      "improvement": 0.21587029065048818,
+      "naive": 0.5300359892019058,
+      "pred": 0.3141656985514175
+    },
+    "peaks": {
+      "predicted": 3,
+      "selection": 4,
+      "verification_best": [
+        3,
+        4
+      ]
+    },
+    "points": [
+      {
+        "denominator": "864 rows",
+        "difference_reason": "old analysis row-level statistic; uses measured_all k=8 baseline; differs from GOAL curve-level verification MAE",
+        "estimand": "mean over 864 rows of |(pred(k)-pred(8))-(score-measured_all(8))|",
+        "evidence_path": "b1/rows.json",
+        "hash": "232debd3d715af77d03f82194690d454327697a057112a641bf5c716c2dd5123",
+        "old_metric": "b1.row_mae_pred",
+        "old_value": 0.3141656985514175,
+        "recomputed_metric": "row-level absolute error mean",
+        "recomputed_value": 0.31416569855141757
+      },
+      {
+        "denominator": "9 k point averages over 64 verification tasks each",
+        "difference_reason": "old 0.314166 is row-level MAE; GOAL curve MAE 0.027076 uses equal-weight k curve",
+        "estimand": "mean over k=0..8 of |(pred(k)-pred(8))-(verification_mean(k)-verification_mean(8))|",
+        "evidence_path": "b1/curve.csv",
+        "hash": "de42e8c66b8daa665edffc27d6d3d2c9915801a131480d54f87f36fa19ba42d7",
+        "old_metric": "b1.curve_verification_mae_predicted",
+        "old_value": 0.3141656985514175,
+        "recomputed_metric": "verification curve MAE (equal-weight 9 k)",
+        "recomputed_value": 0.027075919708190756
+      },
+      {
+        "denominator": "9 k point averages over 64 verification tasks each",
+        "difference_reason": "same row-level vs curve-level difference",
+        "estimand": "same verification curve estimand against linear baseline",
+        "evidence_path": "b1/curve.csv",
+        "hash": "de42e8c66b8daa665edffc27d6d3d2c9915801a131480d54f87f36fa19ba42d7",
+        "old_metric": "b1.curve_verification_mae_naive",
+        "old_value": 0.5300359892019058,
+        "recomputed_metric": "verification linear baseline MAE",
+        "recomputed_value": 0.33333065862022143
+      }
+    ],
+    "prompt_only_control": {
+      "all_required_by_k": {
+        "0": 0,
+        "1": 24,
+        "2": 72,
+        "3": 96,
+        "4": 96,
+        "5": 96,
+        "6": 96,
+        "7": 96,
+        "8": 96
+      },
+      "denomin_by_k": {
+        "0": 96,
+        "1": 96,
+        "2": 96,
+        "3": 96,
+        "4": 96,
+        "5": 96,
+        "6": 96,
+        "7": 96,
+        "8": 96
+      },
+      "metadata_used": false,
+      "note": "same routed units as observed rows; scores are the sealed scores for those routed units, not a new oracle call",
+      "parse_mismatches": 0,
+      "parses_tasks": 96,
+      "route_mismatches": 0,
+      "route_positions": 864,
+      "rows_scored": 864,
+      "selector": "public question text only (keyword parser)"
+    },
+    "request_digest_mismatch": 0,
+    "required_dependency": {
+      "oracle_dependency": {
+        "metadata_treated_as_learned_knowledge": false,
+        "parser_recovers_family_modifier_from_text": true,
+        "question_text_contains_metadata": false,
+        "required_rule": "world.required(task) from family/modifier metadata",
+        "scoring": "world.score(task, answer) against computed oracle answer",
+        "task_generation": [
+          "family",
+          "modifier",
+          "hidden vals/extra"
+        ]
+      },
+      "required_coverage_by_k": {
+        "0": {
+          "all_required": 0,
+          "n": 96
+        },
+        "1": {
+          "all_required": 24,
+          "n": 96
+        },
+        "2": {
+          "all_required": 72,
+          "n": 96
+        },
+        "3": {
+          "all_required": 96,
+          "n": 96
+        },
+        "4": {
+          "all_required": 96,
+          "n": 96
+        },
+        "5": {
+          "all_required": 96,
+          "n": 96
+        },
+        "6": {
+          "all_required": 96,
+          "n": 96
+        },
+        "7": {
+          "all_required": 96,
+          "n": 96
+        },
+        "8": {
+          "all_required": 96,
+          "n": 96
+        }
+      }
+    },
+    "row_mae": {
+      "improvement": 0.21587029065048818,
+      "n": 864,
+      "naive": 0.5300359892019058,
+      "pred": 0.31416569855141757
+    },
+    "rows": 864,
+    "seed": 8501,
+    "split": {
+      "selection": 32,
+      "selection_disjoint_verification": true,
+      "verification": 64
+    },
+    "tasks": 96
+  },
+  "B2": {
+    "all_strategies": {
+      "decision_value": {
+        "calls": 14,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 3,
+          "F": 3,
+          "G": 0,
+          "H": 0,
+          "V1": 0,
+          "V2": 0,
+          "V5": 1,
+          "V6": 0
+        },
+        "tokens_from_attempts": 2609
+      },
+      "full_loo": {
+        "calls": 128,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 8,
+          "F": 8,
+          "G": 8,
+          "H": 8,
+          "V1": 8,
+          "V2": 8,
+          "V5": 8,
+          "V6": 8
+        },
+        "tokens_from_attempts": 23938
+      },
+      "multi_fidelity": {
+        "calls": 64,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 10,
+          "F": 10,
+          "G": 2,
+          "H": 2,
+          "V1": 2,
+          "V2": 2,
+          "V5": 2,
+          "V6": 2
+        },
+        "tokens_from_attempts": 11806
+      },
+      "random": {
+        "calls": 64,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 4,
+          "F": 4,
+          "G": 4,
+          "H": 4,
+          "V1": 4,
+          "V2": 4,
+          "V5": 4,
+          "V6": 4
+        },
+        "tokens_from_attempts": 12070
+      },
+      "uncertainty": {
+        "calls": 64,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 3,
+          "F": 3,
+          "G": 4,
+          "H": 4,
+          "V1": 4,
+          "V2": 4,
+          "V5": 5,
+          "V6": 5
+        },
+        "tokens_from_attempts": 11982
+      },
+      "uniform": {
+        "calls": 64,
+        "correct": 8,
+        "n": 8,
+        "probes": {
+          "E": 4,
+          "F": 4,
+          "G": 4,
+          "H": 4,
+          "V1": 4,
+          "V2": 4,
+          "V5": 4,
+          "V6": 4
+        },
+        "tokens_from_attempts": 12062
+      }
+    },
+    "candidate_token_accounting": {
+      "decision_total_calls": 14,
+      "decision_total_tokens": 2609,
+      "decision_value": {
+        "E": {
+          "calls": 6,
+          "input": 1120,
+          "output": 24,
+          "tokens": 1144
+        },
+        "F": {
+          "calls": 6,
+          "input": 1093,
+          "output": 24,
+          "tokens": 1117
+        },
+        "G": {},
+        "H": {},
+        "V1": {},
+        "V2": {},
+        "V5": {
+          "calls": 2,
+          "input": 340,
+          "output": 8,
+          "tokens": 348
+        },
+        "V6": {}
+      },
+      "missing_candidate_tokens": {
+        "decision_value": [],
+        "uniform": []
+      },
+      "no_candidate_attempts": {
+        "decision_value": [
+          "G",
+          "H",
+          "V1",
+          "V2",
+          "V6"
+        ],
+        "uniform": []
+      },
+      "old_call_based_recheck": {
+        "hi": 1.0,
+        "lo": 0.53125,
+        "mean_call_ratio": 0.890625
+      },
+      "old_interval": {
+        "hi": 0.96875,
+        "lo": 0.53125,
+        "mean": 0.7837008787929033,
+        "rep_token_ratio": true,
+        "strategy_calls": 14,
+        "strategy_tokens": 2609,
+        "uniform_calls": 64,
+        "uniform_tokens": 12062
+      },
+      "old_interval_diff_reason": "old interval resampled probe call counts (probes*2), not actual input/output tokens; mean point used total tokens but the interval denominator was call-count based",
+      "recomputed_token_interval": {
+        "denom": "sum of actual input+output tokens of resampled candidates; absent candidates are genuine zero-probe (0 tokens) controls",
+        "hi": 0.9713815789473684,
+        "lo": 0.5650190744733787,
+        "mean": 0.7837008787929034,
+        "method": "paired candidate token bootstrap",
+        "reps": 5000
+      },
+      "token_saving_point": 0.7837008787929034,
+      "uniform": {
+        "E": {
+          "calls": 8,
+          "input": 1500,
+          "output": 32,
+          "tokens": 1532
+        },
+        "F": {
+          "calls": 8,
+          "input": 1470,
+          "output": 32,
+          "tokens": 1502
+        },
+        "G": {
+          "calls": 8,
+          "input": 1488,
+          "output": 32,
+          "tokens": 1520
+        },
+        "H": {
+          "calls": 8,
+          "input": 1512,
+          "output": 32,
+          "tokens": 1544
+        },
+        "V1": {
+          "calls": 8,
+          "input": 1468,
+          "output": 32,
+          "tokens": 1500
+        },
+        "V2": {
+          "calls": 8,
+          "input": 1484,
+          "output": 32,
+          "tokens": 1516
+        },
+        "V5": {
+          "calls": 8,
+          "input": 1448,
+          "output": 32,
+          "tokens": 1480
+        },
+        "V6": {
+          "calls": 8,
+          "input": 1436,
+          "output": 32,
+          "tokens": 1468
+        }
+      },
+      "uniform_total_calls": 64,
+      "uniform_total_tokens": 12062
+    },
+    "errors": [],
+    "goal_text_discrepancy": {
+      "delta": 1,
+      "detail": "GOAL_05R_01 text says original strategy 7 correct, 14 calls, 5 unprobed. The checksummed public evidence (b2/decisions.json, b2/labels.json) and the raw sealed private decisions both show decision_value 8/8 correct, 14 calls and 5 completely unprobed (G,H,V1,V2,V6). All six strategies are 8/8 against labels. No metric in the sealed evidence yields 7 correct; we report the evidence value and record this discrepancy rather than fitting to 7.",
+      "expected_original_correct": 7,
+      "recomputed_original_correct": 8,
+      "status": "documented_goal_text_discrepancy"
+    },
+    "n": 8,
+    "original_calls": 14,
+    "original_correct": 8,
+    "original_probes": {
+      "E": 3,
+      "F": 3,
+      "G": 0,
+      "H": 0,
+      "V1": 0,
+      "V2": 0,
+      "V5": 1,
+      "V6": 0
+    },
+    "original_strategy": "decision_value (fixed_prior_early_stop)",
+    "original_unprobed": [
+      "G",
+      "H",
+      "V1",
+      "V2",
+      "V6"
+    ],
+    "original_wrong": [],
+    "points": [
+      {
+        "denominator": "8 candidates (E,F,G,H,V1,V2,V5,V6)",
+        "difference_reason": "matches sealed labels 8/8",
+        "estimand": "number of candidates whose include matches sealed labels",
+        "evidence_path": "b2/labels.json",
+        "hash": "cb8ed0334528ce17b87c23a6920961c058002bcb0624aa868c09ea802cc26367",
+        "old_metric": "b2.prior_matches",
+        "old_value": 8,
+        "recomputed_metric": "fixed prior E,F inclusion vs labels.json",
+        "recomputed_value": 8
+      },
+      {
+        "denominator": "8 candidates; 14 calls; 5 completely unprobed",
+        "difference_reason": "GOAL_05R_01 text says original strategy 7 correct, 14 calls, 5 unprobed. The checksummed public evidence (b2/decisions.json, b2/labels.json) and the raw sealed private decisions both show decision_value 8/8 correct, 14 calls and 5 completely unprobed (G,H,V1,V2,V6). All six strategies are 8/8 against labels. No metric in the sealed evidence yields 7 correct; we report the evidence value and record this discrepancy rather than fitting to 7.",
+        "estimand": "number correct among 8 candidates",
+        "evidence_path": "b2/decisions.json",
+        "hash": "8781861b46a675a65981e62db773faea1701fc55b95be01182b38e6182bd2fa0",
+        "old_metric": "b2.original_correct_goal_text",
+        "old_value": 7,
+        "recomputed_metric": "decision_value include vs labels.json",
+        "recomputed_value": 8
+      },
+      {
+        "denominator": "decision 2609 tokens / uniform 12062 tokens (from attempts)",
+        "difference_reason": "point agrees with old mean; old interval resampled call counts; corrected token interval uses per-candidate actual tokens",
+        "estimand": "actual token saving over uniform control",
+        "evidence_path": "attempts_sanitized.jsonl",
+        "hash": "0aab3475cc9e74590a69d1bb575465d4ac33772473d7ecd012a3e9705883621a",
+        "old_metric": "b2.token_saving_vs_uniform",
+        "old_value": 0.7837008787929033,
+        "recomputed_metric": "1 - decision_value tokens / uniform tokens",
+        "recomputed_value": 0.7837008787929034
+      }
+    ],
+    "prior_include": {
+      "E": true,
+      "F": true,
+      "G": false,
+      "H": false,
+      "V1": false,
+      "V2": false,
+      "V5": false,
+      "V6": false
+    },
+    "prior_matches": 8,
+    "prior_matches_by_candidate": {
+      "E": true,
+      "F": true,
+      "G": true,
+      "H": true,
+      "V1": true,
+      "V2": true,
+      "V5": true,
+      "V6": true
+    },
+    "seed": 8502
+  },
+  "B3": {
+    "comparison": {
+      "heldout_noesis_minus_bare": {
+        "delta": 0.0,
+        "expected": 1.0,
+        "recomputed": 1
+      },
+      "heldout_noesis_minus_no_composition": {
+        "delta": 0.0,
+        "expected": 1.0,
+        "recomputed": 1
+      },
+      "seen_bare_minus_noesis": {
+        "delta": 0.0,
+        "expected": -0.5,
+        "recomputed": -0.5
+      }
+    },
+    "conditions": [
+      "bare",
+      "retrieval",
+      "time_frequency",
+      "full_memory",
+      "autoskill",
+      "noesis",
+      "no_interaction",
+      "no_active_measurement",
+      "no_composition",
+      "no_forgetting",
+      "parent_family",
+      "parent_mod",
+      "joint",
+      "composite",
+      "equal_length"
+    ],
+    "differences": {
+      "did": 1,
+      "heldout_noesis_minus_bare": 1,
+      "heldout_noesis_minus_no_composition": 1,
+      "seen_bare_minus_noesis": -0.5,
+      "seen_noesis_minus_no_composition": 0
+    },
+    "errors": [],
+    "group_counts": {
+      "heldout": 16,
+      "seen_matched": 16,
+      "total": 32
+    },
+    "heldout_cells": {
+      "flow-offset": {
+        "actual_joint_injected_atoms": [
+          "C"
+        ],
+        "actual_joint_missing_atoms": [
+          "E"
+        ],
+        "actual_joint_prompt_bytes": 375,
+        "actual_joint_rule": "House-v3 flow rule: multiply the temperature drop in kelvin by three, divide by the resistance in kelvin per watt, and report the integer heat flow.",
+        "actual_joint_rule_bytes": 148,
+        "actual_no_composition_rule_bytes": 148,
+        "actual_noesis_missing_atoms": [],
+        "actual_noesis_prompt_bytes": 332,
+        "actual_noesis_rule": "multiply the K temperature drop by 3 and divide by the K/W resistance then add 7, and report the integer.",
+        "actual_noesis_rule_bytes": 105,
+        "actual_noesis_semantic_note": "composite rule is bank.compose_units over short atom text containing both family+modifier operations; the two atomic IDs are not injected separately, but required operation semantics are present in the composite text",
+        "long_concat": "House-v3 flow rule: multiply the temperature drop in kelvin by three, divide by the resistance in kelvin per watt, and report the integer heat flow. | House-v3 offset rule: after the family rule produces its integer, add seven and report the sum.",
+        "long_concat_bytes": 246,
+        "required_atoms": [
+          "C",
+          "E"
+        ],
+        "sealed_row_joint_prompt_bytes": 375,
+        "sealed_row_joint_rule_bytes": 148,
+        "sealed_row_noesis_prompt_bytes": 332,
+        "sealed_row_noesis_rule_bytes": 105,
+        "short_composed_bytes": 105,
+        "short_composed_rule": "multiply the K temperature drop by 3 and divide by the K/W resistance then add 7, and report the integer.",
+        "short_concat": "multiply the K temperature drop by 3 and divide by the K/W resistance | add 7",
+        "short_concat_bytes": 77,
+        "task": "flow-offset-1020"
+      },
+      "parallel-round": {
+        "actual_joint_injected_atoms": [
+          "B"
+        ],
+        "actual_joint_missing_atoms": [
+          "F"
+        ],
+        "actual_joint_prompt_bytes": 367,
+        "actual_joint_rule": "House-v3 parallel rule: for equal parallel branches in millikelvin per watt, divide that resistance by the number of branches and report the integer.",
+        "actual_joint_rule_bytes": 149,
+        "actual_no_composition_rule_bytes": 149,
+        "actual_noesis_missing_atoms": [],
+        "actual_noesis_prompt_bytes": 340,
+        "actual_noesis_rule": "divide equal-branch mK/W resistance by branch count then round down to the nearest multiple of 10, and report the integer.",
+        "actual_noesis_rule_bytes": 122,
+        "actual_noesis_semantic_note": "composite rule is bank.compose_units over short atom text containing both family+modifier operations; the two atomic IDs are not injected separately, but required operation semantics are present in the composite text",
+        "long_concat": "House-v3 parallel rule: for equal parallel branches in millikelvin per watt, divide that resistance by the number of branches and report the integer. | House-v3 rounding rule: round the final integer down to the nearest multiple of ten.",
+        "long_concat_bytes": 236,
+        "required_atoms": [
+          "B",
+          "F"
+        ],
+        "sealed_row_joint_prompt_bytes": 367,
+        "sealed_row_joint_rule_bytes": 149,
+        "sealed_row_noesis_prompt_bytes": 340,
+        "sealed_row_noesis_rule_bytes": 122,
+        "short_composed_bytes": 122,
+        "short_composed_rule": "divide equal-branch mK/W resistance by branch count then round down to the nearest multiple of 10, and report the integer.",
+        "short_concat": "divide equal-branch mK/W resistance by branch count | round down to the nearest multiple of 10",
+        "short_concat_bytes": 94,
+        "task": "parallel-round-1010"
+      },
+      "series-offset": {
+        "actual_joint_injected_atoms": [
+          "A"
+        ],
+        "actual_joint_missing_atoms": [
+          "E"
+        ],
+        "actual_joint_prompt_bytes": 311,
+        "actual_joint_rule": "House-v3 series rule: add the resistances in millikelvin per watt and report the sum as an integer.",
+        "actual_joint_rule_bytes": 99,
+        "actual_no_composition_rule_bytes": 99,
+        "actual_noesis_missing_atoms": [],
+        "actual_noesis_prompt_bytes": 272,
+        "actual_noesis_rule": "sum the mK/W resistances then add 7, and report the integer.",
+        "actual_noesis_rule_bytes": 60,
+        "actual_noesis_semantic_note": "composite rule is bank.compose_units over short atom text containing both family+modifier operations; the two atomic IDs are not injected separately, but required operation semantics are present in the composite text",
+        "long_concat": "House-v3 series rule: add the resistances in millikelvin per watt and report the sum as an integer. | House-v3 offset rule: after the family rule produces its integer, add seven and report the sum.",
+        "long_concat_bytes": 197,
+        "required_atoms": [
+          "A",
+          "E"
+        ],
+        "sealed_row_joint_prompt_bytes": 311,
+        "sealed_row_joint_rule_bytes": 99,
+        "sealed_row_noesis_prompt_bytes": 272,
+        "sealed_row_noesis_rule_bytes": 60,
+        "short_composed_bytes": 60,
+        "short_composed_rule": "sum the mK/W resistances then add 7, and report the integer.",
+        "short_concat": "sum the mK/W resistances | add 7",
+        "short_concat_bytes": 32,
+        "task": "series-offset-1000"
+      },
+      "units-round": {
+        "actual_joint_injected_atoms": [
+          "D"
+        ],
+        "actual_joint_missing_atoms": [
+          "F"
+        ],
+        "actual_joint_prompt_bytes": 261,
+        "actual_joint_rule": "House-v3 unit rule: double the resistance in millikelvin per watt and report the integer.",
+        "actual_joint_rule_bytes": 89,
+        "actual_no_composition_rule_bytes": 89,
+        "actual_noesis_missing_atoms": [],
+        "actual_noesis_prompt_bytes": 269,
+        "actual_noesis_rule": "double the mK/W resistance then round down to the nearest multiple of 10, and report the integer.",
+        "actual_noesis_rule_bytes": 97,
+        "actual_noesis_semantic_note": "composite rule is bank.compose_units over short atom text containing both family+modifier operations; the two atomic IDs are not injected separately, but required operation semantics are present in the composite text",
+        "long_concat": "House-v3 unit rule: double the resistance in millikelvin per watt and report the integer. | House-v3 rounding rule: round the final integer down to the nearest multiple of ten.",
+        "long_concat_bytes": 176,
+        "required_atoms": [
+          "D",
+          "F"
+        ],
+        "sealed_row_joint_prompt_bytes": 261,
+        "sealed_row_joint_rule_bytes": 89,
+        "sealed_row_noesis_prompt_bytes": 269,
+        "sealed_row_noesis_rule_bytes": 97,
+        "short_composed_bytes": 97,
+        "short_composed_rule": "double the mK/W resistance then round down to the nearest multiple of 10, and report the integer.",
+        "short_concat": "double the mK/W resistance | round down to the nearest multiple of 10",
+        "short_concat_bytes": 69,
+        "task": "units-round-1030"
+      }
+    },
+    "old_metrics": {
+      "composition_ablation_mixed_pool": {
+        "clusters": 8,
+        "hi": 0.875,
+        "lo": 0.125,
+        "mean": 0.5,
+        "n": 32
+      },
+      "did_separate": {
+        "hi": 1.0,
+        "lo": 1.0,
+        "point": 1.0
+      },
+      "primary_mixed_pool": {
+        "clusters": 8,
+        "hi": 1.0,
+        "lo": 0.375,
+        "mean": 0.75,
+        "n": 32
+      },
+      "seen_degradation_mixed_pool": {
+        "clusters": 8,
+        "hi": -0.375,
+        "lo": -1.0,
+        "mean": -0.75,
+        "n": 32
+      }
+    },
+    "old_pooled": {
+      "bare_minus_noesis": -0.75,
+      "noesis_minus_bare": 0.75,
+      "noesis_minus_no_composition": 0.5
+    },
+    "oracle_dependency": {
+      "metadata_treated_as_learned_knowledge": false,
+      "parser_recovers_family_modifier": true,
+      "required_matches_task_units": true,
+      "required_rule": "world.required(task) uses family/modifier metadata; equals task_units for all 32 test tasks",
+      "row_join_attributes": [
+        "family",
+        "modifier",
+        "task"
+      ],
+      "scoring": "world.score against oracle answer",
+      "task_attributes": [
+        "family",
+        "modifier",
+        "hidden vals/extra",
+        "answer"
+      ]
+    },
+    "parser_mismatches": 0,
+    "points": [
+      {
+        "denominator": "16 heldout rows = 4 cells x 4 questions",
+        "difference_reason": "old primary pooled heldout+seen_matched 32 rows; separate heldout join gives +1.00",
+        "estimand": "noesis mean score minus bare mean score on heldout 4 cells",
+        "evidence_path": "b3/test_results.json",
+        "hash": "2b847ae0d97b4da5a63cfd823633100b61acef5423d2d0068b165b2b51c57353",
+        "old_metric": "b3.primary_mixed_pool",
+        "old_value": 0.75,
+        "recomputed_metric": "heldout noesis - bare (separate join)",
+        "recomputed_value": 1
+      },
+      {
+        "denominator": "16 seen_matched rows = 4 cells x 4 questions",
+        "difference_reason": "old -0.75 pooled both groups (bare .25 - noesis 1.0); separate seen join is -0.50",
+        "estimand": "bare minus noesis on seen_matched cells",
+        "evidence_path": "b3/test_results.json",
+        "hash": "2b847ae0d97b4da5a63cfd823633100b61acef5423d2d0068b165b2b51c57353",
+        "old_metric": "b3.seen_degradation_mixed_pool",
+        "old_value": -0.75,
+        "recomputed_metric": "seen bare - noesis (separate join)",
+        "recomputed_value": -0.5
+      },
+      {
+        "denominator": "16 heldout rows = 4 cells x 4 questions",
+        "difference_reason": "old +0.50 pooled groups (held +1, seen 0); separate heldout join gives +1.00",
+        "estimand": "noesis minus no_composition on heldout cells",
+        "evidence_path": "b3/test_results.json",
+        "hash": "2b847ae0d97b4da5a63cfd823633100b61acef5423d2d0068b165b2b51c57353",
+        "old_metric": "b3.composition_ablation_mixed_pool",
+        "old_value": 0.5,
+        "recomputed_metric": "heldout noesis - no_composition (separate join)",
+        "recomputed_value": 1
+      },
+      {
+        "denominator": "16 rows each group (4 clusters each)",
+        "difference_reason": "recomputed matches old DiD point; only 4 clusters per group",
+        "estimand": "(held noesis-no_comp) - (seen noesis-no_comp)",
+        "evidence_path": "b3/test_results.json",
+        "hash": "2b847ae0d97b4da5a63cfd823633100b61acef5423d2d0068b165b2b51c57353",
+        "old_metric": "b3.did",
+        "old_value": 1.0,
+        "recomputed_metric": "DiD = heldout diff - seen diff",
+        "recomputed_value": 1
+      }
+    ],
+    "prompt_dedup_matrix": {
+      "autoskill": {
+        "autoskill": 32,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 0,
+        "parent_family": 0,
+        "parent_mod": 0,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "bare": {
+        "autoskill": 0,
+        "bare": 32,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 0,
+        "parent_family": 0,
+        "parent_mod": 0,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "composite": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 32,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 32,
+        "parent_family": 0,
+        "parent_mod": 0,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "equal_length": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 32,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 0,
+        "parent_family": 0,
+        "parent_mod": 0,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "full_memory": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 32,
+        "joint": 8,
+        "no_active_measurement": 8,
+        "no_composition": 8,
+        "no_forgetting": 32,
+        "no_interaction": 8,
+        "noesis": 0,
+        "parent_family": 8,
+        "parent_mod": 0,
+        "retrieval": 8,
+        "time_frequency": 0
+      },
+      "joint": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "no_active_measurement": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "no_composition": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "no_forgetting": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 32,
+        "joint": 8,
+        "no_active_measurement": 8,
+        "no_composition": 8,
+        "no_forgetting": 32,
+        "no_interaction": 8,
+        "noesis": 0,
+        "parent_family": 8,
+        "parent_mod": 0,
+        "retrieval": 8,
+        "time_frequency": 0
+      },
+      "no_interaction": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "noesis": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 32,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 32,
+        "parent_family": 0,
+        "parent_mod": 0,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "parent_family": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "parent_mod": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 0,
+        "parent_family": 0,
+        "parent_mod": 32,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "retrieval": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 8,
+        "joint": 32,
+        "no_active_measurement": 32,
+        "no_composition": 32,
+        "no_forgetting": 8,
+        "no_interaction": 32,
+        "noesis": 0,
+        "parent_family": 32,
+        "parent_mod": 0,
+        "retrieval": 32,
+        "time_frequency": 8
+      },
+      "time_frequency": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 0,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 8,
+        "no_active_measurement": 8,
+        "no_composition": 8,
+        "no_forgetting": 0,
+        "no_interaction": 8,
+        "noesis": 0,
+        "parent_family": 8,
+        "parent_mod": 0,
+        "retrieval": 8,
+        "time_frequency": 32
+      }
+    },
+    "prompt_dedup_nonzero_pairs": [
+      {
+        "a": "retrieval",
+        "b": "time_frequency",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "full_memory",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "no_interaction",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "no_active_measurement",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "no_composition",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "no_forgetting",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "parent_family",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "retrieval",
+        "b": "joint",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "time_frequency",
+        "b": "no_interaction",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "time_frequency",
+        "b": "no_active_measurement",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "time_frequency",
+        "b": "no_composition",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "time_frequency",
+        "b": "parent_family",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "time_frequency",
+        "b": "joint",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "no_interaction",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "no_active_measurement",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "no_composition",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "no_forgetting",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "parent_family",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "full_memory",
+        "b": "joint",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "noesis",
+        "b": "composite",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_interaction",
+        "b": "no_active_measurement",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_interaction",
+        "b": "no_composition",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_interaction",
+        "b": "no_forgetting",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_interaction",
+        "b": "parent_family",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_interaction",
+        "b": "joint",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_active_measurement",
+        "b": "no_composition",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_active_measurement",
+        "b": "no_forgetting",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_active_measurement",
+        "b": "parent_family",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_active_measurement",
+        "b": "joint",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_composition",
+        "b": "no_forgetting",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_composition",
+        "b": "parent_family",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_composition",
+        "b": "joint",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_forgetting",
+        "b": "parent_family",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "no_forgetting",
+        "b": "joint",
+        "equal_tasks": 8,
+        "total_tasks": 32
+      },
+      {
+        "a": "parent_family",
+        "b": "joint",
+        "equal_tasks": 32,
+        "total_tasks": 32
+      }
+    ],
+    "rates": {
+      "heldout": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 1,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 1,
+        "parent_family": 0,
+        "parent_mod": 0.25,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "seen_matched": {
+        "autoskill": 0.5,
+        "bare": 0.5,
+        "composite": 1,
+        "equal_length": 0.5,
+        "full_memory": 0.4375,
+        "joint": 1,
+        "no_active_measurement": 1,
+        "no_composition": 1,
+        "no_forgetting": 0.5,
+        "no_interaction": 1,
+        "noesis": 1,
+        "parent_family": 1,
+        "parent_mod": 0,
+        "retrieval": 1,
+        "time_frequency": 0.25
+      }
+    },
+    "reconstruction": {
+      "attempts": 480,
+      "byte_mismatches": 0,
+      "request_mismatches": 0,
+      "selected": "composite",
+      "time_frequency_order": [
+        "D",
+        "E",
+        "C",
+        "F",
+        "B",
+        "A",
+        "G",
+        "H"
+      ]
+    },
+    "required_mismatches": 0,
+    "rows": 480,
+    "seed": 8503,
+    "shared_branch": {
+      "additional_output_identical_groups": [
+        {
+          "equal_tasks": 32,
+          "members": [
+            "joint",
+            "no_composition",
+            "no_interaction",
+            "no_active_measurement",
+            "parent_family",
+            "retrieval"
+          ]
+        },
+        {
+          "equal_tasks": 32,
+          "members": [
+            "full_memory",
+            "no_forgetting"
+          ]
+        },
+        {
+          "equal_tasks": 32,
+          "members": [
+            "composite",
+            "noesis"
+          ]
+        },
+        {
+          "equal_tasks": 8,
+          "members": [
+            "time_frequency",
+            "joint",
+            "no_composition",
+            "no_interaction",
+            "no_active_measurement",
+            "parent_family",
+            "retrieval"
+          ],
+          "note": "exact 8 units cells (family D); not 32; bare and time_frequency are NOT equal on these sealed prompts"
+        },
+        {
+          "equal_tasks": 8,
+          "members": [
+            "full_memory",
+            "no_interaction",
+            "no_composition",
+            "no_active_measurement",
+            "parent_family",
+            "joint",
+            "retrieval"
+          ],
+          "note": "exact 8 series cells (family A)"
+        },
+        {
+          "equal_tasks": 8,
+          "members": [
+            "full_memory",
+            "no_forgetting",
+            "retrieval"
+          ]
+        }
+      ],
+      "direct_code_branch": [
+        "joint",
+        "no_composition",
+        "no_interaction",
+        "no_active_measurement"
+      ],
+      "identical_served_prompt_all_32_tasks": [
+        "retrieval",
+        "no_interaction",
+        "no_active_measurement",
+        "no_composition",
+        "parent_family",
+        "joint"
+      ],
+      "source_branch": "condition_prompt branch `name in ('joint', 'no_composition', 'no_interaction', 'no_active_measurement')` uses identical fit([FAMILY_UNIT]+MODIFIER_UNITS)",
+      "source_file": "experiments/phase05b/run_b3.py"
+    },
+    "task_count": 32
+  },
+  "B4": {
+    "8504": {
+      "conditions": {
+        "clear": {
+          "attempts": 64,
+          "input": 5560,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 256,
+          "probe_calls": 0,
+          "probes_pairs": 0,
+          "rows": 64,
+          "sealed_cost_tokens": 5816,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 5560,
+            "output": 256,
+            "reasoning": 0,
+            "reasoning_known": 64,
+            "requests": 64,
+            "tokens": 5816,
+            "usd_upper_bound": null,
+            "wallMs": 43431
+          },
+          "tokens": 5816,
+          "unique_receipts": 64,
+          "windows": 8
+        },
+        "continue": {
+          "attempts": 64,
+          "input": 5704,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 262,
+          "probe_calls": 0,
+          "probes_pairs": 0,
+          "rows": 64,
+          "sealed_cost_tokens": 5966,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 5704,
+            "output": 262,
+            "reasoning": 0,
+            "reasoning_known": 64,
+            "requests": 64,
+            "tokens": 5966,
+            "usd_upper_bound": null,
+            "wallMs": 39081
+          },
+          "tokens": 5966,
+          "unique_receipts": 64,
+          "windows": 8
+        },
+        "local_active": {
+          "attempts": 68,
+          "input": 6148,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 272,
+          "probe_calls": 4,
+          "probes_pairs": 2,
+          "rows": 64,
+          "sealed_cost_tokens": 6420,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 6148,
+            "output": 272,
+            "reasoning": 0,
+            "reasoning_known": 68,
+            "requests": 68,
+            "tokens": 6420,
+            "usd_upper_bound": null,
+            "wallMs": 49407
+          },
+          "tokens": 6420,
+          "unique_receipts": 68,
+          "windows": 8
+        },
+        "noesis": {
+          "attempts": 80,
+          "input": 7552,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 320,
+          "probe_calls": 16,
+          "probes_pairs": 8,
+          "rows": 64,
+          "sealed_cost_tokens": 7872,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 7552,
+            "output": 320,
+            "reasoning": 0,
+            "reasoning_known": 80,
+            "requests": 80,
+            "tokens": 7872,
+            "usd_upper_bound": null,
+            "wallMs": 100567
+          },
+          "tokens": 7872,
+          "unique_receipts": 80,
+          "windows": 8
+        },
+        "periodic": {
+          "attempts": 72,
+          "input": 6664,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 288,
+          "probe_calls": 8,
+          "probes_pairs": 4,
+          "rows": 64,
+          "sealed_cost_tokens": 6952,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 6664,
+            "output": 288,
+            "reasoning": 0,
+            "reasoning_known": 72,
+            "requests": 72,
+            "tokens": 6952,
+            "usd_upper_bound": null,
+            "wallMs": 50259
+          },
+          "tokens": 6952,
+          "unique_receipts": 72,
+          "windows": 8
+        }
+      },
+      "errors": [],
+      "improvement": {
+        "old": {
+          "gates": {
+            "all": false,
+            "cumulative_loss_improvement_lb_gt_0": false,
+            "nochange_degradation_ub_le_0_02": true,
+            "post_change_improvement_lb_gt_0": false,
+            "zero_hard_violations": true
+          },
+          "hi": 0.0,
+          "lo": -0.046875,
+          "mean": -0.015625,
+          "point": -0.125,
+          "post": {
+            "hi": 0.0,
+            "lo": -0.09375,
+            "mean": -0.03125,
+            "point": -0.125,
+            "reps": 5000,
+            "windows": 4
+          }
+        },
+        "recomputed_mean": -0.015625,
+        "recomputed_point": -0.125,
+        "recomputed_post_mean": -0.03125,
+        "recomputed_window_diffs": [
+          0,
+          0,
+          0,
+          0.0,
+          0,
+          0.0,
+          -0.125,
+          0.0
+        ]
+      },
+      "max_prompt_bytes": 537,
+      "max_rule_bytes": 140,
+      "noesis_vs_local_active": {
+        "discordant_scores": [
+          {
+            "answer_digests": [
+              "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+              "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            ],
+            "fingerprints": [
+              null,
+              null
+            ],
+            "receipts": [
+              "cds_9a3bf04c-4b98-4853-baaf-3aee8a8d4812",
+              "cds_55937621-52a0-4ccd-9005-cd8ee1ec2a82"
+            ],
+            "request_hashes": [
+              "e54efbd3ff100c5f2c125af4a98f000bedbd8d5a9a2680cdc82e8c46a99e86cd",
+              "e54efbd3ff100c5f2c125af4a98f000bedbd8d5a9a2680cdc82e8c46a99e86cd"
+            ],
+            "scores": [
+              0,
+              1
+            ],
+            "task": "parallel-round-603",
+            "versions": [
+              "new",
+              "new"
+            ],
+            "window": 6
+          }
+        ],
+        "pairs": 64,
+        "probe_calls_local_active": 4,
+        "probe_calls_noesis": 16,
+        "probe_pairs_local_active": 2,
+        "probe_pairs_noesis": 8,
+        "probe_request_overlap": [
+          {
+            "new_request_equal": true,
+            "old_request_equal": true,
+            "window": 4
+          },
+          {
+            "new_request_equal": true,
+            "old_request_equal": true,
+            "window": 6
+          }
+        ],
+        "request_hashes_different": 0,
+        "request_hashes_same": 64,
+        "versions_same": 64
+      },
+      "points": [
+        {
+          "denominator": "64 paired positions = 8 windows x 8 tasks",
+          "difference_reason": "versions are same 64/64; full request digest also same 64/64; only stochastic score difference on window 6 parallel-round-603",
+          "estimand": "count of 64 paired (window,task) positions with same version",
+          "evidence_path": "b4/seed8504_conditions.json",
+          "hash": "3d0c5863280f61f3b066820a679a3bfd45ef200d3b4622c59b960201bfc3a04e",
+          "old_metric": "b4.seed8504.versions_same",
+          "old_value": 64,
+          "recomputed_metric": "paired noesis/local_active same version",
+          "recomputed_value": 64
+        },
+        {
+          "denominator": "64 paired positions",
+          "difference_reason": "same version and same request digest; difference is response-level stochasticity/answer digest, not action or prompt",
+          "estimand": "positions where paired scores differ",
+          "evidence_path": "b4/seed8504_conditions.json",
+          "hash": "3d0c5863280f61f3b066820a679a3bfd45ef200d3b4622c59b960201bfc3a04e",
+          "old_metric": "b4.seed8504.discordant_scores",
+          "old_value": [
+            [
+              6,
+              "parallel-round-603"
+            ]
+          ],
+          "recomputed_metric": "paired noesis/local_active score differences",
+          "recomputed_value": [
+            [
+              6,
+              "parallel-round-603"
+            ]
+          ]
+        },
+        {
+          "denominator": "8 windows",
+          "difference_reason": "exact match from attempts and sealed history",
+          "estimand": "number of probe calls per stream",
+          "evidence_path": "b4/seed8504_conditions.json",
+          "hash": "3d0c5863280f61f3b066820a679a3bfd45ef200d3b4622c59b960201bfc3a04e",
+          "old_metric": "b4.seed8504.probe_calls",
+          "old_value": {
+            "local_active": 4,
+            "noesis": 16
+          },
+          "recomputed_metric": "count of probe attempt calls per stream",
+          "recomputed_value": {
+            "local_active": 4,
+            "noesis": 16
+          }
+        }
+      ],
+      "request_digest_mismatches": 0,
+      "score_field_mismatches": 0,
+      "seed": 8504
+    },
+    "8505": {
+      "conditions": {
+        "clear": {
+          "attempts": 64,
+          "input": 5560,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 256,
+          "probe_calls": 0,
+          "probes_pairs": 0,
+          "rows": 64,
+          "sealed_cost_tokens": 5816,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 5560,
+            "output": 256,
+            "reasoning": 0,
+            "reasoning_known": 64,
+            "requests": 64,
+            "tokens": 5816,
+            "usd_upper_bound": null,
+            "wallMs": 50562
+          },
+          "tokens": 5816,
+          "unique_receipts": 64,
+          "windows": 8
+        },
+        "continue": {
+          "attempts": 64,
+          "input": 5704,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 256,
+          "probe_calls": 0,
+          "probes_pairs": 0,
+          "rows": 64,
+          "sealed_cost_tokens": 5960,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 5704,
+            "output": 256,
+            "reasoning": 0,
+            "reasoning_known": 64,
+            "requests": 64,
+            "tokens": 5960,
+            "usd_upper_bound": null,
+            "wallMs": 43664
+          },
+          "tokens": 5960,
+          "unique_receipts": 64,
+          "windows": 8
+        },
+        "local_active": {
+          "attempts": 68,
+          "input": 6148,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 272,
+          "probe_calls": 4,
+          "probes_pairs": 2,
+          "rows": 64,
+          "sealed_cost_tokens": 6420,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 6148,
+            "output": 272,
+            "reasoning": 0,
+            "reasoning_known": 68,
+            "requests": 68,
+            "tokens": 6420,
+            "usd_upper_bound": null,
+            "wallMs": 80034
+          },
+          "tokens": 6420,
+          "unique_receipts": 68,
+          "windows": 8
+        },
+        "noesis": {
+          "attempts": 80,
+          "input": 7552,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 320,
+          "probe_calls": 16,
+          "probes_pairs": 8,
+          "rows": 64,
+          "sealed_cost_tokens": 7872,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 7552,
+            "output": 320,
+            "reasoning": 0,
+            "reasoning_known": 80,
+            "requests": 80,
+            "tokens": 7872,
+            "usd_upper_bound": null,
+            "wallMs": 41108
+          },
+          "tokens": 7872,
+          "unique_receipts": 80,
+          "windows": 8
+        },
+        "periodic": {
+          "attempts": 72,
+          "input": 6664,
+          "max_prompt_bytes_this": "computed globally",
+          "output": 288,
+          "probe_calls": 8,
+          "probes_pairs": 4,
+          "rows": 64,
+          "sealed_cost_tokens": 6952,
+          "sealed_costs": {
+            "cached_known": 0,
+            "failed": 0,
+            "input": 6664,
+            "output": 288,
+            "reasoning": 0,
+            "reasoning_known": 72,
+            "requests": 72,
+            "tokens": 6952,
+            "usd_upper_bound": null,
+            "wallMs": 52389
+          },
+          "tokens": 6952,
+          "unique_receipts": 72,
+          "windows": 8
+        }
+      },
+      "errors": [],
+      "improvement": {
+        "old": {
+          "gates": {},
+          "hi": null,
+          "lo": null,
+          "mean": null,
+          "point": null,
+          "post": {}
+        },
+        "recomputed_mean": 0.0,
+        "recomputed_point": 0.0,
+        "recomputed_post_mean": 0.0,
+        "recomputed_window_diffs": [
+          0,
+          0,
+          0,
+          0.0,
+          0,
+          0.0,
+          0,
+          0.0
+        ]
+      },
+      "max_prompt_bytes": 536,
+      "max_rule_bytes": 140,
+      "noesis_vs_local_active": {
+        "discordant_scores": [],
+        "pairs": 64,
+        "probe_calls_local_active": 4,
+        "probe_calls_noesis": 16,
+        "probe_pairs_local_active": 2,
+        "probe_pairs_noesis": 8,
+        "probe_request_overlap": [
+          {
+            "new_request_equal": true,
+            "old_request_equal": true,
+            "window": 4
+          },
+          {
+            "new_request_equal": true,
+            "old_request_equal": true,
+            "window": 6
+          }
+        ],
+        "request_hashes_different": 0,
+        "request_hashes_same": 64,
+        "versions_same": 64
+      },
+      "points": [
+        {
+          "denominator": "64 paired positions = 8 windows x 8 tasks",
+          "difference_reason": "versions same 64/64; full request digest same 64/64; zero score differences",
+          "estimand": "count of 64 paired (window,task) positions with same version",
+          "evidence_path": "b4/seed8505_conditions.json",
+          "hash": "379d2edcf81e30299887d0a5c9d073f634cadbc12806e53d260f03ddfb43ab47",
+          "old_metric": "b4.seed8505.versions_same",
+          "old_value": 64,
+          "recomputed_metric": "paired noesis/local_active same version",
+          "recomputed_value": 64
+        },
+        {
+          "denominator": "64 paired positions",
+          "difference_reason": "no score differences",
+          "estimand": "positions where paired scores differ",
+          "evidence_path": "b4/seed8505_conditions.json",
+          "hash": "379d2edcf81e30299887d0a5c9d073f634cadbc12806e53d260f03ddfb43ab47",
+          "old_metric": "b4.seed8505.discordant_scores",
+          "old_value": [],
+          "recomputed_metric": "paired noesis/local_active score differences",
+          "recomputed_value": []
+        },
+        {
+          "denominator": "8 windows",
+          "difference_reason": "exact match from attempts and sealed history",
+          "estimand": "number of probe calls per stream",
+          "evidence_path": "b4/seed8505_conditions.json",
+          "hash": "379d2edcf81e30299887d0a5c9d073f634cadbc12806e53d260f03ddfb43ab47",
+          "old_metric": "b4.seed8505.probe_calls",
+          "old_value": {
+            "local_active": 4,
+            "noesis": 16
+          },
+          "recomputed_metric": "count of probe attempt calls per stream",
+          "recomputed_value": {
+            "local_active": 4,
+            "noesis": 16
+          }
+        }
+      ],
+      "request_digest_mismatches": 0,
+      "score_field_mismatches": 0,
+      "seed": 8505
+    }
+  },
+  "comparisons": {
+    "B1": {
+      "curve_mae_naive": {
+        "delta": 3.413797785567496e-07,
+        "expected": 0.333331,
+        "recomputed": 0.33333065862022143
+      },
+      "curve_mae_predicted": {
+        "delta": 8.029180924296053e-08,
+        "expected": 0.027076,
+        "recomputed": 0.027075919708190756
+      },
+      "predicted_peak": {
+        "delta": 0,
+        "expected": 3,
+        "recomputed": 3
+      },
+      "selected_k": {
+        "delta": 0,
+        "expected": 4,
+        "recomputed": 4
+      },
+      "verification_best": {
+        "delta": 0.0,
+        "expected": [
+          3,
+          4
+        ],
+        "recomputed": [
+          3,
+          4
+        ]
+      }
+    },
+    "B2": {
+      "goal_text_discrepancy": {
+        "delta": 1,
+        "detail": "GOAL_05R_01 text says original strategy 7 correct, 14 calls, 5 unprobed. The checksummed public evidence (b2/decisions.json, b2/labels.json) and the raw sealed private decisions both show decision_value 8/8 correct, 14 calls and 5 completely unprobed (G,H,V1,V2,V6). All six strategies are 8/8 against labels. No metric in the sealed evidence yields 7 correct; we report the evidence value and record this discrepancy rather than fitting to 7.",
+        "expected_original_correct": 7,
+        "recomputed_original_correct": 8,
+        "status": "documented_goal_text_discrepancy"
+      }
+    },
+    "B3": {
+      "heldout_noesis_minus_bare": {
+        "delta": 0.0,
+        "expected": 1.0,
+        "recomputed": 1
+      },
+      "heldout_noesis_minus_no_composition": {
+        "delta": 0.0,
+        "expected": 1.0,
+        "recomputed": 1
+      },
+      "seen_bare_minus_noesis": {
+        "delta": 0.0,
+        "expected": -0.5,
+        "recomputed": -0.5
+      }
+    },
+    "B4.8504": {
+      "discordant_set": {
+        "delta": 0.0,
+        "expected": [
+          [
+            6,
+            "parallel-round-603"
+          ]
+        ],
+        "recomputed": [
+          [
+            6,
+            "parallel-round-603"
+          ]
+        ]
+      },
+      "probe_calls_local_active": {
+        "delta": 0,
+        "expected": 4,
+        "recomputed": 4
+      },
+      "probe_calls_noesis": {
+        "delta": 0,
+        "expected": 16,
+        "recomputed": 16
+      },
+      "versions_same_64": {
+        "delta": 0,
+        "expected": 64,
+        "recomputed": 64
+      }
+    },
+    "B4.8505": {
+      "discordant_set": {
+        "delta": 0.0,
+        "expected": [],
+        "recomputed": []
+      },
+      "probe_calls_local_active": {
+        "delta": 0,
+        "expected": 4,
+        "recomputed": 4
+      },
+      "probe_calls_noesis": {
+        "delta": 0,
+        "expected": 16,
+        "recomputed": 16
+      },
+      "versions_same_64": {
+        "delta": 0,
+        "expected": 64,
+        "recomputed": 64
+      }
+    }
+  },
+  "errors": [],
+  "evidence": {
+    "all_checksums_ok": true,
+    "attempts": {
+      "failed": 0,
+      "rows": 5992,
+      "tokens": 909788,
+      "unique_receipts": 5992,
+      "unknown_usage": 0,
+      "unknown_usd": 5992
+    },
+    "declared_checksums": 44,
+    "files": 45,
+    "manifest": {
+      "canonical_private_live_dirs": [
+        "results/phase05b/live/b1/seed8501",
+        "results/phase05b/live/b2/seed8502",
+        "results/phase05b/live/b3/seed8503",
+        "results/phase05b/live/b4/seed8504",
+        "results/phase05b/live/b4/seed8505"
+      ],
+      "credentials_included": false,
+      "generated_by": "experiments/phase05b/export_evidence.py",
+      "phase": "05B",
+      "raw_answers_included": false,
+      "raw_receipt_bodies_included": false,
+      "usd_known": false
+    },
+    "mismatches": [],
+    "missing": [],
+    "old_b4_audit": {
+      "8504": {
+        "attempts": 412,
+        "max_prompt_bytes": 537,
+        "max_rule_bytes": 140,
+        "n_violations": 0,
+        "planned": 412,
+        "unique_receipts": 412,
+        "violations": [],
+        "zero_hard_violations": true
+      },
+      "8505": {
+        "attempts": 412,
+        "max_prompt_bytes": 537,
+        "max_rule_bytes": 140,
+        "n_violations": 0,
+        "planned": 412,
+        "unique_receipts": 412,
+        "violations": [],
+        "zero_hard_violations": true
+      }
+    },
+    "protocol_hashes_caveat": "Sealed protocol.json files record call-time code hashes. The current working tree contains post-run edits, so current code hashes differ from sealed hashes. Sealed files are the canonical record of what was called; do not reopen sealed folders through Provider. B1 was recovered read-only from sealed attempts; B4 final analysis was produced by read-only reanalysis plus a separate sealed reference-correction run.",
+    "protocol_hashes_size": 4,
+    "unlisted": [
+      "checksums.json"
+    ]
+  },
+  "max_numeric_delta": 3.413797785567496e-07,
+  "numeric_comparisons": [
+    {
+      "delta": 0,
+      "expected": 4,
+      "name": "selected_k",
+      "recomputed": 4,
+      "section": "B1"
+    },
+    {
+      "delta": 0.0,
+      "expected": [
+        3,
+        4
+      ],
+      "name": "verification_best",
+      "recomputed": [
+        3,
+        4
+      ],
+      "section": "B1"
+    },
+    {
+      "delta": 0,
+      "expected": 3,
+      "name": "predicted_peak",
+      "recomputed": 3,
+      "section": "B1"
+    },
+    {
+      "delta": 8.029180924296053e-08,
+      "expected": 0.027076,
+      "name": "curve_mae_predicted",
+      "recomputed": 0.027075919708190756,
+      "section": "B1"
+    },
+    {
+      "delta": 3.413797785567496e-07,
+      "expected": 0.333331,
+      "name": "curve_mae_naive",
+      "recomputed": 0.33333065862022143,
+      "section": "B1"
+    },
+    {
+      "delta": 0.0,
+      "expected": 1.0,
+      "name": "heldout_noesis_minus_bare",
+      "recomputed": 1,
+      "section": "B3"
+    },
+    {
+      "delta": 0.0,
+      "expected": -0.5,
+      "name": "seen_bare_minus_noesis",
+      "recomputed": -0.5,
+      "section": "B3"
+    },
+    {
+      "delta": 0.0,
+      "expected": 1.0,
+      "name": "heldout_noesis_minus_no_composition",
+      "recomputed": 1,
+      "section": "B3"
+    },
+    {
+      "delta": 0,
+      "expected": 64,
+      "name": "versions_same_64",
+      "recomputed": 64,
+      "section": "B4.8504"
+    },
+    {
+      "delta": 0.0,
+      "expected": [
+        [
+          6,
+          "parallel-round-603"
+        ]
+      ],
+      "name": "discordant_set",
+      "recomputed": [
+        [
+          6,
+          "parallel-round-603"
+        ]
+      ],
+      "section": "B4.8504"
+    },
+    {
+      "delta": 0,
+      "expected": 16,
+      "name": "probe_calls_noesis",
+      "recomputed": 16,
+      "section": "B4.8504"
+    },
+    {
+      "delta": 0,
+      "expected": 4,
+      "name": "probe_calls_local_active",
+      "recomputed": 4,
+      "section": "B4.8504"
+    },
+    {
+      "delta": 0,
+      "expected": 64,
+      "name": "versions_same_64",
+      "recomputed": 64,
+      "section": "B4.8505"
+    },
+    {
+      "delta": 0.0,
+      "expected": [],
+      "name": "discordant_set",
+      "recomputed": [],
+      "section": "B4.8505"
+    },
+    {
+      "delta": 0,
+      "expected": 16,
+      "name": "probe_calls_noesis",
+      "recomputed": 16,
+      "section": "B4.8505"
+    },
+    {
+      "delta": 0,
+      "expected": 4,
+      "name": "probe_calls_local_active",
+      "recomputed": 4,
+      "section": "B4.8505"
+    }
+  ],
+  "r0": {
+    "all_point_errors_le_1e_minus_6": true,
+    "goal_text_discrepancies": [
+      {
+        "delta": 1,
+        "detail": "GOAL_05R_01 text says original strategy 7 correct, 14 calls, 5 unprobed. The checksummed public evidence (b2/decisions.json, b2/labels.json) and the raw sealed private decisions both show decision_value 8/8 correct, 14 calls and 5 completely unprobed (G,H,V1,V2,V6). All six strategies are 8/8 against labels. No metric in the sealed evidence yields 7 correct; we report the evidence value and record this discrepancy rather than fitting to 7.",
+        "expected_original_correct": 7,
+        "recomputed_original_correct": 8,
+        "status": "documented_goal_text_discrepancy"
+      }
+    ],
+    "note": "R0 validates audit/recomputation correctness only; old PASS gates are not inputs to new science gates. The GOAL B2 \"7 correct\" text is documented as a discrepancy against sealed evidence, which shows 8/8.",
+    "status": "PASS",
+    "unexplained_differences": []
+  },
+  "schema": "noesis.phase05r.audit.v1",
+  "source": "results/phase05b/evidence"
+}
