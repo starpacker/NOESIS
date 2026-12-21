@@ -1,0 +1,45 @@
+{
+  "budgets": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "cost_rule": "actual precollected response-table build cost reported separately from counterfactual per-policy billing; no online savings claimed from table replay",
+  "locked_at": "2026-12-21T10:25:24Z",
+  "model": {
+    "max_output": 512,
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "planned_core_calls": 608,
+  "protocol_hash": "ea562106b7e2d1a49b381e7834185c22edd6cae6d6cd464c9df223dfe08d49b4",
+  "reference_rule": "8 reference pairs/candidate; mean bootstrap interval (cross zero=undetermined) primary, old net-sum sign rule reported separately; reference labels evaluator-only",
+  "run_id": "meas-dev01",
+  "strategies": [
+    "prior_only",
+    "uniform",
+    "random",
+    "uncertainty",
+    "fixed_prior_early_stop",
+    "two_step_voi"
+  ],
+  "study": "measurement",
+  "worlds": [
+    {
+      "candidates": 8,
+      "planned_full_eval_calls": 96,
+      "planned_reference_eval_calls": 16,
+      "planned_table_calls": 192,
+      "world_id": "w8201"
+    },
+    {
+      "candidates": 8,
+      "planned_full_eval_calls": 96,
+      "planned_reference_eval_calls": 16,
+      "planned_table_calls": 192,
+      "world_id": "w8202"
+    }
+  ]
+}

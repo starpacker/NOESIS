@@ -1,0 +1,1206 @@
+{
+  "costs": {
+    "actual_full_eval": {
+      "action_rows": 224,
+      "failed": 0,
+      "input": 16186,
+      "output": 699,
+      "provider_calls": 146,
+      "tokens": 16885
+    },
+    "actual_scheduler": {
+      "action_evals": 608,
+      "cached_known": 0,
+      "failed": 5,
+      "input": 39026,
+      "live_calls_this_process": 503,
+      "model": "GPT-5.4",
+      "output": 2211,
+      "provider_calls": 498,
+      "reasoning_known": 498,
+      "requests": 498,
+      "retries_this_process": 0,
+      "shared_evals": 110,
+      "tokens": 41237,
+      "usd": null,
+      "wallMs": 520606
+    },
+    "actual_table_build": {
+      "action_rows": 384,
+      "failed": 0,
+      "input": 22942,
+      "output": 1522,
+      "provider_calls": 354,
+      "tokens": 24464
+    },
+    "counterfactual_billing": {
+      "fixed_prior_early_stop": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 10,
+            "w8202": 10
+          },
+          "probe_tokens": {
+            "w8201": 1334,
+            "w8202": 1313
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3111.0,
+            "lo": 3028.0,
+            "mean": 3069.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3111,
+              "w8202": 3028
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 10,
+            "w8202": 10
+          },
+          "probe_tokens": {
+            "w8201": 1334,
+            "w8202": 1313
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3111.0,
+            "lo": 3028.0,
+            "mean": 3069.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3111,
+              "w8202": 3028
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 488,
+            "w8202": 544
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3957.0,
+            "lo": 3797.0,
+            "mean": 3877.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3957,
+              "w8202": 3797
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1092,
+            "w8202": 1032
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3353.0,
+            "lo": 3309.0,
+            "mean": 3331.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3353,
+              "w8202": 3309
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      },
+      "prior_only": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      },
+      "random": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 16,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 2227,
+            "w8202": 2102
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 2239.0,
+            "lo": 2218.0,
+            "mean": 2228.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 2218,
+              "w8202": 2239
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 32,
+            "w8202": 32
+          },
+          "probe_tokens": {
+            "w8201": 4445,
+            "w8202": 4341
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 0,
+              "w8202": 0
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 560,
+            "w8202": 556
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3885.0,
+            "lo": 3785.0,
+            "mean": 3835.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3885,
+              "w8202": 3785
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1073,
+            "w8202": 1074
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3372.0,
+            "lo": 3267.0,
+            "mean": 3319.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3372,
+              "w8202": 3267
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      },
+      "two_step_voi": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 16,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 2283,
+            "w8202": 2147
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 2194.0,
+            "lo": 2162.0,
+            "mean": 2178.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 2162,
+              "w8202": 2194
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 32,
+            "w8202": 32
+          },
+          "probe_tokens": {
+            "w8201": 4445,
+            "w8202": 4341
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 0,
+              "w8202": 0
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 601,
+            "w8202": 543
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3844.0,
+            "lo": 3798.0,
+            "mean": 3821.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3844,
+              "w8202": 3798
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1152,
+            "w8202": 1072
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3293.0,
+            "lo": 3269.0,
+            "mean": 3281.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3293,
+              "w8202": 3269
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      },
+      "uncertainty": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 16,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 2222,
+            "w8202": 2219
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 2223.0,
+            "lo": 2122.0,
+            "mean": 2172.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 2223,
+              "w8202": 2122
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 32,
+            "w8202": 32
+          },
+          "probe_tokens": {
+            "w8201": 4445,
+            "w8202": 4341
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 0,
+              "w8202": 0
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 601,
+            "w8202": 543
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3844.0,
+            "lo": 3798.0,
+            "mean": 3821.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3844,
+              "w8202": 3798
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1135,
+            "w8202": 1105
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3310.0,
+            "lo": 3236.0,
+            "mean": 3273.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3310,
+              "w8202": 3236
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      },
+      "uniform": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 4445.0,
+            "lo": 4341.0,
+            "mean": 4393.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 4445,
+              "w8202": 4341
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 16,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 2241,
+            "w8202": 2156
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 2204.0,
+            "lo": 2185.0,
+            "mean": 2194.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 2204,
+              "w8202": 2185
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 32,
+            "w8202": 32
+          },
+          "probe_tokens": {
+            "w8201": 4445,
+            "w8202": 4341
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 0.0,
+            "lo": 0.0,
+            "mean": 0.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 0,
+              "w8202": 0
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 598,
+            "w8202": 555
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3847.0,
+            "lo": 3786.0,
+            "mean": 3816.5,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3847,
+              "w8202": 3786
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1136,
+            "w8202": 1076
+          },
+          "savings_vs_full_probe_table": {
+            "estimand": "mean per-world (base tokens - method tokens)",
+            "hi": 3309.0,
+            "lo": 3265.0,
+            "mean": 3287.0,
+            "n": 2,
+            "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+            "per_world": {
+              "w8201": 3309,
+              "w8202": 3265
+            },
+            "reps": 5000,
+            "unestimable_worlds": []
+          }
+        }
+      }
+    },
+    "note": "actual build costs separate from counterfactual per-policy billing; replay savings are not online savings",
+    "online_savings": null,
+    "per_world_full_probe_table_tokens": {
+      "w8201": 4445,
+      "w8202": 4341
+    },
+    "savings": {
+      "fixed_prior_early_stop:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "fixed_prior_early_stop:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3111.0,
+        "lo": 3028.0,
+        "mean": 3069.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3111,
+          "w8202": 3028
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "fixed_prior_early_stop:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3111.0,
+        "lo": 3028.0,
+        "mean": 3069.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3111,
+          "w8202": 3028
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "fixed_prior_early_stop:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3957.0,
+        "lo": 3797.0,
+        "mean": 3877.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3957,
+          "w8202": 3797
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "fixed_prior_early_stop:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3353.0,
+        "lo": 3309.0,
+        "mean": 3331.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3353,
+          "w8202": 3309
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "prior_only:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "prior_only:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "prior_only:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "prior_only:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "prior_only:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "random:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "random:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 2239.0,
+        "lo": 2218.0,
+        "mean": 2228.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 2218,
+          "w8202": 2239
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "random:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 0,
+          "w8202": 0
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "random:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3885.0,
+        "lo": 3785.0,
+        "mean": 3835.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3885,
+          "w8202": 3785
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "random:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3372.0,
+        "lo": 3267.0,
+        "mean": 3319.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3372,
+          "w8202": 3267
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "two_step_voi:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "two_step_voi:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 2194.0,
+        "lo": 2162.0,
+        "mean": 2178.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 2162,
+          "w8202": 2194
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "two_step_voi:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 0,
+          "w8202": 0
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "two_step_voi:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3844.0,
+        "lo": 3798.0,
+        "mean": 3821.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3844,
+          "w8202": 3798
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "two_step_voi:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3293.0,
+        "lo": 3269.0,
+        "mean": 3281.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3293,
+          "w8202": 3269
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uncertainty:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uncertainty:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 2223.0,
+        "lo": 2122.0,
+        "mean": 2172.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 2223,
+          "w8202": 2122
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uncertainty:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 0,
+          "w8202": 0
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uncertainty:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3844.0,
+        "lo": 3798.0,
+        "mean": 3821.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3844,
+          "w8202": 3798
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uncertainty:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3310.0,
+        "lo": 3236.0,
+        "mean": 3273.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3310,
+          "w8202": 3236
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uniform:0": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 4445.0,
+        "lo": 4341.0,
+        "mean": 4393.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 4445,
+          "w8202": 4341
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uniform:16": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 2204.0,
+        "lo": 2185.0,
+        "mean": 2194.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 2204,
+          "w8202": 2185
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uniform:32": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 0.0,
+        "lo": 0.0,
+        "mean": 0.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 0,
+          "w8202": 0
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uniform:4": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3847.0,
+        "lo": 3786.0,
+        "mean": 3816.5,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3847,
+          "w8202": 3786
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      },
+      "uniform:8": {
+        "estimand": "mean per-world (base tokens - method tokens)",
+        "hi": 3309.0,
+        "lo": 3265.0,
+        "mean": 3287.0,
+        "n": 2,
+        "note": "paired whole-world bootstrap after per-world token sums; counterfactual replay billing, not online savings",
+        "per_world": {
+          "w8201": 3309,
+          "w8202": 3265
+        },
+        "reps": 5000,
+        "unestimable_worlds": []
+      }
+    }
+  },
+  "deployment_rows": 224,
+  "mode": "live",
+  "planned_core_calls": 608,
+  "planned_full_jobs": 224,
+  "planned_table_jobs": 384,
+  "probe_rows": 64,
+  "run_id": "meas-dev02"
+}

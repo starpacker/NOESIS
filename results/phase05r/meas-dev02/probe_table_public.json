@@ -1,0 +1,1286 @@
+{
+  "note": "probe pair rows only; reference labels are evaluator-only",
+  "rows": [
+    {
+      "candidate_id": "c42ac93",
+      "delta": 0,
+      "index": 0,
+      "input": 128,
+      "label": "meas:w8201:probe:c42ac93:dev-8201-flow-round-8000",
+      "output": 8,
+      "request_digests": [
+        "4c66bc52a97f89ab89905436b92dd42e2d0851baa1b80370fad2138a41b2567f",
+        "d746206cb20aea8208c47f4a5cf674c32ea9f446a4c29e70de6859e22c3224e6"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-round-8000",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c42ac93",
+      "delta": 0,
+      "index": 1,
+      "input": 128,
+      "label": "meas:w8201:probe:c42ac93:dev-8201-flow-round-8001",
+      "output": 8,
+      "request_digests": [
+        "e091fa6c7685bcd757b000351d1cefb53425f2c0e186b4512f08c426a1ee490f",
+        "b549a977c15ad2e6a151d5b9f96dd674f4ab2e636704c11e55226c056cb51570"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-round-8001",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c42ac93",
+      "delta": 0,
+      "index": 2,
+      "input": 128,
+      "label": "meas:w8201:probe:c42ac93:dev-8201-flow-round-8002",
+      "output": 8,
+      "request_digests": [
+        "868a79649bcc0b195960b28239d75887d971f47d1325ad7796d611e1c724b212",
+        "d5672a5d1f9dd0df741cd5f772448075cc4232940aa928a2188abad549ea42e6"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-round-8002",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c42ac93",
+      "delta": 0,
+      "index": 3,
+      "input": 128,
+      "label": "meas:w8201:probe:c42ac93:dev-8201-flow-round-8003",
+      "output": 8,
+      "request_digests": [
+        "0a981c82d16c6482ade212ca90d8bbb672bc82492088b310cb84e8143c28be24",
+        "9787ff91063aec3e336580830260650aa131e25902daacd02fa455e9a13efbcd"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-round-8003",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cf05ee3",
+      "delta": 0,
+      "index": 0,
+      "input": 113,
+      "label": "meas:w8201:probe:cf05ee3:dev-8201-units-round-8100",
+      "output": 9,
+      "request_digests": [
+        "abc0d0724b6a38d6dfc9892432340f9e3c44bc80872b0d1254aa49b4581d4258",
+        "dc77cd744e2db1c64c809e248be131965f1d29e8205b777d0779c0d591b821df"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-round-8100",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cf05ee3",
+      "delta": 1,
+      "index": 1,
+      "input": 113,
+      "label": "meas:w8201:probe:cf05ee3:dev-8201-units-round-8101",
+      "output": 9,
+      "request_digests": [
+        "29febe65b458b7d56cd851941100394ed790221175c314658d7b00ee5fa44ca6",
+        "2bf9b0cda82bbf62d2971589c06319ab98d19131c5bf708975fb78438aa1d908"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-round-8101",
+      "token_cost": 122,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cf05ee3",
+      "delta": 0,
+      "index": 2,
+      "input": 113,
+      "label": "meas:w8201:probe:cf05ee3:dev-8201-units-round-8102",
+      "output": 9,
+      "request_digests": [
+        "ea4611f8bda26edc16540e214ddc982c059b06ccad0555f98c3783204f00c172",
+        "ef9515805e01a69a60d21ac0d7cb9aff72d77aeed1caffcc82bc78534b624e4b"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-round-8102",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cf05ee3",
+      "delta": 1,
+      "index": 3,
+      "input": 113,
+      "label": "meas:w8201:probe:cf05ee3:dev-8201-units-round-8103",
+      "output": 9,
+      "request_digests": [
+        "270d36630f0bdd5705c921280aee4e3db973e00dc57a8d0ed872a823c8cc00b9",
+        "fecb0b808bb4315a96a55e1e632c3190ce8ca4eb9e84e413b4df4a64aabf574c"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-round-8103",
+      "token_cost": 122,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c8e86db",
+      "delta": 1,
+      "index": 0,
+      "input": 154,
+      "label": "meas:w8201:probe:c8e86db:dev-8201-parallel-round-8200",
+      "output": 8,
+      "request_digests": [
+        "e474f71ed84d069481ad570dd4b53f47f0954833d2d9c34999b06885cb9adc0c",
+        "38e7eee1e0467d0bd8092ee9aac3cef3bd1dd79b4adffaaa141371b335090a2b"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-round-8200",
+      "token_cost": 162,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c8e86db",
+      "delta": 0,
+      "index": 1,
+      "input": 148,
+      "label": "meas:w8201:probe:c8e86db:dev-8201-parallel-round-8201",
+      "output": 8,
+      "request_digests": [
+        "ee2929ead4a9a935ebf3778bff963f06eb1c8f893ddbaf2670a220557a8a7f10",
+        "36a8e300b1f68f2cb5ca69c71584851db679565da9926b52660a13826bef2801"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-round-8201",
+      "token_cost": 156,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c8e86db",
+      "delta": 1,
+      "index": 2,
+      "input": 142,
+      "label": "meas:w8201:probe:c8e86db:dev-8201-parallel-round-8202",
+      "output": 8,
+      "request_digests": [
+        "673e11131dd3d8dfd4b39754429ec58425d0e30368e2066b1d783603671b36c8",
+        "68c212bba33d8530969d564bb740eab382582f895e4992351af53130c1e28bfb"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-round-8202",
+      "token_cost": 150,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c8e86db",
+      "delta": 1,
+      "index": 3,
+      "input": 142,
+      "label": "meas:w8201:probe:c8e86db:dev-8201-parallel-round-8203",
+      "output": 8,
+      "request_digests": [
+        "af59385446fca3ad41883ed86ed09eed76e3bcb89749534565e4a441438a746a",
+        "592c8756e0fe088f80a5e8f819faec3a159568b3b940663ad5b378830e559743"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-round-8203",
+      "token_cost": 150,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cb3e4e7",
+      "delta": 1,
+      "index": 0,
+      "input": 109,
+      "label": "meas:w8201:probe:cb3e4e7:dev-8201-units-offset-8300",
+      "output": 9,
+      "request_digests": [
+        "29235eb8e995793817a5693beab65520076f2380c4cd72005b5245ddc377f3cf",
+        "f640ff88ae12c701b57b99af42c4836ab32c947f2ae16e58b622dff58eb32e89"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-offset-8300",
+      "token_cost": 118,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cb3e4e7",
+      "delta": 1,
+      "index": 1,
+      "input": 109,
+      "label": "meas:w8201:probe:cb3e4e7:dev-8201-units-offset-8301",
+      "output": 15,
+      "request_digests": [
+        "545e141b452b913678ea2f8f3ccd37711d60766cde5bc3ef481ac0188a062cd7",
+        "1d84b94cd378e5e52c8f3e6ed2198f8060e1c6992eb0d09304586c4679a7f329"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-offset-8301",
+      "token_cost": 124,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cb3e4e7",
+      "delta": 1,
+      "index": 2,
+      "input": 109,
+      "label": "meas:w8201:probe:cb3e4e7:dev-8201-units-offset-8302",
+      "output": 9,
+      "request_digests": [
+        "b8a9d428031ff9b314882b754de4eba1bcd2e87e06fa32670c76be6776250dda",
+        "8d5a161fa7e266d98f52f2979487f46c4dbee65ffce0b5edf6a9e004eabada4f"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-offset-8302",
+      "token_cost": 118,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "cb3e4e7",
+      "delta": 1,
+      "index": 3,
+      "input": 109,
+      "label": "meas:w8201:probe:cb3e4e7:dev-8201-units-offset-8303",
+      "output": 9,
+      "request_digests": [
+        "102e4703bf0b5d5954bd582d78300502ead517c6a308ae4c0d14e3ce491b619e",
+        "0a3372c75f3631c1b16fa8da8189e75663741f27a2265814f04cf5f77673943c"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-units-offset-8303",
+      "token_cost": 118,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c13ff5b",
+      "delta": 0,
+      "index": 0,
+      "input": 150,
+      "label": "meas:w8201:probe:c13ff5b:dev-8201-parallel-offset-8400",
+      "output": 9,
+      "request_digests": [
+        "96d5e5e0c1cd26cedc40de79a7b531bc005fc9b0b47e6e79c15924575032b4e5",
+        "676a4718cff11669edaef30aacb4138feba04afedcc2c2482b6a1adc7b0a5ee3"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-offset-8400",
+      "token_cost": 159,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c13ff5b",
+      "delta": 0,
+      "index": 1,
+      "input": 144,
+      "label": "meas:w8201:probe:c13ff5b:dev-8201-parallel-offset-8401",
+      "output": 8,
+      "request_digests": [
+        "6fd2c9993abd9830313d41deda8f7d6c462ca0b3bd4a11d8a809d80e744c4fee",
+        "69cab74a9ae1de6e9f636dbe38213ad01eb0bef970694b031c5c809fd9323628"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-offset-8401",
+      "token_cost": 152,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c13ff5b",
+      "delta": 0,
+      "index": 2,
+      "input": 138,
+      "label": "meas:w8201:probe:c13ff5b:dev-8201-parallel-offset-8402",
+      "output": 9,
+      "request_digests": [
+        "64c977235d556af44408c1226de3d2dc9ed240a1a6956612f6302404566c454c",
+        "d73055da2a3eee47910e690e62c5463ca609a81eef1d205eab36578f708d9e7e"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-offset-8402",
+      "token_cost": 147,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c13ff5b",
+      "delta": 0,
+      "index": 3,
+      "input": 138,
+      "label": "meas:w8201:probe:c13ff5b:dev-8201-parallel-offset-8403",
+      "output": 8,
+      "request_digests": [
+        "56e841c6c8f17d98f53fcd61b44eb1652c26f30e5d9d32308d3d45440abd7cc6",
+        "595ba8b62cf0cffbb2579a8be6294a714ad8c69f0f4a6514eae488b26fad7db8"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-parallel-offset-8403",
+      "token_cost": 146,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c08377d",
+      "delta": 0,
+      "index": 0,
+      "input": 124,
+      "label": "meas:w8201:probe:c08377d:dev-8201-flow-offset-8500",
+      "output": 9,
+      "request_digests": [
+        "3edd48b530a596497e22bd9472b2aa57e870d87074bc00fe0f4f7163aad47e61",
+        "11e4a5b69e1cc769c95ffdaa2acc7a93034881b57460f30dc1de8eb7f7966c34"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-offset-8500",
+      "token_cost": 133,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c08377d",
+      "delta": 0,
+      "index": 1,
+      "input": 124,
+      "label": "meas:w8201:probe:c08377d:dev-8201-flow-offset-8501",
+      "output": 8,
+      "request_digests": [
+        "8fe93252166c30ddf7c662697bb9aa731d17c148cbdf05364af388df19ad517e",
+        "f24366ca3de75388beadab1a6ef7450a24536dfeb1bc73ef1e08c3fa16327009"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-offset-8501",
+      "token_cost": 132,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c08377d",
+      "delta": 0,
+      "index": 2,
+      "input": 124,
+      "label": "meas:w8201:probe:c08377d:dev-8201-flow-offset-8502",
+      "output": 8,
+      "request_digests": [
+        "d7ee489f44e03ad351c3351aa3486aa29dbc8b1756d949d820539ece45af8971",
+        "7b5d20ff63e2582481e50caa561d8dc591115b6db8740eadc97e406e3d578f96"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-offset-8502",
+      "token_cost": 132,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c08377d",
+      "delta": 0,
+      "index": 3,
+      "input": 124,
+      "label": "meas:w8201:probe:c08377d:dev-8201-flow-offset-8503",
+      "output": 8,
+      "request_digests": [
+        "19a313df2276c65fb9b2fd0dabc7098e88383b50cd963188ca93bbf4aa5715af",
+        "9be4663533c5e35cc5aba87508bc433df365b1156008ea95efc7cd6ae1472017"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-flow-offset-8503",
+      "token_cost": 132,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c83659c",
+      "delta": 0,
+      "index": 0,
+      "input": 147,
+      "label": "meas:w8201:probe:c83659c:dev-8201-series-round-8600",
+      "output": 8,
+      "request_digests": [
+        "6bde566674f316a242bcdfa67e40883fb76f72f2a71aea3f44e8c6dd21a01d97",
+        "26307bdde2959b36f563c89fbe046e964a3b2f551473b984b0689ff044e8a804"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-round-8600",
+      "token_cost": 155,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c83659c",
+      "delta": 0,
+      "index": 1,
+      "input": 135,
+      "label": "meas:w8201:probe:c83659c:dev-8201-series-round-8601",
+      "output": 8,
+      "request_digests": [
+        "9a7cd69bcc92f26d09464d49927790f63585181630f8df0cbb3632a8666aee02",
+        "20c7ed509bcda7a71f708b17e64953e4804e4cd22dcb3fc2dda3a53f23531f8b"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-round-8601",
+      "token_cost": 143,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c83659c",
+      "delta": 0,
+      "index": 2,
+      "input": 141,
+      "label": "meas:w8201:probe:c83659c:dev-8201-series-round-8602",
+      "output": 8,
+      "request_digests": [
+        "3838c247b5269a02e6931681eebe8721973351de1610e17f7acb36b9a39183ec",
+        "fda5cd6311b8ff499337385b97fb8ed5afd0830ff3fd03da1faaefed1d5babc3"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-round-8602",
+      "token_cost": 149,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c83659c",
+      "delta": 0,
+      "index": 3,
+      "input": 141,
+      "label": "meas:w8201:probe:c83659c:dev-8201-series-round-8603",
+      "output": 14,
+      "request_digests": [
+        "1dcb72383c0d7b108b5e78c58f5f1061adc03cbe75677bf490067585e51e8433",
+        "b49f75dbeb9e75a895e718b5e5d6eca2400cb5d761a059be58f5bb9608598b49"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-round-8603",
+      "token_cost": 155,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c185128",
+      "delta": 0,
+      "index": 0,
+      "input": 143,
+      "label": "meas:w8201:probe:c185128:dev-8201-series-offset-8700",
+      "output": 8,
+      "request_digests": [
+        "2623dd990b5be709ecc6f710416c9fdbd94cfaa2b2b3d2b2eb3d2be8390eee55",
+        "6b9e4c485c319c451fec2cc42ee482e58f64804327f335bbdb194dd4f8ca3736"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-offset-8700",
+      "token_cost": 151,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c185128",
+      "delta": 0,
+      "index": 1,
+      "input": 131,
+      "label": "meas:w8201:probe:c185128:dev-8201-series-offset-8701",
+      "output": 9,
+      "request_digests": [
+        "f378bb60aef88ee93bfecd45671914fa4fbc1a38aea2f11f0f900864cd3e24a0",
+        "ceabcc1aa212fb5c34dc58906c67a98be089866bc9d248d46c9ed02576f4533a"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-offset-8701",
+      "token_cost": 140,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c185128",
+      "delta": 0,
+      "index": 2,
+      "input": 137,
+      "label": "meas:w8201:probe:c185128:dev-8201-series-offset-8702",
+      "output": 8,
+      "request_digests": [
+        "af8c69d4ee5884561aa984579ff19016b330db63ccf98eee15a42c0200912832",
+        "afe58e372259c8af7ee8573fd5a079fb88ddafb3aa46a6aa308e3b1e23cb1779"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-offset-8702",
+      "token_cost": 145,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c185128",
+      "delta": 0,
+      "index": 3,
+      "input": 137,
+      "label": "meas:w8201:probe:c185128:dev-8201-series-offset-8703",
+      "output": 9,
+      "request_digests": [
+        "8e8f8db979bc44b21ff2b94e1090551d8950527a819af2d3bc2ccbe4bfbe2e03",
+        "2c4cd1c4611ef5519766d8fcaff45feb129c0d8faebc75bc1e526b2bd5a37ccb"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8201-series-offset-8703",
+      "token_cost": 146,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8201"
+    },
+    {
+      "candidate_id": "c7b25bd",
+      "delta": 1,
+      "index": 0,
+      "input": 129,
+      "label": "meas:w8202:probe:c7b25bd:dev-8202-series-round-9000",
+      "output": 8,
+      "request_digests": [
+        "09156abecc6cb58f35147de65d1469a07ea416daa008fc6ddf8acca30c6cd2fb",
+        "ba52276909adb1b52d5ed7654bb0487f48123cca50864452173327f533f3214d"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-round-9000",
+      "token_cost": 137,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c7b25bd",
+      "delta": 0,
+      "index": 1,
+      "input": 135,
+      "label": "meas:w8202:probe:c7b25bd:dev-8202-series-round-9001",
+      "output": 8,
+      "request_digests": [
+        "a7a5469ef60d63b5acd26254dd71471493770e9a38525f848608c4e1ba437e68",
+        "4c23ffc5d619b7c5e5f8c40c744d5abca161b00803b31ab0ec4889bdbf2df7c6"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-round-9001",
+      "token_cost": 143,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c7b25bd",
+      "delta": 1,
+      "index": 2,
+      "input": 129,
+      "label": "meas:w8202:probe:c7b25bd:dev-8202-series-round-9002",
+      "output": 8,
+      "request_digests": [
+        "ee47f7c84949fa45241cf7290c57c2d4793f0e7f8aef080ad96417c83eb4b6b0",
+        "fe84e5c2574a785dd9ef80bd1776e641232afc24401abcdc00566b0fe0af6397"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-round-9002",
+      "token_cost": 137,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c7b25bd",
+      "delta": 0,
+      "index": 3,
+      "input": 141,
+      "label": "meas:w8202:probe:c7b25bd:dev-8202-series-round-9003",
+      "output": 8,
+      "request_digests": [
+        "6455506965b7372513f5aa2282a2b0a5ce38c926da14af43c66e4e94bf19609d",
+        "0669ca1c6bfdf826d68f7ea47b34ce00f9f4479ece4d7dfa6f17d85836068aca"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-round-9003",
+      "token_cost": 149,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c796be2",
+      "delta": 0,
+      "index": 0,
+      "input": 128,
+      "label": "meas:w8202:probe:c796be2:dev-8202-flow-round-9100",
+      "output": 8,
+      "request_digests": [
+        "f36561e6864c7991f88173d0cb4129ea9d26d6ac164cb3d4e1c0d8daae876a5d",
+        "3115589857a056160bd10bee124be876e04bca708e024a500abff336d7a751ae"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-round-9100",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c796be2",
+      "delta": 0,
+      "index": 1,
+      "input": 128,
+      "label": "meas:w8202:probe:c796be2:dev-8202-flow-round-9101",
+      "output": 8,
+      "request_digests": [
+        "11cb151f6570a0dd7df6caa395bde1839b561b553db379197375646c74ce0ff8",
+        "7e0b6840ec064f791f14de91a01465ed9bb75677855dc77a277b22211864b2b8"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-round-9101",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c796be2",
+      "delta": 0,
+      "index": 2,
+      "input": 128,
+      "label": "meas:w8202:probe:c796be2:dev-8202-flow-round-9102",
+      "output": 8,
+      "request_digests": [
+        "9d8f8f7060a53c00977e8354e4ceda66f4db1bbd6fb2c43f6fa42a54bca16c7d",
+        "d06eddc5751b52821a7e1570a7be2160ec9cfd14364b4bf760754919475379d2"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-round-9102",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c796be2",
+      "delta": 0,
+      "index": 3,
+      "input": 128,
+      "label": "meas:w8202:probe:c796be2:dev-8202-flow-round-9103",
+      "output": 8,
+      "request_digests": [
+        "2285ad4b21813a0cc82b461c0a0bbfff269fbec6abb9621d3a4f61043cedd3f0",
+        "194d168596561f99570cb65cfddb64a193141af937b661ad0578557ea0461495"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-round-9103",
+      "token_cost": 136,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c08c46a",
+      "delta": 0,
+      "index": 0,
+      "input": 109,
+      "label": "meas:w8202:probe:c08c46a:dev-8202-units-offset-9200",
+      "output": 15,
+      "request_digests": [
+        "a17c94f3add78ac86841bd05555c5baccde909e9b4520f844be8c49ddfa6b353",
+        "a751d3c5b71e567c8d55f1b3e63101003279511286eff80f777c99ec2c1df723"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-offset-9200",
+      "token_cost": 124,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c08c46a",
+      "delta": 0,
+      "index": 1,
+      "input": 109,
+      "label": "meas:w8202:probe:c08c46a:dev-8202-units-offset-9201",
+      "output": 15,
+      "request_digests": [
+        "65c949d74f1e1b4e4a70cdd4c7c66dd12000255cd7e39e54665d9a708584b9aa",
+        "8ac36acf2c58932d8a9e8500463383fdf652d1bd2bfe9c8a1e72a310c3c0c1ac"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-offset-9201",
+      "token_cost": 124,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c08c46a",
+      "delta": 0,
+      "index": 2,
+      "input": 109,
+      "label": "meas:w8202:probe:c08c46a:dev-8202-units-offset-9202",
+      "output": 9,
+      "request_digests": [
+        "48246de3af14f09cb9892c97a9f6ece2afdb171027afce2263003efbf254de8b",
+        "ecaeaea887f03cbf6e3b13621c5d4543266a7922a08d6e88c774eee2888daee6"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-offset-9202",
+      "token_cost": 118,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c08c46a",
+      "delta": 0,
+      "index": 3,
+      "input": 109,
+      "label": "meas:w8202:probe:c08c46a:dev-8202-units-offset-9203",
+      "output": 9,
+      "request_digests": [
+        "b5ac67b2b3df094995f97c6c08e5030902768b504951260b08661895cb1d6195",
+        "d08025a9d1032dbcbd8af4ff9d54ff15745b45309d95e06b93d7af126910c4eb"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-offset-9203",
+      "token_cost": 118,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cf16c2c",
+      "delta": 0,
+      "index": 0,
+      "input": 113,
+      "label": "meas:w8202:probe:cf16c2c:dev-8202-units-round-9300",
+      "output": 9,
+      "request_digests": [
+        "14b73f17937f9c65eb4d61b32fdf2adbc77771fd60c8a036d73c7b5b960e0734",
+        "58ced21ec1a937a09a9f333da11cb004bb06ce76618b4da64eab2b940e47d0f4"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-round-9300",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cf16c2c",
+      "delta": 0,
+      "index": 1,
+      "input": 113,
+      "label": "meas:w8202:probe:cf16c2c:dev-8202-units-round-9301",
+      "output": 9,
+      "request_digests": [
+        "98b014193ecbd79424469f9e2294b3676aa0cca4432de474cede1f3a4634a584",
+        "bceaf334a28b2eb86ab6a2dc5cdd9b1e61ebbec3f53b722a13cd6f9822bb7074"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-round-9301",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cf16c2c",
+      "delta": 0,
+      "index": 2,
+      "input": 113,
+      "label": "meas:w8202:probe:cf16c2c:dev-8202-units-round-9302",
+      "output": 9,
+      "request_digests": [
+        "80e05a81723918f1dbe7a4b119a1612d4424fc0eb281b887db8699c9b35cbc99",
+        "3fecaade5aa3240befc6db2c4b7fd69326d629dc21ec9fee88774768755e02f8"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-round-9302",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cf16c2c",
+      "delta": 0,
+      "index": 3,
+      "input": 113,
+      "label": "meas:w8202:probe:cf16c2c:dev-8202-units-round-9303",
+      "output": 9,
+      "request_digests": [
+        "13310fed36fae1dd8c7639ec3bcbf8a56f5165e219bd6daf5c0dacbac0b414f2",
+        "a155af6e0924407b928f3649cb3e0393fc645cb6566c0c07a3190fe4e59d8b58"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-units-round-9303",
+      "token_cost": 122,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cde1698",
+      "delta": 0,
+      "index": 0,
+      "input": 124,
+      "label": "meas:w8202:probe:cde1698:dev-8202-flow-offset-9400",
+      "output": 14,
+      "request_digests": [
+        "2e904c63b958365aec481beee089ab15b14f317106f8f073211d127d087dd35c",
+        "45cffe14127dce45669af1d44f9b81e9757b2485db4b70c677f93072d5e7899d"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-offset-9400",
+      "token_cost": 138,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cde1698",
+      "delta": 0,
+      "index": 1,
+      "input": 124,
+      "label": "meas:w8202:probe:cde1698:dev-8202-flow-offset-9401",
+      "output": 8,
+      "request_digests": [
+        "59620eee7c8026e3a16d5e6858149e02b7cf0c136c54159c065edb3323dce442",
+        "158969e500771e496e08b0d4029d52e2ee7ad66e45e6f6de5e4ad47616ecf05e"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-offset-9401",
+      "token_cost": 132,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cde1698",
+      "delta": 1,
+      "index": 2,
+      "input": 124,
+      "label": "meas:w8202:probe:cde1698:dev-8202-flow-offset-9402",
+      "output": 8,
+      "request_digests": [
+        "d1a88bbb618d155d772a6f92c09b6443c4461ae7fbfa94af6c2667ed3bfa3135",
+        "cd466b37a36dcd4e6ab3db375ff3c3336c28429f392d01d92c000a9e448d828d"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-offset-9402",
+      "token_cost": 132,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "cde1698",
+      "delta": 0,
+      "index": 3,
+      "input": 124,
+      "label": "meas:w8202:probe:cde1698:dev-8202-flow-offset-9403",
+      "output": 8,
+      "request_digests": [
+        "935c2cf0a380ffb77c767d857d3f642ec3c305178e1c4e58b9e0f1c093ff0ed3",
+        "c6900703bf5c1d50d6cc61e854408dff28128cd8a6d3841e5e402c5f8f300cb0"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-flow-offset-9403",
+      "token_cost": 132,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "ca39064",
+      "delta": 0,
+      "index": 0,
+      "input": 125,
+      "label": "meas:w8202:probe:ca39064:dev-8202-series-offset-9500",
+      "output": 9,
+      "request_digests": [
+        "379d0b170fd5c7f6d4ad3ec359295498b204e24b57f64256fed9f6dc44adb747",
+        "bfe7a807017e8e7fc157bf6558afc4c2a1e749426c3a2f70b733e2f871e3f2c3"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-offset-9500",
+      "token_cost": 134,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "ca39064",
+      "delta": 0,
+      "index": 1,
+      "input": 131,
+      "label": "meas:w8202:probe:ca39064:dev-8202-series-offset-9501",
+      "output": 8,
+      "request_digests": [
+        "572c3a8046a3da71db58df2d0cbb68f9d0a677c1fad004d7e446e53779236561",
+        "ee69f600b7f964106a07c770acbee6e2fe9b20f72dbddb13587f06534fa75257"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-offset-9501",
+      "token_cost": 139,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "ca39064",
+      "delta": 0,
+      "index": 2,
+      "input": 125,
+      "label": "meas:w8202:probe:ca39064:dev-8202-series-offset-9502",
+      "output": 9,
+      "request_digests": [
+        "e406b80dd3f0ee92412e029fd4b32769d879e0d90626580a8d48327f1ddaf4c3",
+        "dabaaa6743dbed3ae73b0e269f51d21a07f927c3c80a944c6d0ad5f41d1b898a"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-offset-9502",
+      "token_cost": 134,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "ca39064",
+      "delta": 0,
+      "index": 3,
+      "input": 137,
+      "label": "meas:w8202:probe:ca39064:dev-8202-series-offset-9503",
+      "output": 8,
+      "request_digests": [
+        "981bffad7a20c1adecc7278abf91ef9ebe6e4a6344d5705e8984df3f79b433d6",
+        "06709c7aa80403099b40e076f67a5703eec9accfdcecb7dfc99260f40e0bda47"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-series-offset-9503",
+      "token_cost": 145,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1a39ab",
+      "delta": 0,
+      "index": 0,
+      "input": 132,
+      "label": "meas:w8202:probe:c1a39ab:dev-8202-parallel-offset-9600",
+      "output": 9,
+      "request_digests": [
+        "3927de97fab08a213b11ab227b243b20e96c2c6052947e0ec9dd198f7adbffa2",
+        "9ee75f9eb10221b91f83a9f4b79b8ac0396b5d2f81e6e8278f32a55b427ed316"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-offset-9600",
+      "token_cost": 141,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1a39ab",
+      "delta": 0,
+      "index": 1,
+      "input": 132,
+      "label": "meas:w8202:probe:c1a39ab:dev-8202-parallel-offset-9601",
+      "output": 8,
+      "request_digests": [
+        "25da1088a6440bdf46db3d44c091156dae3254428c4570da3fb1660babda11b2",
+        "d8da0f5f8c0f3b190c35293a11e23cc8e6b0020e4b3c9078dc6c4534a3b4fb32"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-offset-9601",
+      "token_cost": 140,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1a39ab",
+      "delta": 0,
+      "index": 2,
+      "input": 150,
+      "label": "meas:w8202:probe:c1a39ab:dev-8202-parallel-offset-9602",
+      "output": 8,
+      "request_digests": [
+        "1bbe5e7679ca96bbe8c0467dd8e09d07bb1ae3a7fafb08eef2b33b389ff405c5",
+        "3fb72e715f1a84b9aac595102e1f18238c0676e75cd801c9ccf58e8afdd98aea"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-offset-9602",
+      "token_cost": 158,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1a39ab",
+      "delta": 0,
+      "index": 3,
+      "input": 132,
+      "label": "meas:w8202:probe:c1a39ab:dev-8202-parallel-offset-9603",
+      "output": 8,
+      "request_digests": [
+        "deb6124aff5d386d7c25ae4483e0e29fa4be1d0035d53cc2996d5dbe026b6c7a",
+        "41fd4987297afbf3851c6cf009e32bdbe19fa8896694754f995037062e08e1f1"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-offset-9603",
+      "token_cost": 140,
+      "with_score": 0,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1ebf6e",
+      "delta": 1,
+      "index": 0,
+      "input": 136,
+      "label": "meas:w8202:probe:c1ebf6e:dev-8202-parallel-round-9700",
+      "output": 8,
+      "request_digests": [
+        "0da25e65ff6536c08b979aa5daf244f74dbca63b216c1a6a894fbca866d3d5eb",
+        "6a664edb0aada742340d35513000dab8c21065d6e51592339a314596bb83c045"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-round-9700",
+      "token_cost": 144,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1ebf6e",
+      "delta": 1,
+      "index": 1,
+      "input": 136,
+      "label": "meas:w8202:probe:c1ebf6e:dev-8202-parallel-round-9701",
+      "output": 8,
+      "request_digests": [
+        "acc09b72cc02865f6b3bdf8265d7c8accf1e887b49a93f0d10b0ece2db0da51d",
+        "a1be367947891783cb1b2e5d3a8cf64b59ff68d2949efe30be969ca2c495f34f"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-round-9701",
+      "token_cost": 144,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1ebf6e",
+      "delta": 1,
+      "index": 2,
+      "input": 154,
+      "label": "meas:w8202:probe:c1ebf6e:dev-8202-parallel-round-9702",
+      "output": 8,
+      "request_digests": [
+        "22f096715305c925b0e6f7355745407e82e0c7bbdb654b5bc7525a20b2ccdcc5",
+        "9a53d2745da023fb3b7c84175abc7b9ec0c64f4a41b0ee80f928777403254888"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-round-9702",
+      "token_cost": 162,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    },
+    {
+      "candidate_id": "c1ebf6e",
+      "delta": 1,
+      "index": 3,
+      "input": 136,
+      "label": "meas:w8202:probe:c1ebf6e:dev-8202-parallel-round-9703",
+      "output": 8,
+      "request_digests": [
+        "cd3e6edaf4690643e0ac253b3589f7e2e015c8c2914fbac117b5f986632d36bf",
+        "61d0d3ab47d1b347c4fed97715bb58f0e97df00d3456dc55ddc8a94b938df62f"
+      ],
+      "role": "probe",
+      "side": "pair",
+      "status": "ok",
+      "task": "dev-8202-parallel-round-9703",
+      "token_cost": 144,
+      "with_score": 1,
+      "without_score": 0,
+      "world": "w8202"
+    }
+  ],
+  "run_id": "meas-dev02"
+}

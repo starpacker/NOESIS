@@ -42,26 +42,36 @@ def cmd_audit(args):
     return 0 if out['r0']['status'] == 'PASS' else 1
 
 
+def _module(study):
+    if study == 'measurement':
+        from experiments.phase05r import measurement
+        return measurement
+    if study == 'composition':
+        from experiments.phase05r import studies
+        return studies
+    if study == 'drift':
+        from experiments.phase05r import drift
+        return drift
+    raise ValueError('unknown study: ' + str(study))
+
+
 def cmd_plan(args):
-    from experiments.phase05r import studies
-    return studies.plan(args.run_id, seed=args.seed,
-                        study=args.study)
+    return _module(args.study).plan(args.run_id, seed=args.seed,
+                                    study=args.study)
 
 
 def cmd_collect(args):
-    from experiments.phase05r import studies
-    return studies.collect(args.run_id, mode=args.mode,
-                           resume=args.resume, study=_study(args))
+    return _module(_study(args)).collect(args.run_id, mode=args.mode,
+                                         resume=args.resume,
+                                         study=_study(args))
 
 
 def cmd_verify(args):
-    from experiments.phase05r import studies
-    return studies.verify(args.run_id, study=_study(args))
+    return _module(_study(args)).verify(args.run_id, study=_study(args))
 
 
 def cmd_report(args):
-    from experiments.phase05r import studies
-    return studies.report(args.run_id, study=_study(args))
+    return _module(_study(args)).report(args.run_id, study=_study(args))
 
 
 def build_parser():

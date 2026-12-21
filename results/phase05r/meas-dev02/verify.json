@@ -1,0 +1,13 @@
+{
+  "deployment_rows": 224,
+  "errors": [],
+  "full_jobs": 224,
+  "probe_rows": 64,
+  "protocol_hash": "bc467080c37a81de20446d8418a1ac96270d5c3cef805cf364cd44389d24f89f",
+  "protocol_locked_at": "2026-12-21T10:38:49Z",
+  "reference_rule": "8 reference pairs/candidate; mean bootstrap interval (cross zero=undetermined) primary, old net-sum sign rule reported separately; reference labels evaluator-only",
+  "run_id": "meas-dev02",
+  "status": "PASS",
+  "study": "measurement",
+  "table_jobs": 384
+}

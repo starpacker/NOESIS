@@ -1,0 +1,232 @@
+{
+  "abstain_band": [
+    0.25,
+    0.75
+  ],
+  "background_library": "Follow the stated conventions and report one integer.",
+  "budgets": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "change_probability": 0.5,
+  "cost_rule": "actual precollected response-table build cost reported separately from counterfactual per-policy billing; no online savings claimed from table replay",
+  "created": "2026-12-21T10:38:49Z",
+  "legacy_control": "renamed fixed_prior_early_stop from old B2 decision_value",
+  "max_probes_per_candidate": 4,
+  "model": {
+    "max_output": 512,
+    "model": "GPT-5.4",
+    "served": "GPT-5.4"
+  },
+  "planned_core_calls": 608,
+  "planned_full_eval_calls": 192,
+  "planned_reference_eval_calls": 32,
+  "planned_table_calls": 384,
+  "policy_seed": 9901,
+  "predicted_paired_tokens": 1200.0,
+  "reference_rule": "8 reference pairs/candidate; mean bootstrap interval (cross zero=undetermined) primary, old net-sum sign rule reported separately; reference labels evaluator-only",
+  "run_id": "meas-dev02",
+  "schema": "noesis.phase05r.measurement.protocol.v1",
+  "strategies": [
+    "prior_only",
+    "uniform",
+    "random",
+    "uncertainty",
+    "fixed_prior_early_stop",
+    "two_step_voi"
+  ],
+  "study": "measurement",
+  "tie_rule": "ascending independent tie_key, id final fallback",
+  "worlds": [
+    {
+      "background_library": "Follow the stated conventions and report one integer.",
+      "candidates": [
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c42ac93",
+          "tie_key": 0.9789460136794027
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 2,
+            "zero": 1
+          },
+          "id": "cf05ee3",
+          "tie_key": 0.49755917593092036
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c8e86db",
+          "tie_key": 0.3053221621376273
+        },
+        {
+          "history": {
+            "neg": 1,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "cb3e4e7",
+          "tie_key": 0.8472110466587285
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 2,
+            "zero": 1
+          },
+          "id": "c13ff5b",
+          "tie_key": 0.5761231019265713
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c08377d",
+          "tie_key": 0.848056747478135
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c83659c",
+          "tie_key": 0.712005813621471
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c185128",
+          "tie_key": 0.7729637752610309
+        }
+      ],
+      "cards": {
+        "c08377d": "Rule: K drop x2 / K/W resistance +3 then add 7. Report the integer.",
+        "c13ff5b": "Rule: equal-branch resistance x3 / branches +4 then add 7. Report the integer.",
+        "c185128": "Rule: sum resistances, x3, +1 then add 7. Report the integer.",
+        "c42ac93": "Rule: K drop x2 / K/W resistance +3 then round down to multiple of 6. Report the integer.",
+        "c83659c": "Rule: sum resistances, x3, +1 then round down to multiple of 6. Report the integer.",
+        "c8e86db": "Rule: equal-branch resistance x3 / branches +4 then round down to multiple of 6. Report the integer.",
+        "cb3e4e7": "Rule: resistance x5 +1 then add 7. Report the integer.",
+        "cf05ee3": "Rule: resistance x5 +1 then round down to multiple of 6. Report the integer."
+      },
+      "change_probability": 0.5,
+      "planned_full_eval_calls": 96,
+      "planned_reference_eval_calls": 16,
+      "planned_table_calls": 192,
+      "world_id": "w8201",
+      "world_seed": 8201
+    },
+    {
+      "background_library": "Follow the stated conventions and report one integer.",
+      "candidates": [
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c7b25bd",
+          "tie_key": 0.2414625158948941
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 2,
+            "zero": 1
+          },
+          "id": "c796be2",
+          "tie_key": 0.052938892292361595
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c08c46a",
+          "tie_key": 0.2869967260525085
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 2,
+            "zero": 1
+          },
+          "id": "cf16c2c",
+          "tie_key": 0.8704291288265653
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "cde1698",
+          "tie_key": 0.2508007502699864
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "ca39064",
+          "tie_key": 0.477709211239547
+        },
+        {
+          "history": {
+            "neg": 1,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c1a39ab",
+          "tie_key": 0.600700112915422
+        },
+        {
+          "history": {
+            "neg": 0,
+            "pos": 0,
+            "zero": 0
+          },
+          "id": "c1ebf6e",
+          "tie_key": 0.15699207669718007
+        }
+      ],
+      "cards": {
+        "c08c46a": "Rule: resistance x3 +4 then add 9. Report the integer.",
+        "c1a39ab": "Rule: equal-branch resistance x2 / branches +4 then add 9. Report the integer.",
+        "c1ebf6e": "Rule: equal-branch resistance x2 / branches +4 then round down to multiple of 5. Report the integer.",
+        "c796be2": "Rule: K drop x5 / K/W resistance +3 then round down to multiple of 5. Report the integer.",
+        "c7b25bd": "Rule: sum resistances, x2, +3 then round down to multiple of 5. Report the integer.",
+        "ca39064": "Rule: sum resistances, x2, +3 then add 9. Report the integer.",
+        "cde1698": "Rule: K drop x5 / K/W resistance +3 then add 9. Report the integer.",
+        "cf16c2c": "Rule: resistance x3 +4 then round down to multiple of 5. Report the integer."
+      },
+      "change_probability": 0.5,
+      "planned_full_eval_calls": 96,
+      "planned_reference_eval_calls": 16,
+      "planned_table_calls": 192,
+      "world_id": "w8202",
+      "world_seed": 8202
+    }
+  ],
+  "zero_value_policy": "explore"
+}

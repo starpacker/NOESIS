@@ -1,0 +1,17 @@
+{
+  "max_retries_per_failure": 1,
+  "resolved": 7,
+  "resolved_labels": [
+    "meas:w8201:reference:c83659c:dev-8201-series-round-8611:with",
+    "meas:w8201:probe:c185128:dev-8201-series-offset-8700:with",
+    "meas:w8202:reference:c796be2:dev-8202-flow-round-9104:without",
+    "meas:w8202:reference:ca39064:dev-8202-series-offset-9507:with",
+    "meas:w8202:reference:ca39064:dev-8202-series-offset-9511:without",
+    "meas:w8202:reference:ca39064:dev-8202-series-offset-9511:with",
+    "meas:w8202:probe:c1a39ab:dev-8202-parallel-offset-9603:with"
+  ],
+  "retried": 7,
+  "run_id": "meas-dev01",
+  "unresolved": 0,
+  "unresolved_labels": []
+}

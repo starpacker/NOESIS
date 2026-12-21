@@ -1,0 +1,2018 @@
+[
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-flow-round-8000",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 5 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-flow-round-8001",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 4 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-flow-round-8002",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-flow-round-8003",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8004",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8005",
+    "text": "Convention-D thermal network. Temperature drop is 5 kelvin and resistance is 5 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8006",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 4 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8007",
+    "text": "Convention-D thermal network. Temperature drop is 2 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8008",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8009",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 5 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8010",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-flow-round-8011",
+    "text": "Convention-D thermal network. Temperature drop is 15 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-units-round-8100",
+    "text": "Convention-C thermal network. Convert resistance 17 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-units-round-8101",
+    "text": "Convention-C thermal network. Convert resistance 15 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-units-round-8102",
+    "text": "Convention-C thermal network. Convert resistance 13 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-units-round-8103",
+    "text": "Convention-C thermal network. Convert resistance 20 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8104",
+    "text": "Convention-C thermal network. Convert resistance 9 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8105",
+    "text": "Convention-C thermal network. Convert resistance 14 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8106",
+    "text": "Convention-C thermal network. Convert resistance 7 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8107",
+    "text": "Convention-C thermal network. Convert resistance 4 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8108",
+    "text": "Convention-C thermal network. Convert resistance 3 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8109",
+    "text": "Convention-C thermal network. Convert resistance 16 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8110",
+    "text": "Convention-C thermal network. Convert resistance 6 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-units-round-8111",
+    "text": "Convention-C thermal network. Convert resistance 19 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-parallel-round-8200",
+    "text": "Convention-B thermal network. Equal branches with resistances [75, 75, 75, 75, 75] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-parallel-round-8201",
+    "text": "Convention-B thermal network. Equal branches with resistances [80, 80, 80, 80] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-parallel-round-8202",
+    "text": "Convention-B thermal network. Equal branches with resistances [42, 42, 42] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-parallel-round-8203",
+    "text": "Convention-B thermal network. Equal branches with resistances [39, 39, 39] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8204",
+    "text": "Convention-B thermal network. Equal branches with resistances [51, 51, 51] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8205",
+    "text": "Convention-B thermal network. Equal branches with resistances [16, 16, 16, 16] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8206",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12, 12, 12] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8207",
+    "text": "Convention-B thermal network. Equal branches with resistances [64, 64, 64, 64] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8208",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8209",
+    "text": "Convention-B thermal network. Equal branches with resistances [76, 76, 76, 76] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8210",
+    "text": "Convention-B thermal network. Equal branches with resistances [30, 30, 30] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-parallel-round-8211",
+    "text": "Convention-B thermal network. Equal branches with resistances [44, 44, 44, 44] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-units-offset-8300",
+    "text": "Convention-C thermal network. Convert resistance 17 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-units-offset-8301",
+    "text": "Convention-C thermal network. Convert resistance 15 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-units-offset-8302",
+    "text": "Convention-C thermal network. Convert resistance 13 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-units-offset-8303",
+    "text": "Convention-C thermal network. Convert resistance 20 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8304",
+    "text": "Convention-C thermal network. Convert resistance 9 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8305",
+    "text": "Convention-C thermal network. Convert resistance 14 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8306",
+    "text": "Convention-C thermal network. Convert resistance 7 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8307",
+    "text": "Convention-C thermal network. Convert resistance 4 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8308",
+    "text": "Convention-C thermal network. Convert resistance 3 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8309",
+    "text": "Convention-C thermal network. Convert resistance 16 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8310",
+    "text": "Convention-C thermal network. Convert resistance 6 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-units-offset-8311",
+    "text": "Convention-C thermal network. Convert resistance 19 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-parallel-offset-8400",
+    "text": "Convention-B thermal network. Equal branches with resistances [75, 75, 75, 75, 75] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-parallel-offset-8401",
+    "text": "Convention-B thermal network. Equal branches with resistances [80, 80, 80, 80] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-parallel-offset-8402",
+    "text": "Convention-B thermal network. Equal branches with resistances [42, 42, 42] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-parallel-offset-8403",
+    "text": "Convention-B thermal network. Equal branches with resistances [39, 39, 39] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8404",
+    "text": "Convention-B thermal network. Equal branches with resistances [51, 51, 51] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8405",
+    "text": "Convention-B thermal network. Equal branches with resistances [16, 16, 16, 16] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8406",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12, 12, 12] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8407",
+    "text": "Convention-B thermal network. Equal branches with resistances [64, 64, 64, 64] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8408",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8409",
+    "text": "Convention-B thermal network. Equal branches with resistances [76, 76, 76, 76] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8410",
+    "text": "Convention-B thermal network. Equal branches with resistances [30, 30, 30] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-parallel-offset-8411",
+    "text": "Convention-B thermal network. Equal branches with resistances [44, 44, 44, 44] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-flow-offset-8500",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 5 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-flow-offset-8501",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 4 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-flow-offset-8502",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-flow-offset-8503",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8504",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8505",
+    "text": "Convention-D thermal network. Temperature drop is 5 kelvin and resistance is 5 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8506",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 4 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8507",
+    "text": "Convention-D thermal network. Temperature drop is 2 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8508",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8509",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 5 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8510",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-flow-offset-8511",
+    "text": "Convention-D thermal network. Temperature drop is 15 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-series-round-8600",
+    "text": "Convention-A thermal network. Resistances [15, 13, 20, 9, 14] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-series-round-8601",
+    "text": "Convention-A thermal network. Resistances [13, 9, 17] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-series-round-8602",
+    "text": "Convention-A thermal network. Resistances [4, 20, 14, 3] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8201-series-round-8603",
+    "text": "Convention-A thermal network. Resistances [16, 3, 6, 19] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8604",
+    "text": "Convention-A thermal network. Resistances [19, 7, 10, 14] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8605",
+    "text": "Convention-A thermal network. Resistances [18, 12, 13, 18] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8606",
+    "text": "Convention-A thermal network. Resistances [10, 7, 17] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8607",
+    "text": "Convention-A thermal network. Resistances [17, 4, 11, 4] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8608",
+    "text": "Convention-A thermal network. Resistances [6, 14] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8609",
+    "text": "Convention-A thermal network. Resistances [14, 7, 12] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8610",
+    "text": "Convention-A thermal network. Resistances [14, 3] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8201-series-round-8611",
+    "text": "Convention-A thermal network. Resistances [6, 19, 4] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-series-offset-8700",
+    "text": "Convention-A thermal network. Resistances [15, 13, 20, 9, 14] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-series-offset-8701",
+    "text": "Convention-A thermal network. Resistances [13, 9, 17] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-series-offset-8702",
+    "text": "Convention-A thermal network. Resistances [4, 20, 14, 3] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8201-series-offset-8703",
+    "text": "Convention-A thermal network. Resistances [16, 3, 6, 19] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8704",
+    "text": "Convention-A thermal network. Resistances [19, 7, 10, 14] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8705",
+    "text": "Convention-A thermal network. Resistances [18, 12, 13, 18] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8706",
+    "text": "Convention-A thermal network. Resistances [10, 7, 17] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8707",
+    "text": "Convention-A thermal network. Resistances [17, 4, 11, 4] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8708",
+    "text": "Convention-A thermal network. Resistances [6, 14] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8709",
+    "text": "Convention-A thermal network. Resistances [14, 7, 12] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8710",
+    "text": "Convention-A thermal network. Resistances [14, 3] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8201-series-offset-8711",
+    "text": "Convention-A thermal network. Resistances [6, 19, 4] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-flow-round-8012",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c42ac93",
+    "family": "flow",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-flow-round-8013",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-units-round-8112",
+    "text": "Convention-C thermal network. Convert resistance 10 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cf05ee3",
+    "family": "units",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-units-round-8113",
+    "text": "Convention-C thermal network. Convert resistance 11 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-parallel-round-8212",
+    "text": "Convention-B thermal network. Equal branches with resistances [60, 60, 60, 60, 60] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c8e86db",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-parallel-round-8213",
+    "text": "Convention-B thermal network. Equal branches with resistances [72, 72, 72, 72] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-units-offset-8312",
+    "text": "Convention-C thermal network. Convert resistance 10 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "cb3e4e7",
+    "family": "units",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-units-offset-8313",
+    "text": "Convention-C thermal network. Convert resistance 11 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-parallel-offset-8412",
+    "text": "Convention-B thermal network. Equal branches with resistances [60, 60, 60, 60, 60] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c13ff5b",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-parallel-offset-8413",
+    "text": "Convention-B thermal network. Equal branches with resistances [72, 72, 72, 72] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-flow-offset-8512",
+    "text": "Convention-D thermal network. Temperature drop is 12 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c08377d",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-flow-offset-8513",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-series-round-8612",
+    "text": "Convention-A thermal network. Resistances [6, 9] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c83659c",
+    "family": "series",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8201-series-round-8613",
+    "text": "Convention-A thermal network. Resistances [3, 13] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-series-offset-8712",
+    "text": "Convention-A thermal network. Resistances [6, 9] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c185128",
+    "family": "series",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8201-series-offset-8713",
+    "text": "Convention-A thermal network. Resistances [3, 13] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8201"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-series-round-9000",
+    "text": "Convention-A thermal network. Resistances [6, 4] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-series-round-9001",
+    "text": "Convention-A thermal network. Resistances [19, 16, 8] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-series-round-9002",
+    "text": "Convention-A thermal network. Resistances [14, 5] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-series-round-9003",
+    "text": "Convention-A thermal network. Resistances [7, 17, 8, 15] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9004",
+    "text": "Convention-A thermal network. Resistances [18, 8, 10] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9005",
+    "text": "Convention-A thermal network. Resistances [12, 12] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9006",
+    "text": "Convention-A thermal network. Resistances [13, 20, 3, 7] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9007",
+    "text": "Convention-A thermal network. Resistances [9, 15, 17] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9008",
+    "text": "Convention-A thermal network. Resistances [18, 4, 8] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9009",
+    "text": "Convention-A thermal network. Resistances [12, 17] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9010",
+    "text": "Convention-A thermal network. Resistances [6, 18] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-series-round-9011",
+    "text": "Convention-A thermal network. Resistances [18, 6, 9, 9] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-flow-round-9100",
+    "text": "Convention-D thermal network. Temperature drop is 3 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-flow-round-9101",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-flow-round-9102",
+    "text": "Convention-D thermal network. Temperature drop is 15 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-flow-round-9103",
+    "text": "Convention-D thermal network. Temperature drop is 4 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9104",
+    "text": "Convention-D thermal network. Temperature drop is 11 kelvin and resistance is 5 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9105",
+    "text": "Convention-D thermal network. Temperature drop is 4 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9106",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 2 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9107",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9108",
+    "text": "Convention-D thermal network. Temperature drop is 9 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9109",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 5 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9110",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-flow-round-9111",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 3 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-units-offset-9200",
+    "text": "Convention-C thermal network. Convert resistance 6 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-units-offset-9201",
+    "text": "Convention-C thermal network. Convert resistance 4 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-units-offset-9202",
+    "text": "Convention-C thermal network. Convert resistance 7 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-units-offset-9203",
+    "text": "Convention-C thermal network. Convert resistance 19 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9204",
+    "text": "Convention-C thermal network. Convert resistance 16 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9205",
+    "text": "Convention-C thermal network. Convert resistance 8 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9206",
+    "text": "Convention-C thermal network. Convert resistance 14 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9207",
+    "text": "Convention-C thermal network. Convert resistance 5 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9208",
+    "text": "Convention-C thermal network. Convert resistance 13 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9209",
+    "text": "Convention-C thermal network. Convert resistance 17 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9210",
+    "text": "Convention-C thermal network. Convert resistance 15 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-units-offset-9211",
+    "text": "Convention-C thermal network. Convert resistance 10 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-units-round-9300",
+    "text": "Convention-C thermal network. Convert resistance 6 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-units-round-9301",
+    "text": "Convention-C thermal network. Convert resistance 4 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-units-round-9302",
+    "text": "Convention-C thermal network. Convert resistance 7 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-units-round-9303",
+    "text": "Convention-C thermal network. Convert resistance 19 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9304",
+    "text": "Convention-C thermal network. Convert resistance 16 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9305",
+    "text": "Convention-C thermal network. Convert resistance 8 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9306",
+    "text": "Convention-C thermal network. Convert resistance 14 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9307",
+    "text": "Convention-C thermal network. Convert resistance 5 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9308",
+    "text": "Convention-C thermal network. Convert resistance 13 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9309",
+    "text": "Convention-C thermal network. Convert resistance 17 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9310",
+    "text": "Convention-C thermal network. Convert resistance 15 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-units-round-9311",
+    "text": "Convention-C thermal network. Convert resistance 10 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-flow-offset-9400",
+    "text": "Convention-D thermal network. Temperature drop is 3 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-flow-offset-9401",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-flow-offset-9402",
+    "text": "Convention-D thermal network. Temperature drop is 15 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-flow-offset-9403",
+    "text": "Convention-D thermal network. Temperature drop is 4 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9404",
+    "text": "Convention-D thermal network. Temperature drop is 11 kelvin and resistance is 5 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9405",
+    "text": "Convention-D thermal network. Temperature drop is 4 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9406",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 2 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9407",
+    "text": "Convention-D thermal network. Temperature drop is 7 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9408",
+    "text": "Convention-D thermal network. Temperature drop is 9 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9409",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 5 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9410",
+    "text": "Convention-D thermal network. Temperature drop is 13 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-flow-offset-9411",
+    "text": "Convention-D thermal network. Temperature drop is 14 kelvin and resistance is 3 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-series-offset-9500",
+    "text": "Convention-A thermal network. Resistances [6, 4] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-series-offset-9501",
+    "text": "Convention-A thermal network. Resistances [19, 16, 8] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-series-offset-9502",
+    "text": "Convention-A thermal network. Resistances [14, 5] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-series-offset-9503",
+    "text": "Convention-A thermal network. Resistances [7, 17, 8, 15] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9504",
+    "text": "Convention-A thermal network. Resistances [18, 8, 10] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9505",
+    "text": "Convention-A thermal network. Resistances [12, 12] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9506",
+    "text": "Convention-A thermal network. Resistances [13, 20, 3, 7] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9507",
+    "text": "Convention-A thermal network. Resistances [9, 15, 17] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9508",
+    "text": "Convention-A thermal network. Resistances [18, 4, 8] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9509",
+    "text": "Convention-A thermal network. Resistances [12, 17] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9510",
+    "text": "Convention-A thermal network. Resistances [6, 18] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-series-offset-9511",
+    "text": "Convention-A thermal network. Resistances [18, 6, 9, 9] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-parallel-offset-9600",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-parallel-offset-9601",
+    "text": "Convention-B thermal network. Equal branches with resistances [14, 14] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-parallel-offset-9602",
+    "text": "Convention-B thermal network. Equal branches with resistances [40, 40, 40, 40, 40] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "probe",
+    "task": "dev-8202-parallel-offset-9603",
+    "text": "Convention-B thermal network. Equal branches with resistances [28, 28] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9604",
+    "text": "Convention-B thermal network. Equal branches with resistances [26, 26] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9605",
+    "text": "Convention-B thermal network. Equal branches with resistances [51, 51, 51] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9606",
+    "text": "Convention-B thermal network. Equal branches with resistances [45, 45, 45] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9607",
+    "text": "Convention-B thermal network. Equal branches with resistances [54, 54, 54] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9608",
+    "text": "Convention-B thermal network. Equal branches with resistances [30, 30, 30] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9609",
+    "text": "Convention-B thermal network. Equal branches with resistances [24, 24] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9610",
+    "text": "Convention-B thermal network. Equal branches with resistances [76, 76, 76, 76] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "reference",
+    "task": "dev-8202-parallel-offset-9611",
+    "text": "Convention-B thermal network. Equal branches with resistances [52, 52, 52, 52] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-parallel-round-9700",
+    "text": "Convention-B thermal network. Equal branches with resistances [12, 12] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-parallel-round-9701",
+    "text": "Convention-B thermal network. Equal branches with resistances [14, 14] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-parallel-round-9702",
+    "text": "Convention-B thermal network. Equal branches with resistances [40, 40, 40, 40, 40] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "probe",
+    "task": "dev-8202-parallel-round-9703",
+    "text": "Convention-B thermal network. Equal branches with resistances [28, 28] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9704",
+    "text": "Convention-B thermal network. Equal branches with resistances [26, 26] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9705",
+    "text": "Convention-B thermal network. Equal branches with resistances [51, 51, 51] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9706",
+    "text": "Convention-B thermal network. Equal branches with resistances [45, 45, 45] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9707",
+    "text": "Convention-B thermal network. Equal branches with resistances [54, 54, 54] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9708",
+    "text": "Convention-B thermal network. Equal branches with resistances [30, 30, 30] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9709",
+    "text": "Convention-B thermal network. Equal branches with resistances [24, 24] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9710",
+    "text": "Convention-B thermal network. Equal branches with resistances [76, 76, 76, 76] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "reference",
+    "task": "dev-8202-parallel-round-9711",
+    "text": "Convention-B thermal network. Equal branches with resistances [52, 52, 52, 52] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-series-round-9012",
+    "text": "Convention-A thermal network. Resistances [19, 17, 9] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c7b25bd",
+    "family": "series",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-series-round-9013",
+    "text": "Convention-A thermal network. Resistances [13, 5] are in series in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-flow-round-9112",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 6 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c796be2",
+    "family": "flow",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-flow-round-9113",
+    "text": "Convention-D thermal network. Temperature drop is 2 kelvin and resistance is 4 kelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-units-offset-9212",
+    "text": "Convention-C thermal network. Convert resistance 18 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c08c46a",
+    "family": "units",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-units-offset-9213",
+    "text": "Convention-C thermal network. Convert resistance 3 to millikelvin per watt units. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-units-round-9312",
+    "text": "Convention-C thermal network. Convert resistance 18 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cf16c2c",
+    "family": "units",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-units-round-9313",
+    "text": "Convention-C thermal network. Convert resistance 3 to millikelvin per watt units. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-flow-offset-9412",
+    "text": "Convention-D thermal network. Temperature drop is 10 kelvin and resistance is 6 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "cde1698",
+    "family": "flow",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-flow-offset-9413",
+    "text": "Convention-D thermal network. Temperature drop is 2 kelvin and resistance is 4 kelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-series-offset-9512",
+    "text": "Convention-A thermal network. Resistances [19, 17, 9] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "ca39064",
+    "family": "series",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-series-offset-9513",
+    "text": "Convention-A thermal network. Resistances [13, 5] are in series in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-parallel-offset-9612",
+    "text": "Convention-B thermal network. Equal branches with resistances [27, 27, 27] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1a39ab",
+    "family": "parallel",
+    "modifier": "offset",
+    "role": "full",
+    "task": "dev-8202-parallel-offset-9613",
+    "text": "Convention-B thermal network. Equal branches with resistances [85, 85, 85, 85, 85] are in parallel in millikelvin per watt. Apply the offset convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-parallel-round-9712",
+    "text": "Convention-B thermal network. Equal branches with resistances [27, 27, 27] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  },
+  {
+    "candidate_id": "c1ebf6e",
+    "family": "parallel",
+    "modifier": "round",
+    "role": "full",
+    "task": "dev-8202-parallel-round-9713",
+    "text": "Convention-B thermal network. Equal branches with resistances [85, 85, 85, 85, 85] are in parallel in millikelvin per watt. Apply the rounding convention. Compute the final integer. Return only one integer.",
+    "world": "w8202"
+  }
+]

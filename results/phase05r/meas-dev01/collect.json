@@ -1,0 +1,1266 @@
+{
+  "costs": {
+    "actual_full_eval": {
+      "action_rows": 224,
+      "failed": 0,
+      "input": 13360,
+      "output": 583,
+      "provider_calls": 128,
+      "tokens": 13943
+    },
+    "actual_scheduler": {
+      "action_evals": 601,
+      "cached_known": 0,
+      "failed": 7,
+      "input": 35712,
+      "live_calls_this_process": 480,
+      "model": "GPT-5.4",
+      "output": 2072,
+      "provider_calls": 473,
+      "reasoning_known": 473,
+      "requests": 473,
+      "retries_this_process": 0,
+      "shared_evals": 128,
+      "tokens": 37784,
+      "usd": null,
+      "wallMs": 428643
+    },
+    "actual_table_build": {
+      "action_rows": 384,
+      "failed": 7,
+      "input": 22454,
+      "output": 1499,
+      "provider_calls": 347,
+      "tokens": 23953
+    },
+    "counterfactual_billing": {
+      "fixed_prior_early_stop": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 10,
+            "w8202": 10
+          },
+          "probe_tokens": {
+            "w8201": 1327,
+            "w8202": 1312
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 10,
+            "w8202": 10
+          },
+          "probe_tokens": {
+            "w8201": 1327,
+            "w8202": 1312
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 488,
+            "w8202": 544
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 8,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 1091,
+            "w8202": 1032
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      },
+      "prior_only": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      },
+      "random": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 2090
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 25
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 3369
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 555
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 1073
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      },
+      "two_step_voi": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 2132
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 20
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 2707
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 537
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 1060
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      },
+      "uncertainty": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 2206
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 24
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 3283
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 537
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 2,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 317,
+            "w8202": 1098
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      },
+      "uniform": {
+        "0": {
+          "probe_pairs": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "probe_tokens": {
+            "w8201": 0,
+            "w8202": 0
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "16": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 16
+          },
+          "probe_tokens": {
+            "w8201": 597,
+            "w8202": 2143
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "32": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 30
+          },
+          "probe_tokens": {
+            "w8201": 597,
+            "w8202": 4078
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "4": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 4
+          },
+          "probe_tokens": {
+            "w8201": 597,
+            "w8202": 555
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        },
+        "8": {
+          "probe_pairs": {
+            "w8201": 4,
+            "w8202": 8
+          },
+          "probe_tokens": {
+            "w8201": 597,
+            "w8202": 1069
+          },
+          "savings_vs_full_probe_table": {
+            "hi": null,
+            "lo": null,
+            "mean": null,
+            "n": 0,
+            "per_world": {
+              "w8201": null,
+              "w8202": null
+            },
+            "reps": 5000,
+            "unestimable_worlds": [
+              "w8201",
+              "w8202"
+            ]
+          }
+        }
+      }
+    },
+    "note": "actual build costs separate from counterfactual per-policy billing; replay savings are not online savings",
+    "online_savings": null,
+    "per_world_full_probe_table_tokens": {
+      "w8201": null,
+      "w8202": null
+    },
+    "savings": {
+      "fixed_prior_early_stop:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "fixed_prior_early_stop:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "fixed_prior_early_stop:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "fixed_prior_early_stop:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "fixed_prior_early_stop:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "prior_only:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "prior_only:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "prior_only:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "prior_only:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "prior_only:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "random:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "random:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "random:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "random:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "random:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "two_step_voi:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "two_step_voi:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "two_step_voi:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "two_step_voi:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "two_step_voi:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uncertainty:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uncertainty:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uncertainty:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uncertainty:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uncertainty:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uniform:0": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uniform:16": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uniform:32": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uniform:4": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      },
+      "uniform:8": {
+        "hi": null,
+        "lo": null,
+        "mean": null,
+        "n": 0,
+        "per_world": {
+          "w8201": null,
+          "w8202": null
+        },
+        "reps": 5000,
+        "unestimable_worlds": [
+          "w8201",
+          "w8202"
+        ]
+      }
+    }
+  },
+  "deployment_rows": 224,
+  "mode": "live",
+  "planned_core_calls": 608,
+  "planned_full_jobs": 224,
+  "planned_table_jobs": 384,
+  "probe_rows": 64,
+  "run_id": "meas-dev01"
+}
