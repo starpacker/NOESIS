@@ -156,7 +156,7 @@ class LiveScheduler:
     def retry_failed(self, label, prompt, meta=None):
         return self.call(label, prompt, meta, retry_failed=True)
 
-    def _existing(self, label, req):
+    def _existing(self, label, req, independent=False):
         row = self.rows_by_key.get((label, req))
         if row is not None:
             if row.get('status') != 'ok':
@@ -169,15 +169,17 @@ class LiveScheduler:
                 raise RuntimeError('raw receipt digest mismatch')
             return row
         # Same request in a different arm shares the common receipt so action
-        # differences are isolated from response noise.
-        shared = self.rows_by_request.get(req)
-        if shared is not None and shared.get('status') == 'ok':
-            raw_path = self.receipts_dir / f'{shared["response"]}.json'
-            if not raw_path.exists():
-                raise RuntimeError('raw receipt missing for shared request')
-            if base_protocol.digest(base_protocol.read_json(raw_path)) != shared.get('response'):
-                raise RuntimeError('raw receipt digest mismatch for shared request')
-            return shared
+        # differences are isolated from response noise.  Independent noise
+        # repeats explicitly bypass this sharing and dispatch a fresh call.
+        if not independent:
+            shared = self.rows_by_request.get(req)
+            if shared is not None and shared.get('status') == 'ok':
+                raw_path = self.receipts_dir / f'{shared["response"]}.json'
+                if not raw_path.exists():
+                    raise RuntimeError('raw receipt missing for shared request')
+                if base_protocol.digest(base_protocol.read_json(raw_path)) != shared.get('response'):
+                    raise RuntimeError('raw receipt digest mismatch for shared request')
+                return shared
         if label in self.rows_by_label:
             raise RuntimeError('same label with different request: ' + label)
         return None
@@ -221,11 +223,11 @@ class LiveScheduler:
         with self.lock:
             self.used_tokens += usage_tokens - (MAX_INPUT + MAX_OUTPUT)
 
-    def call(self, label, prompt, meta=None, retry_failed=False):
+    def call(self, label, prompt, meta=None, retry_failed=False, independent=False):
         if len(prompt.encode()) > MAX_INPUT:
             raise ValueError('prompt exceeds locked limit: ' + label)
         req = request_digest(prompt, self.model_cfg)
-        existing = self._existing(label, req)
+        existing = self._existing(label, req, independent=independent)
         if existing is not None:
             if existing.get('status') == 'ok' or not retry_failed:
                 return self._register_alias(existing, label, meta)
@@ -270,7 +272,7 @@ class LiveScheduler:
                 error_type=type(err).__name__, error_code=getattr(err, 'code', None),
                 startMs=start, endMs=end, input=None, output=None,
                 tokens=None, answer=None, receipt=None, response=None,
-                meta=meta or {},
+                independent=bool(independent), meta=meta or {},
             )
             with self.lock:
                 self.failures.append(row)
@@ -290,7 +292,7 @@ class LiveScheduler:
                 http=http_status, error_type=type(exc).__name__,
                 startMs=start, endMs=end, input=None, output=None,
                 answer=None, receipt=raw_obj.get('id'), response=None,
-                meta=meta or {},
+                independent=bool(independent), meta=meta or {},
             )
             with self.lock:
                 self.failures.append(row)
@@ -319,6 +321,7 @@ class LiveScheduler:
             cached=parsed['cached'], reasoning=parsed['reasoning'],
             fingerprint=parsed['fingerprint'], finish=parsed['finish'],
             answer=parsed['answer'], usd=None, meta=meta or {},
+            independent=bool(independent),
         )
         with self.lock:
             if row['receipt'] in self.receipts:
