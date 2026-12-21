@@ -1,0 +1,109 @@
+{
+  "B1": {
+    "selected_k": 4,
+    "verification_best": [
+      3,
+      4
+    ],
+    "verification_curve_mae": {
+      "naive": 0.33333065862022143,
+      "predicted": 0.027075919708190756
+    }
+  },
+  "B2": {
+    "matches_prior_only": 8,
+    "n": 8,
+    "unprobed": [
+      "G",
+      "H",
+      "V1",
+      "V2",
+      "V6"
+    ]
+  },
+  "B3": {
+    "bytes_by_cell": {
+      "flow-offset": {
+        "actual_joint": 148,
+        "long_joint": 246,
+        "short_joint": 77
+      },
+      "parallel-round": {
+        "actual_joint": 149,
+        "long_joint": 236,
+        "short_joint": 94
+      },
+      "series-offset": {
+        "actual_joint": 99,
+        "long_joint": 197,
+        "short_joint": 32
+      },
+      "units-round": {
+        "actual_joint": 89,
+        "long_joint": 176,
+        "short_joint": 69
+      }
+    },
+    "held_noesis_minus_bare": 1,
+    "rates": {
+      "heldout": {
+        "autoskill": 0,
+        "bare": 0,
+        "composite": 1,
+        "equal_length": 0,
+        "full_memory": 0,
+        "joint": 0,
+        "no_active_measurement": 0,
+        "no_composition": 0,
+        "no_forgetting": 0,
+        "no_interaction": 0,
+        "noesis": 1,
+        "parent_family": 0,
+        "parent_mod": 0.25,
+        "retrieval": 0,
+        "time_frequency": 0
+      },
+      "seen_matched": {
+        "autoskill": 0.5,
+        "bare": 0.5,
+        "composite": 1,
+        "equal_length": 0.5,
+        "full_memory": 0.4375,
+        "joint": 1,
+        "no_active_measurement": 1,
+        "no_composition": 1,
+        "no_forgetting": 0.5,
+        "no_interaction": 1,
+        "noesis": 1,
+        "parent_family": 1,
+        "parent_mod": 0,
+        "retrieval": 1,
+        "time_frequency": 0.25
+      }
+    },
+    "seen_bare_minus_noesis": -0.5
+  },
+  "B4": {
+    "8504": {
+      "discordant_scores": [
+        [
+          6,
+          "parallel-round-603"
+        ]
+      ],
+      "matched_versions": 64,
+      "probes_by_method": [
+        16,
+        4
+      ]
+    },
+    "8505": {
+      "discordant_scores": [],
+      "matched_versions": 64,
+      "probes_by_method": [
+        16,
+        4
+      ]
+    }
+  }
+}
