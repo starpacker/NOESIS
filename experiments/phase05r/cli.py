@@ -2,7 +2,7 @@
 
 Supported commands:
   audit  --source results/phase05b/evidence
-  plan   --study composition|measurement|drift --run-id RUN [--seed N]
+  plan   --study composition|measurement|drift|library --run-id RUN [--seed N]
   collect --mode live|replay --run-id RUN [--resume]
   verify --run-id RUN
   report --run-id RUN
@@ -52,6 +52,9 @@ def _module(study):
     if study == 'drift':
         from experiments.phase05r import drift
         return drift
+    if study == 'library':
+        from experiments.phase05r import library
+        return library
     raise ValueError('unknown study: ' + str(study))
 
 
@@ -83,7 +86,7 @@ def build_parser():
 
     pl = sub.add_parser('plan')
     pl.add_argument('--study', required=True,
-                    choices=['composition', 'measurement', 'drift'])
+                    choices=['composition', 'measurement', 'drift', 'library'])
     pl.add_argument('--run-id', required=True)
     pl.add_argument('--seed', type=int, default=None)
     pl.add_argument('--replan', action='store_true')
@@ -91,7 +94,7 @@ def build_parser():
 
     c = sub.add_parser('collect')
     c.add_argument('--study', default=None,
-                   choices=['composition', 'measurement', 'drift'])
+                   choices=['composition', 'measurement', 'drift', 'library'])
     c.add_argument('--mode', required=True, choices=['live', 'replay'])
     c.add_argument('--run-id', required=True)
     c.add_argument('--resume', action='store_true')
@@ -99,13 +102,13 @@ def build_parser():
 
     v = sub.add_parser('verify')
     v.add_argument('--study', default=None,
-                   choices=['composition', 'measurement', 'drift'])
+                   choices=['composition', 'measurement', 'drift', 'library'])
     v.add_argument('--run-id', required=True)
     v.set_defaults(func=cmd_verify)
 
     r = sub.add_parser('report')
     r.add_argument('--study', default=None,
-                   choices=['composition', 'measurement', 'drift'])
+                   choices=['composition', 'measurement', 'drift', 'library'])
     r.add_argument('--run-id', required=True)
     r.set_defaults(func=cmd_report)
     return p
