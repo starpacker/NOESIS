@@ -1,0 +1,60 @@
+{
+  "columns": [
+    "view",
+    "requests",
+    "input",
+    "output",
+    "tokens",
+    "failed",
+    "note"
+  ],
+  "rows": [
+    {
+      "failed": 0,
+      "input": 515123,
+      "note": "05A-01 live 76 + 05A-02 clean streams 810 + 05B confirm b1/b2/b3/b4 3,222",
+      "output": 18065,
+      "requests": 4108,
+      "tokens": 533188,
+      "view": "canonical"
+    },
+    {
+      "failed": 0,
+      "input": 526011,
+      "note": "05A-02 aborted/superseded 1,084 + 05B development 2,770",
+      "output": 17971,
+      "requests": 3854,
+      "tokens": 543982,
+      "view": "development"
+    },
+    {
+      "failed": null,
+      "input": null,
+      "note": "disclosed excluded batch; original records deleted; not independently re-verifiable",
+      "output": null,
+      "requests": 405,
+      "tokens": 38405,
+      "view": "deleted_historical_b4_disclosure"
+    },
+    {
+      "failed": null,
+      "input": null,
+      "note": "canonical + development + disclosed deleted B4; original deleted B4 raw records are not recoverable and are marked as disclosure-only, not independently re-verified",
+      "output": null,
+      "requests": 8367,
+      "tokens": 1115575,
+      "view": "lifecycle_total"
+    },
+    {
+      "failed": null,
+      "input": null,
+      "note": "private non-committed ledger; disjoint from attempt receipts; not a verified total account",
+      "output": null,
+      "requests": 713,
+      "tokens": 418186,
+      "view": "private_ledger_known_only"
+    }
+  ],
+  "run_id": "recon-01",
+  "schema": "noesis.phase05r.ledger_canonical_lifecycle.v1"
+}

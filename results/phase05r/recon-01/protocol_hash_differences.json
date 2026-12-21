@@ -1,0 +1,241 @@
+{
+  "classification": {
+    "deleted_or_untraceable": [
+      "old buggy B4 batch (405 calls / 38,405 tokens): raw data deleted by original authors; disclosure only"
+    ],
+    "post_collection_analysis_fixes": [
+      "B1: read-only recovery from sealed attempts/receipts",
+      "B2: post-call analysis repair (analysis.json)",
+      "B3: post-crash read-only shard00 recomputation",
+      "B4: scoring/reference/sign fixes; buggy run deleted and re-run; 32-call reference-correction run appended"
+    ],
+    "pre_dispatch_sealed": "folders sealed before dispatch; sealed protocol files are the canonical record of what was called; not reopened"
+  },
+  "phase05b_current_code": {
+    "experiments/phase05b/autoskill_adapter.py": "b515b686d1d1700a60b32707dae5e7a9a39f0f66d11fc19259641327368e4446",
+    "experiments/phase05b/bank.py": "eb87f6485c0496cad53e643f5b769609ab1b35c5b49eedb8d176654bad952b30",
+    "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+    "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+    "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+    "experiments/phase05b/run_b1.py": "93ac49d2410eb4a491e44e15d2005e8f3e9e9f7bee01229cba9cbd2d884c8b56",
+    "experiments/phase05b/run_b2.py": "5ad9144167ba115fef974161ec01e5dd21e13188f8692f7d6bb166ad80e0cda9",
+    "experiments/phase05b/run_b3.py": "00f21d3eff1562ebf257a57ea47e053176eec1f764a6bc2504c6f53db8723ab6",
+    "experiments/phase05b/run_b4.py": "1f544c1ddf5930828ff87501333132029249084278844e3e96bb65eeb8a6ae27",
+    "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+    "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5",
+    "experiments/phase05b/world4.py": "1e566289e4b719a959c7c19820a46bb1fe1785287effd288d772143b7bf9d5c0"
+  },
+  "phase05b_sealed_code_caveat": "Sealed protocol.json files record call-time code hashes. The current working tree contains post-run edits, so current code hashes differ from sealed hashes. Sealed files are the canonical record of what was called; do not reopen sealed folders through Provider. B1 was recovered read-only from sealed attempts; B4 final analysis was produced by read-only reanalysis plus a separate sealed reference-correction run.",
+  "phase05b_sealed_stages": {
+    "b1": {
+      "unique_protocol_code_sets": 1,
+      "variants": [
+        {
+          "current_code": {
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b1.py": "93ac49d2410eb4a491e44e15d2005e8f3e9e9f7bee01229cba9cbd2d884c8b56",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5"
+          },
+          "example": "results/phase05b/live/b1/seed8501/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b1.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false
+          },
+          "protocol_paths": 12,
+          "sealed_code": {
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "3786ef7c634a03d6c1291d5c287013fa28c4c829c5ad9b02e770d0f92cd3fe1f",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b1.py": "bbd73ab2fa38f38c0668959d819e93f150ab4823710124bfa56e8d41d855cae4",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e"
+          }
+        }
+      ]
+    },
+    "b2": {
+      "unique_protocol_code_sets": 2,
+      "variants": [
+        {
+          "current_code": {
+            "experiments/phase05b/bank.py": "eb87f6485c0496cad53e643f5b769609ab1b35c5b49eedb8d176654bad952b30",
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b2.py": "5ad9144167ba115fef974161ec01e5dd21e13188f8692f7d6bb166ad80e0cda9",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5"
+          },
+          "example": "results/phase05b/live/b2/seed8502/decision_value/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/bank.py": false,
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b2.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false
+          },
+          "protocol_paths": 52,
+          "sealed_code": {
+            "experiments/phase05b/bank.py": "d7e123e715ac7c34e8e12626d5b124e1e9875348a16164acd86d6203c09dc5bb",
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "3786ef7c634a03d6c1291d5c287013fa28c4c829c5ad9b02e770d0f92cd3fe1f",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b2.py": "194478a0246d2f3627eceda13a81410252f6e8c5807619c4581284c846cc863d",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e"
+          }
+        },
+        {
+          "current_code": {
+            "experiments/phase05b/bank.py": "eb87f6485c0496cad53e643f5b769609ab1b35c5b49eedb8d176654bad952b30",
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b2.py": "5ad9144167ba115fef974161ec01e5dd21e13188f8692f7d6bb166ad80e0cda9",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5"
+          },
+          "example": "results/phase05b/live/b2/seed8502/eval-decision_value/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/bank.py": false,
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b2.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false
+          },
+          "protocol_paths": 4,
+          "sealed_code": {
+            "experiments/phase05b/bank.py": "d7e123e715ac7c34e8e12626d5b124e1e9875348a16164acd86d6203c09dc5bb",
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "871910d0189203f51b2447ffd4b8366e93da50192f6692d46528009b6523f61b",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b2.py": "194478a0246d2f3627eceda13a81410252f6e8c5807619c4581284c846cc863d",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e"
+          }
+        }
+      ]
+    },
+    "b3": {
+      "unique_protocol_code_sets": 1,
+      "variants": [
+        {
+          "current_code": {
+            "experiments/phase05b/autoskill_adapter.py": "b515b686d1d1700a60b32707dae5e7a9a39f0f66d11fc19259641327368e4446",
+            "experiments/phase05b/bank.py": "eb87f6485c0496cad53e643f5b769609ab1b35c5b49eedb8d176654bad952b30",
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b3.py": "00f21d3eff1562ebf257a57ea47e053176eec1f764a6bc2504c6f53db8723ab6",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5"
+          },
+          "example": "results/phase05b/live/b3/seed8503/experience/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/autoskill_adapter.py": false,
+            "experiments/phase05b/bank.py": false,
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b3.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false
+          },
+          "protocol_paths": 16,
+          "sealed_code": {
+            "experiments/phase05b/autoskill_adapter.py": "a960cb6173d7153a258ad4db44f69cb4d44065a76990a2dfed6b1f12efec3da2",
+            "experiments/phase05b/bank.py": "d7e123e715ac7c34e8e12626d5b124e1e9875348a16164acd86d6203c09dc5bb",
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "73474bacc45be7ccc911690ec2a4d705b1897559e0dc38f641b322e7a3709bc4",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b3.py": "e9395d534ad91206ae91688155036f182516e588592972f7180439b76307fc94",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e"
+          }
+        }
+      ]
+    },
+    "b4": {
+      "unique_protocol_code_sets": 2,
+      "variants": [
+        {
+          "current_code": {
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b4.py": "1f544c1ddf5930828ff87501333132029249084278844e3e96bb65eeb8a6ae27",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5",
+            "experiments/phase05b/world4.py": "1e566289e4b719a959c7c19820a46bb1fe1785287effd288d772143b7bf9d5c0"
+          },
+          "example": "results/phase05b/live/b4/seed8504/clear/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b4.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false,
+            "experiments/phase05b/world4.py": false
+          },
+          "protocol_paths": 72,
+          "sealed_code": {
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "afbbf4436c13f56d44af0cfda67c2373d9f956d53e4612c4b8c13a52d69c59cd",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b4.py": "9e35c6fbc2ec70f57f85e531bc9cccd24292f58fad32064ec5e1b6fe26b96e05",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e",
+            "experiments/phase05b/world4.py": "3db600c82e744207f7611389a6a20f8b8ef557d21075b289ad03d1294723900c"
+          }
+        },
+        {
+          "current_code": {
+            "experiments/phase05b/core.py": "05dbe89eb9fb1d054fd23fe16b1d9d79cd06395ffb4c3f262a808b895b94b712",
+            "experiments/phase05b/design.json": "d15b784366df8b85973c26dfa8ae83cc4f26fd7c390c4224603a6953d4f5d59f",
+            "experiments/phase05b/provider.py": "ad8a303c408ba2c58dad323531754a285a60ddc33fcfa52c0d425287b131393b",
+            "experiments/phase05b/run_b4.py": "1f544c1ddf5930828ff87501333132029249084278844e3e96bb65eeb8a6ae27",
+            "experiments/phase05b/shards.py": "80de4e8d4ce35bbd0a767ef7a44f753fa3f4d91f9ba75aad72816dcc252531c0",
+            "experiments/phase05b/world.py": "7d282849f9685a80c2dfa253e693a76d86d11b536ea0bb1df33a1b264a2067a5",
+            "experiments/phase05b/world4.py": "1e566289e4b719a959c7c19820a46bb1fe1785287effd288d772143b7bf9d5c0"
+          },
+          "example": "results/phase05b/live/b4/seed8505/reference-correction/shard00/protocol.json",
+          "matches_current": {
+            "experiments/phase05b/core.py": false,
+            "experiments/phase05b/design.json": false,
+            "experiments/phase05b/provider.py": false,
+            "experiments/phase05b/run_b4.py": false,
+            "experiments/phase05b/shards.py": false,
+            "experiments/phase05b/world.py": false,
+            "experiments/phase05b/world4.py": false
+          },
+          "protocol_paths": 6,
+          "sealed_code": {
+            "experiments/phase05b/core.py": "2ecc798825a431d428967e665231f1d24c82778898aa541794faf705a6174c9a",
+            "experiments/phase05b/design.json": "afbbf4436c13f56d44af0cfda67c2373d9f956d53e4612c4b8c13a52d69c59cd",
+            "experiments/phase05b/provider.py": "f34f1e399a621daae277cda69bf6171434e6ac6aed5315d946b0209f245db782",
+            "experiments/phase05b/run_b4.py": "cb35886bf873e325d5382b3d402edb658b1bc03dee930c3cad899b48ff0f31c9",
+            "experiments/phase05b/shards.py": "9419d6015dd03ed95fe8e4a18543235a602ad8d7c07668be51ea6111ec9dde19",
+            "experiments/phase05b/world.py": "b2a031844c5c891463435542b4ce3bffd6c25c5d2c0748ed1158267470cf001e",
+            "experiments/phase05b/world4.py": "3db600c82e744207f7611389a6a20f8b8ef557d21075b289ad03d1294723900c"
+          }
+        }
+      ]
+    }
+  },
+  "protocol_file_count": 1224,
+  "run_id": "recon-01",
+  "schema": "noesis.phase05r.protocol_hash_differences.v1",
+  "unique_protocol_file_digests": 1219
+}
