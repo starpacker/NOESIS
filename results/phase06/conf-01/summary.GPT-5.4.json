@@ -1,0 +1,22 @@
+{
+  "costs": {
+    "action_evals": 3812,
+    "cached_known": 8,
+    "failed": 0,
+    "input": 2231448,
+    "live_calls_this_process": 3685,
+    "model": "GPT-5.4",
+    "output": 644089,
+    "provider_calls": 3685,
+    "reasoning_known": 3685,
+    "requests": 3685,
+    "retries_this_process": 0,
+    "shared_evals": 127,
+    "tokens": 2875537,
+    "usd": null,
+    "wallMs": 2305742
+  },
+  "failed": 0,
+  "rows": 3812,
+  "unique_requests": 3685
+}

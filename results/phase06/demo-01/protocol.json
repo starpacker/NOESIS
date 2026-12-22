@@ -1,0 +1,46 @@
+{
+  "conditions": [
+    "core",
+    "policy_chosen",
+    "act_8",
+    "act_16",
+    "act_24",
+    "baseline_full"
+  ],
+  "contract": "GOAL_06.md",
+  "demo_seeds": [
+    [
+      "routing",
+      8101,
+      "demor"
+    ],
+    [
+      "arithmetic",
+      8102,
+      "demoa"
+    ],
+    [
+      "graph",
+      8103,
+      "demog"
+    ]
+  ],
+  "frozen_lock_digest": "835bbc06bd501ef97ec5f7eeea93747de8095209441e8c6c45adfdf3c62d3caf",
+  "frozen_lock_run": "conf-01",
+  "models": {
+    "Claude-5-opus": {
+      "max_output": 4096,
+      "model": "Claude-5-opus",
+      "served": "Claude-5-opus",
+      "temperature": 0
+    },
+    "GPT-5.4": {
+      "max_output": 4096,
+      "model": "GPT-5.4",
+      "served": "GPT-5.4",
+      "temperature": 0
+    }
+  },
+  "note": "descriptive unseen-task demonstration; not a confirmation test and excluded from G0-G6",
+  "study": "phase06-unseen-demo"
+}

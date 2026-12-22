@@ -1,0 +1,82 @@
+{
+  "Claude-5-opus": {
+    "costs": {
+      "action_evals": 18,
+      "cached_known": 0,
+      "failed": 0,
+      "input": 21364,
+      "live_calls_this_process": 18,
+      "model": "Claude-5-opus",
+      "output": 16104,
+      "provider_calls": 18,
+      "reasoning_known": 18,
+      "requests": 18,
+      "retries_this_process": 0,
+      "shared_evals": 0,
+      "tokens": 37468,
+      "usd": null,
+      "wallMs": 49365
+    },
+    "predictions": {
+      "demoa8102:act_16": 0.988761892834107,
+      "demoa8102:act_24": 0.9897585392522944,
+      "demoa8102:act_8": 0.8297143242794724,
+      "demoa8102:baseline_full": 0.9895913033230953,
+      "demoa8102:core": 0.9883059431864297,
+      "demoa8102:policy_chosen": 0.9883059431864297,
+      "demog8103:act_16": 0.9981038909080386,
+      "demog8103:act_24": 0.9981038909080386,
+      "demog8103:act_8": 0.9981038909080386,
+      "demog8103:baseline_full": 0.9975571708770591,
+      "demog8103:core": 0.9981038909080386,
+      "demog8103:policy_chosen": 0.9981038909080386,
+      "demor8101:act_16": 0.9133698568695542,
+      "demor8101:act_24": 0.9300815086018829,
+      "demor8101:act_8": 0.8922664476382118,
+      "demor8101:baseline_full": 0.9463923670669893,
+      "demor8101:core": 0.8922664476382118,
+      "demor8101:policy_chosen": 0.9090302215454846
+    },
+    "rows": 18
+  },
+  "GPT-5.4": {
+    "costs": {
+      "action_evals": 18,
+      "cached_known": 0,
+      "failed": 0,
+      "input": 16316,
+      "live_calls_this_process": 18,
+      "model": "GPT-5.4",
+      "output": 3430,
+      "provider_calls": 18,
+      "reasoning_known": 18,
+      "requests": 18,
+      "retries_this_process": 0,
+      "shared_evals": 0,
+      "tokens": 19746,
+      "usd": null,
+      "wallMs": 18970
+    },
+    "predictions": {
+      "demoa8102:act_16": 0.9193049392593342,
+      "demoa8102:act_24": 0.9260003432101029,
+      "demoa8102:act_8": 0.3868438238938401,
+      "demoa8102:baseline_full": 0.924871008479576,
+      "demoa8102:core": 0.916269632742134,
+      "demoa8102:policy_chosen": 0.916269632742134,
+      "demog8103:act_16": 0.9855406744701,
+      "demog8103:act_24": 0.9855406744701,
+      "demog8103:act_8": 0.9855406744701,
+      "demog8103:baseline_full": 0.9814388680620675,
+      "demog8103:core": 0.9855406744701,
+      "demog8103:policy_chosen": 0.9855406744701,
+      "demor8101:act_16": 0.5772002184621065,
+      "demor8101:act_24": 0.6326818837127514,
+      "demor8101:act_8": 0.5174681683959363,
+      "demor8101:baseline_full": 0.6956700868040312,
+      "demor8101:core": 0.5174681683959363,
+      "demor8101:policy_chosen": 0.6721832465445475
+    },
+    "rows": 18
+  }
+}

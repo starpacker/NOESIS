@@ -1,0 +1,22 @@
+{
+  "costs": {
+    "action_evals": 3812,
+    "cached_known": 0,
+    "failed": 0,
+    "input": 2980571,
+    "live_calls_this_process": 3478,
+    "model": "Claude-5-opus",
+    "output": 2549395,
+    "provider_calls": 3603,
+    "reasoning_known": 3603,
+    "requests": 3603,
+    "retries_this_process": 0,
+    "shared_evals": 209,
+    "tokens": 5529966,
+    "usd": null,
+    "wallMs": 1528365
+  },
+  "failed": 0,
+  "rows": 3812,
+  "unique_requests": 3603
+}

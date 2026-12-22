@@ -1,0 +1,42 @@
+{
+  "Claude-5-opus": {
+    "costs": {
+      "action_evals": 670,
+      "cached_known": 0,
+      "failed": 0,
+      "input": 551809,
+      "live_calls_this_process": 658,
+      "model": "Claude-5-opus",
+      "output": 485280,
+      "provider_calls": 658,
+      "reasoning_known": 658,
+      "requests": 658,
+      "retries_this_process": 0,
+      "shared_evals": 12,
+      "tokens": 1037089,
+      "usd": null,
+      "wallMs": 806762
+    },
+    "rows": 670
+  },
+  "GPT-5.4": {
+    "costs": {
+      "action_evals": 670,
+      "cached_known": 1,
+      "failed": 0,
+      "input": 395091,
+      "live_calls_this_process": 658,
+      "model": "GPT-5.4",
+      "output": 117363,
+      "provider_calls": 658,
+      "reasoning_known": 658,
+      "requests": 658,
+      "retries_this_process": 0,
+      "shared_evals": 12,
+      "tokens": 512454,
+      "usd": null,
+      "wallMs": 337086
+    },
+    "rows": 670
+  }
+}

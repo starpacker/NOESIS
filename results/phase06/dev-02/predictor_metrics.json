@@ -1,0 +1,463 @@
+{
+  "additive": {
+    "all": {
+      "brier": 0.23129994700600423,
+      "n": 1340,
+      "threshold_acc": 0.6888059701492537
+    },
+    "fit_families": {
+      "brier": 0.11153043211996805,
+      "n": 864,
+      "threshold_acc": 0.8807870370370371
+    },
+    "withheld_graph": {
+      "brier": 0.44869671352183266,
+      "n": 476,
+      "threshold_acc": 0.3403361344537815
+    }
+  },
+  "constant": {
+    "all": {
+      "brier": 0.1484420066271026,
+      "n": 1340,
+      "threshold_acc": 0.823134328358209
+    },
+    "fit_families": {
+      "brier": 0.1772748949759958,
+      "n": 864,
+      "threshold_acc": 0.7696759259259259
+    },
+    "withheld_graph": {
+      "brier": 0.0961066798761687,
+      "n": 476,
+      "threshold_acc": 0.9201680672268907
+    }
+  },
+  "fit_metadata": {
+    "features_comparators": {
+      "additive": [
+        "n_active",
+        "log_tokens",
+        "model_claude"
+      ],
+      "flexible": [
+        "n_active",
+        "n_active_norm",
+        "total_tokens",
+        "log_tokens",
+        "mean_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "n_relevant",
+        "n_applicable",
+        "n_near_false",
+        "n_far_false",
+        "n_onpath",
+        "n_offpath",
+        "coverage",
+        "match_fraction",
+        "near_fraction",
+        "far_fraction",
+        "ambiguity_norm",
+        "first_relevant",
+        "first_relevant_pos",
+        "sat_active",
+        "notes_fraction",
+        "known_incorrect_present",
+        "family_routing",
+        "family_arithmetic",
+        "family_graph",
+        "model_claude"
+      ],
+      "length_count": [
+        "log_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "model_claude"
+      ],
+      "saturation": [
+        "sat_active",
+        "coverage",
+        "model_claude"
+      ],
+      "theory": [
+        "coverage",
+        "family_routing",
+        "family_arithmetic",
+        "model_claude",
+        "mean_tokens",
+        "notes_fraction"
+      ]
+    },
+    "features_theory": [
+      "coverage",
+      "family_routing",
+      "family_arithmetic",
+      "model_claude",
+      "mean_tokens",
+      "notes_fraction"
+    ],
+    "n_fit_families": [
+      "routing",
+      "arithmetic"
+    ],
+    "n_fit_observations": 864,
+    "n_observations": 1340,
+    "withheld_family": "graph"
+  },
+  "flexible": {
+    "all": {
+      "brier": 0.05778765452246036,
+      "n": 1340,
+      "threshold_acc": 0.9246268656716418
+    },
+    "fit_families": {
+      "brier": 0.087254015352681,
+      "n": 864,
+      "threshold_acc": 0.8854166666666666
+    },
+    "withheld_graph": {
+      "brier": 0.0043024953684467565,
+      "n": 476,
+      "threshold_acc": 0.9957983193277311
+    }
+  },
+  "length_count": {
+    "all": {
+      "brier": 0.23229969233237666,
+      "n": 1340,
+      "threshold_acc": 0.667910447761194
+    },
+    "fit_families": {
+      "brier": 0.11145223770240306,
+      "n": 864,
+      "threshold_acc": 0.8807870370370371
+    },
+    "withheld_graph": {
+      "brier": 0.4516530553582132,
+      "n": 476,
+      "threshold_acc": 0.2815126050420168
+    }
+  },
+  "paired_brier": {
+    "all": {
+      "theory_vs_additive": {
+        "high": 0.742587097860418,
+        "low": 0.3725378500247891,
+        "mean": 0.550872815795827,
+        "n": 12,
+        "n_worlds_with_positive_denominator": 12,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_constant": {
+        "high": 0.8351002724908313,
+        "low": 0.5952347176642466,
+        "mean": 0.7169935061706503,
+        "n": 12,
+        "n_worlds_with_positive_denominator": 12,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_flexible": {
+        "high": 0.17676440783584021,
+        "low": -0.0042080073399365795,
+        "mean": 0.07341122564717069,
+        "n": 12,
+        "n_worlds_with_positive_denominator": 12,
+        "p": 0.0410958904109589
+      },
+      "theory_vs_length_count": {
+        "high": 0.7412571008771569,
+        "low": 0.37131191558829274,
+        "mean": 0.5494101732531209,
+        "n": 12,
+        "n_worlds_with_positive_denominator": 12,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_saturation": {
+        "high": 0.5797802909778677,
+        "low": 0.16383416778745788,
+        "mean": 0.3627707210926403,
+        "n": 12,
+        "n_worlds_with_positive_denominator": 12,
+        "p": 9.999000099990002e-05
+      }
+    },
+    "fit_families": {
+      "theory_vs_additive": {
+        "high": 0.41585119889338884,
+        "low": 0.24602794773682266,
+        "mean": 0.3309800648296195,
+        "n": 8,
+        "n_worlds_with_positive_denominator": 8,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_constant": {
+        "high": 0.7024438831549075,
+        "low": 0.48678738759430284,
+        "mean": 0.5961273424099063,
+        "n": 8,
+        "n_worlds_with_positive_denominator": 8,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_flexible": {
+        "high": 0.023520797876331583,
+        "low": -0.02517831917797273,
+        "mean": -0.0011117020047861116,
+        "n": 8,
+        "n_worlds_with_positive_denominator": 8,
+        "p": 0.5276472352764724
+      },
+      "theory_vs_length_count": {
+        "high": 0.41133640108638536,
+        "low": 0.24608072181001786,
+        "mean": 0.32875524508282206,
+        "n": 8,
+        "n_worlds_with_positive_denominator": 8,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_saturation": {
+        "high": 0.16438571137495914,
+        "low": 0.05707906379957246,
+        "mean": 0.1115728698263415,
+        "n": 8,
+        "n_worlds_with_positive_denominator": 8,
+        "p": 9.999000099990002e-05
+      }
+    },
+    "withheld_graph": {
+      "theory_vs_additive": {
+        "high": 0.999679826755298,
+        "low": 0.9816368087011859,
+        "mean": 0.9906583177282419,
+        "n": 4,
+        "n_worlds_with_positive_denominator": 4,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_constant": {
+        "high": 0.998280968167684,
+        "low": 0.9191706992165924,
+        "mean": 0.9587258336921383,
+        "n": 4,
+        "n_worlds_with_positive_denominator": 4,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_flexible": {
+        "high": 0.425201007857232,
+        "low": 0.019713154044936565,
+        "mean": 0.22245708095108427,
+        "n": 4,
+        "n_worlds_with_positive_denominator": 4,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_length_count": {
+        "high": 0.9996812041847367,
+        "low": 0.9817588550027005,
+        "mean": 0.9907200295937186,
+        "n": 4,
+        "n_worlds_with_positive_denominator": 4,
+        "p": 9.999000099990002e-05
+      },
+      "theory_vs_saturation": {
+        "high": 0.9952922591128046,
+        "low": 0.7350405881376714,
+        "mean": 0.865166423625238,
+        "n": 4,
+        "n_worlds_with_positive_denominator": 4,
+        "p": 9.999000099990002e-05
+      }
+    }
+  },
+  "policy_calibration": {
+    "candidates": [
+      {
+        "choices_hist": {
+          "128": 6,
+          "154": 6,
+          "16": 2,
+          "20": 2
+        },
+        "dev_pairs": 16,
+        "max_chosen": 154,
+        "mean_chosen": 110.25,
+        "mean_chosen_by_family": {
+          "arithmetic": 120.5,
+          "routing": 100.0
+        },
+        "min_chosen": 16,
+        "near_tolerance": 0.0,
+        "realized_mean": 0.75,
+        "realized_measured_n": 2,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      },
+      {
+        "choices_hist": {
+          "10": 5,
+          "128": 3,
+          "16": 4,
+          "24": 2,
+          "32": 1,
+          "8": 1
+        },
+        "dev_pairs": 16,
+        "max_chosen": 128,
+        "mean_chosen": 36.625,
+        "mean_chosen_by_family": {
+          "arithmetic": 13.25,
+          "routing": 60.0
+        },
+        "min_chosen": 8,
+        "near_tolerance": 0.02,
+        "realized_mean": 0.8125,
+        "realized_measured_n": 8,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      },
+      {
+        "choices_hist": {
+          "10": 7,
+          "16": 2,
+          "20": 1,
+          "24": 1,
+          "48": 1,
+          "8": 4
+        },
+        "dev_pairs": 16,
+        "max_chosen": 48,
+        "mean_chosen": 14.125,
+        "mean_chosen_by_family": {
+          "arithmetic": 10.75,
+          "routing": 17.5
+        },
+        "min_chosen": 8,
+        "near_tolerance": 0.05,
+        "realized_mean": 0.8125,
+        "realized_measured_n": 8,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      },
+      {
+        "choices_hist": {
+          "10": 8,
+          "16": 1,
+          "24": 1,
+          "32": 1,
+          "8": 5
+        },
+        "dev_pairs": 16,
+        "max_chosen": 32,
+        "mean_chosen": 12.0,
+        "mean_chosen_by_family": {
+          "arithmetic": 10.0,
+          "routing": 14.0
+        },
+        "min_chosen": 8,
+        "near_tolerance": 0.075,
+        "realized_mean": 0.8125,
+        "realized_measured_n": 8,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      },
+      {
+        "choices_hist": {
+          "10": 8,
+          "12": 1,
+          "20": 1,
+          "32": 1,
+          "8": 5
+        },
+        "dev_pairs": 16,
+        "max_chosen": 32,
+        "mean_chosen": 11.5,
+        "mean_chosen_by_family": {
+          "arithmetic": 10.0,
+          "routing": 13.0
+        },
+        "min_chosen": 8,
+        "near_tolerance": 0.1,
+        "realized_mean": 0.8571428571428571,
+        "realized_measured_n": 7,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      },
+      {
+        "choices_hist": {
+          "10": 8,
+          "16": 1,
+          "8": 7
+        },
+        "dev_pairs": 16,
+        "max_chosen": 16,
+        "mean_chosen": 9.5,
+        "mean_chosen_by_family": {
+          "arithmetic": 10.0,
+          "routing": 9.0
+        },
+        "min_chosen": 8,
+        "near_tolerance": 0.15,
+        "realized_mean": 0.8125,
+        "realized_measured_n": 8,
+        "semantics_ok": 16,
+        "semantics_total": 16
+      }
+    ],
+    "chosen": {
+      "choices_hist": {
+        "10": 7,
+        "16": 2,
+        "20": 1,
+        "24": 1,
+        "48": 1,
+        "8": 4
+      },
+      "dev_pairs": 16,
+      "max_chosen": 48,
+      "mean_chosen": 14.125,
+      "mean_chosen_by_family": {
+        "arithmetic": 10.75,
+        "routing": 17.5
+      },
+      "min_chosen": 8,
+      "near_tolerance": 0.05,
+      "realized_mean": 0.8125,
+      "realized_measured_n": 8,
+      "semantics_ok": 16,
+      "semantics_total": 16
+    },
+    "note": "fit-family development diagnostic only; graph withheld"
+  },
+  "saturation": {
+    "all": {
+      "brier": 0.06818066155731341,
+      "n": 1340,
+      "threshold_acc": 0.9335820895522388
+    },
+    "fit_families": {
+      "brier": 0.09283936594038848,
+      "n": 864,
+      "threshold_acc": 0.8993055555555556
+    },
+    "withheld_graph": {
+      "brier": 0.02342200486198236,
+      "n": 476,
+      "threshold_acc": 0.9957983193277311
+    }
+  },
+  "theory": {
+    "all": {
+      "brier": 0.05762024649386255,
+      "n": 1340,
+      "threshold_acc": 0.9246268656716418
+    },
+    "fit_families": {
+      "brier": 0.08703857226360702,
+      "n": 864,
+      "threshold_acc": 0.8854166666666666
+    },
+    "withheld_graph": {
+      "brier": 0.0042222770294537675,
+      "n": 476,
+      "threshold_acc": 0.9957983193277311
+    }
+  }
+}

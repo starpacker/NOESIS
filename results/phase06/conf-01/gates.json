@@ -1,0 +1,2561 @@
+{
+  "G0": {
+    "audit": {
+      "duplicate_labels": 0,
+      "extra_labels": 0,
+      "missing_expected": 0,
+      "n_expected": 7624,
+      "n_failed": 0,
+      "n_ok": 7624,
+      "n_parse_failures": 46,
+      "n_rows": 7624,
+      "parsed_mismatch": 0,
+      "raw_digest_mismatch": 0,
+      "raw_invalid": 0,
+      "raw_missing": 0,
+      "raw_verified": 7624,
+      "score_mismatch": 0
+    },
+    "checks": {
+      "all_rows_status_ok": true,
+      "expected_rows_complete": true,
+      "lock_verified": true,
+      "no_duplicate_labels": true,
+      "no_evaluator_leakage": true,
+      "no_unaccounted_missing_rows": true,
+      "raw_receipts_verified": true,
+      "score_reconstruction_zero_mismatch": true,
+      "worlds_match_lock": true
+    },
+    "gate": "G0",
+    "note": "independent raw-receipt reconstruction, provenance, lock hash, world digests, complete expected rows, no evaluator leakage",
+    "status": "PASS"
+  },
+  "G1": {
+    "all_matched_counts": {
+      "far_16_minus_neutral_16": {
+        "high": 0.036458333333333336,
+        "low": -0.046875,
+        "mean": -0.005208333333333333,
+        "n": 48,
+        "p": 0.43315668433156684,
+        "p_holm": 1.0
+      },
+      "far_24_minus_neutral_24": {
+        "high": 0.044444444444444446,
+        "low": -0.03333333333333333,
+        "mean": 0.005555555555555556,
+        "n": 45,
+        "p": 0.6567343265673433,
+        "p_holm": 1.0
+      },
+      "far_32_minus_neutral_32": {
+        "high": 0.0078125,
+        "low": -0.0546875,
+        "mean": -0.0234375,
+        "n": 32,
+        "p": 0.12588741125887412,
+        "p_holm": 0.55994400559944
+      },
+      "far_48_minus_neutral_48": {
+        "high": 0.0078125,
+        "low": -0.0546875,
+        "mean": -0.0234375,
+        "n": 32,
+        "p": 0.11198880111988802,
+        "p_holm": 0.55994400559944
+      },
+      "far_4_minus_neutral_4": {
+        "high": 0.026041666666666668,
+        "low": -0.036458333333333336,
+        "mean": -0.005208333333333333,
+        "n": 48,
+        "p": 0.416958304169583,
+        "p_holm": 1.0
+      },
+      "far_8_minus_neutral_8": {
+        "high": 0.005208333333333333,
+        "low": -0.06770833333333333,
+        "mean": -0.03125,
+        "n": 48,
+        "p": 0.057194280571942806,
+        "p_holm": 0.3431656834316568
+      }
+    },
+    "by_family": {
+      "arithmetic": {
+        "high": -0.015625,
+        "low": -0.109375,
+        "mean": -0.0625,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 0.0098990100989901,
+        "p_holm": 0.029697030296970302
+      },
+      "graph": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "routing": {
+        "high": 0.15625,
+        "low": -0.0625,
+        "mean": 0.046875,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 0.8445155484451555,
+        "p_holm": 1.0
+      }
+    },
+    "gate": "G1",
+    "meaningful_effect": 0.05,
+    "note": "requires negative effect <= -meaningful_effect, 95% CI upper bound < 0, Holm-adjusted p <= 0.05 in >=2 independent families",
+    "primary_contrast": "far_16 - neutral_16 (negative = harmful interference)",
+    "significant_families": [
+      "arithmetic"
+    ],
+    "status": "FAIL"
+  },
+  "G2": {
+    "brier_by_predictor": {
+      "additive": 0.24610858211139927,
+      "constant": 0.24411906402846414,
+      "flexible": 0.06214513093104901,
+      "length_count": 0.24741697832944465,
+      "saturation": 0.06694451159330668,
+      "theory": 0.0612172067410569
+    },
+    "comparators": {
+      "additive": {
+        "absolute_paired": {
+          "high": 0.2205132317667943,
+          "low": 0.14989246645376617,
+          "mean": 0.1848913753703424,
+          "n": 48,
+          "p": 9.999000099990002e-05
+        },
+        "high": 0.7473624444160398,
+        "low": 0.6080738326488856,
+        "mean": 0.6779491728656372,
+        "mean_comparator_brier": 0.24610858211139927,
+        "mean_theory_brier": 0.0612172067410569,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0004999500049995,
+        "zero_denominator_worlds": []
+      },
+      "constant": {
+        "absolute_paired": {
+          "high": 0.19193944349926026,
+          "low": 0.17297146132365337,
+          "mean": 0.18290185728740724,
+          "n": 48,
+          "p": 9.999000099990002e-05
+        },
+        "high": 0.8114495104841474,
+        "low": 0.7135002605829867,
+        "mean": 0.7624383563106796,
+        "mean_comparator_brier": 0.24411906402846414,
+        "mean_theory_brier": 0.0612172067410569,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0004999500049995,
+        "zero_denominator_worlds": []
+      },
+      "flexible": {
+        "absolute_paired": {
+          "high": 0.0020513018534732896,
+          "low": -0.0001798016851081523,
+          "mean": 0.0009279241899921142,
+          "n": 48,
+          "p": 0.04889511048895111
+        },
+        "high": 0.14823764348491167,
+        "low": 0.03651990702351402,
+        "mean": 0.0882213913390732,
+        "mean_comparator_brier": 0.06214513093104901,
+        "mean_theory_brier": 0.0612172067410569,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0004999500049995,
+        "zero_denominator_worlds": []
+      },
+      "length_count": {
+        "absolute_paired": {
+          "high": 0.22162278070978228,
+          "low": 0.15148292831490515,
+          "mean": 0.18619977158838777,
+          "n": 48,
+          "p": 9.999000099990002e-05
+        },
+        "high": 0.7496461423977676,
+        "low": 0.6114223334259157,
+        "mean": 0.6807783133707238,
+        "mean_comparator_brier": 0.24741697832944465,
+        "mean_theory_brier": 0.0612172067410569,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0004999500049995,
+        "zero_denominator_worlds": []
+      },
+      "saturation": {
+        "absolute_paired": {
+          "high": 0.011153254214774097,
+          "low": 0.00019217997761784324,
+          "mean": 0.005727304852249791,
+          "n": 48,
+          "p": 0.0207979202079792
+        },
+        "high": 0.3548827244858333,
+        "low": 0.0798377777024673,
+        "mean": 0.21827491436272328,
+        "mean_comparator_brier": 0.06694451159330668,
+        "mean_theory_brier": 0.0612172067410569,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 0.0010998900109989002,
+        "p_holm": 0.0010998900109989002,
+        "zero_denominator_worlds": []
+      }
+    },
+    "gate": "G2",
+    "primary": {
+      "absolute_paired": {
+        "high": 0.0020513018534732896,
+        "low": -0.0001798016851081523,
+        "mean": 0.0009279241899921142,
+        "n": 48,
+        "p": 0.04889511048895111
+      },
+      "high": 0.14823764348491167,
+      "low": 0.03651990702351402,
+      "mean": 0.0882213913390732,
+      "mean_comparator_brier": 0.06214513093104901,
+      "mean_theory_brier": 0.0612172067410569,
+      "n": 48,
+      "n_worlds": 48,
+      "p": 9.999000099990002e-05,
+      "p_holm": 0.0004999500049995,
+      "zero_denominator_worlds": []
+    },
+    "status": "FAIL",
+    "strongest_comparator": "flexible",
+    "threshold": 0.1,
+    "zero_denominator_rule": "worlds with comparator Brier == 0 excluded from relative improvement and reported; absolute paired Brier reported as sensitivity"
+  },
+  "G3": {
+    "by_family": {
+      "arithmetic": {
+        "high": 0.046875,
+        "low": -0.109375,
+        "mean": -0.03125,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 0.8524147585241476,
+        "p_holm": 1.0
+      },
+      "graph": {
+        "high": 0.0,
+        "low": 0.0,
+        "mean": 0.0,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      "routing": {
+        "high": 0.046875,
+        "low": -0.15625,
+        "mean": -0.046875,
+        "n": 16,
+        "n_worlds": 16,
+        "p": 0.8403159684031597,
+        "p_holm": 1.0
+      }
+    },
+    "gate": "G3",
+    "meaningful_effect": 0.02,
+    "observational_indistinguishability": "near/far features overlap in mean tokens and count; only public applicability structure distinguishes them; API-only data cannot identify an internal neural mechanism",
+    "pooled": {
+      "compete4_minus_neutral16": {
+        "high": 0.07407407407407407,
+        "low": -0.08333333333333333,
+        "mean": -0.009259259259259259,
+        "n": 27,
+        "p": 0.9135086491350864
+      },
+      "near16_minus_far16": {
+        "high": 0.015625,
+        "low": -0.07291666666666667,
+        "mean": -0.026041666666666668,
+        "n": 48,
+        "p": 0.9051094890510949
+      }
+    },
+    "primary_contrast": "near_16 - far_16 (positive under applicability-sensitive terms; pure length/count predicts zero)",
+    "significant_families": [],
+    "status": "FAIL"
+  },
+  "G4": {
+    "all_contrasts": {
+      "baseline_first_k": {
+        "baseline_accuracy": 0.020833333333333332,
+        "high": 0.9479166666666666,
+        "low": 0.8229166666666666,
+        "mean": 0.890625,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "baseline_full": {
+        "baseline_accuracy": 0.8229166666666666,
+        "high": 0.15104166666666666,
+        "low": 0.026041666666666668,
+        "mean": 0.08854166666666667,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 0.0021997800219978004,
+        "p_holm": 0.004399560043995601
+      },
+      "baseline_full_raw": {
+        "baseline_accuracy": 0.8229166666666666,
+        "high": 0.171875,
+        "low": 0.010416666666666666,
+        "mean": 0.08854166666666667,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 0.019098090190980903,
+        "p_holm": 0.019098090190980903
+      },
+      "baseline_learned_reranker": {
+        "baseline_accuracy": 0.3125,
+        "high": 0.7447916666666666,
+        "low": 0.4479166666666667,
+        "mean": 0.5989583333333334,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "baseline_mmr": {
+        "baseline_accuracy": 0.041666666666666664,
+        "high": 0.9375,
+        "low": 0.7916666666666666,
+        "mean": 0.8697916666666666,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "baseline_none": {
+        "baseline_accuracy": 0.0,
+        "high": 0.9583333333333334,
+        "low": 0.8541666666666666,
+        "mean": 0.9114583333333334,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "baseline_random": {
+        "baseline_accuracy": 0.0,
+        "high": 0.9583333333333334,
+        "low": 0.8541666666666666,
+        "mean": 0.9114583333333334,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "baseline_semantic": {
+        "baseline_accuracy": 0.020833333333333332,
+        "high": 0.9479166666666666,
+        "low": 0.8229166666666666,
+        "mean": 0.890625,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.0007999200079992001
+      },
+      "matched_first_k": {
+        "baseline_accuracy": 0.041666666666666664,
+        "high": 0.9375,
+        "low": 0.7916666666666666,
+        "mean": 0.8697916666666666,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05
+      },
+      "matched_learned_reranker": {
+        "baseline_accuracy": 0.6041666666666666,
+        "high": 0.453125,
+        "low": 0.16666666666666666,
+        "mean": 0.3072916666666667,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05
+      },
+      "matched_mmr": {
+        "baseline_accuracy": 0.020833333333333332,
+        "high": 0.9427083333333334,
+        "low": 0.828125,
+        "mean": 0.890625,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05
+      },
+      "matched_random": {
+        "baseline_accuracy": 0.005208333333333333,
+        "high": 0.953125,
+        "low": 0.8489583333333334,
+        "mean": 0.90625,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05
+      },
+      "matched_semantic": {
+        "baseline_accuracy": 0.078125,
+        "high": 0.90625,
+        "low": 0.75,
+        "mean": 0.8333333333333334,
+        "n": 48,
+        "n_worlds": 48,
+        "p": 9.999000099990002e-05
+      }
+    },
+    "gate": "G4",
+    "note": "primary comparator baseline is frozen in the lock before confirmation (no post-hoc winner selection); all baseline contrasts reported with Holm adjustment",
+    "policy_accuracy": 0.9114583333333334,
+    "primary": {
+      "baseline_accuracy": 0.3125,
+      "high": 0.7447916666666666,
+      "low": 0.4479166666666667,
+      "mean": 0.5989583333333334,
+      "n": 48,
+      "n_worlds": 48,
+      "p": 9.999000099990002e-05,
+      "p_holm": 0.0007999200079992001
+    },
+    "status": "PASS",
+    "strongest_baseline": "baseline_learned_reranker",
+    "threshold_pp": 0.03
+  },
+  "G5": {
+    "cells": {
+      "arithmetic:Claude-5-opus": {
+        "g2": {
+          "high": 0.08186115660820603,
+          "low": 0.0513873788856737,
+          "mean": 0.06732966163904411,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 1.0,
+          "low": 0.8125,
+          "mean": 0.9375,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003
+        }
+      },
+      "arithmetic:GPT-5.4": {
+        "g2": {
+          "high": 0.00605630737148154,
+          "low": -0.10490086165233642,
+          "mean": -0.047142377582024296,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 0.9574042595740426,
+          "p_holm": 0.9574042595740426,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 1.0,
+          "low": 0.75,
+          "mean": 0.90625,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003
+        }
+      },
+      "graph:Claude-5-opus": {
+        "g2": {
+          "high": 0.5406498096610781,
+          "low": 0.29272987707561554,
+          "mean": 0.4276519435690445,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 1.0,
+          "low": 0.8125,
+          "mean": 0.9375,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003
+        }
+      },
+      "graph:GPT-5.4": {
+        "g2": {
+          "high": 0.494598765438371,
+          "low": 0.21040398129049562,
+          "mean": 0.3524868313206203,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 1.0,
+          "low": 0.8125,
+          "mean": 0.9375,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 9.999000099990002e-05,
+          "p_holm": 0.00019998000199980003
+        }
+      },
+      "routing:Claude-5-opus": {
+        "g2": {
+          "high": 0.1196445192626302,
+          "low": 0.015468330210353971,
+          "mean": 0.06489516556979386,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 0.0046995300469953,
+          "p_holm": 0.0093990600939906,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 0.03125,
+          "low": -0.34375,
+          "mean": -0.15625,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 0.9657034296570343,
+          "p_holm": 0.9657034296570343
+        }
+      },
+      "routing:GPT-5.4": {
+        "g2": {
+          "high": 0.056232048210922855,
+          "low": -0.007733877274704913,
+          "mean": 0.02526564151140443,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 0.0663933606639336,
+          "p_holm": 0.1327867213278672,
+          "zero_denominator_worlds": []
+        },
+        "g4": {
+          "baseline_condition": "baseline_learned_reranker",
+          "high": 0.25,
+          "low": -0.15625,
+          "mean": 0.03125,
+          "n": 16,
+          "n_worlds": 16,
+          "p": 0.45545445455454453,
+          "p_holm": 0.45545445455454453
+        }
+      }
+    },
+    "gate": "G5",
+    "graph_positive_both_models": true,
+    "n_models": 2,
+    "noninferiority_ok": false,
+    "noninferiority_pp": 0.02,
+    "note": "requires positive adjusted G2 and G4 evidence in withheld graph family for each frozen model identity and no cell below -2pp",
+    "status": "FAIL"
+  },
+  "G6": {
+    "curve_mae_by_cell": {
+      "confa7201|Claude-5-opus": {
+        "length_count": 0.2032030980453756,
+        "saturation": 0.09211767734626734,
+        "theory": 0.10046272564457409
+      },
+      "confa7201|GPT-5.4": {
+        "length_count": 0.20189482375825135,
+        "saturation": 0.13446821570420386,
+        "theory": 0.0864454650155536
+      },
+      "confa7202|Claude-5-opus": {
+        "length_count": 0.20495622121299645,
+        "saturation": 0.09211767734626734,
+        "theory": 0.10029053915253514
+      },
+      "confa7202|GPT-5.4": {
+        "length_count": 0.20494935182307486,
+        "saturation": 0.13446821570420386,
+        "theory": 0.08425972585992893
+      },
+      "confa7203|Claude-5-opus": {
+        "length_count": 0.2169610534564186,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09557321076493469
+      },
+      "confa7203|GPT-5.4": {
+        "length_count": 0.24149535604321284,
+        "saturation": 0.15375562674560078,
+        "theory": 0.1201676612531048
+      },
+      "confa7204|Claude-5-opus": {
+        "length_count": 0.2124701522873286,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09713224961757314
+      },
+      "confa7204|GPT-5.4": {
+        "length_count": 0.2328240059547232,
+        "saturation": 0.1516992801341225,
+        "theory": 0.12090988943157249
+      },
+      "confa7205|Claude-5-opus": {
+        "length_count": 0.2668723614152944,
+        "saturation": 0.14140501220561696,
+        "theory": 0.14018585332442338
+      },
+      "confa7205|GPT-5.4": {
+        "length_count": 0.20539894098922445,
+        "saturation": 0.13446821570420386,
+        "theory": 0.08049225254228852
+      },
+      "confa7206|Claude-5-opus": {
+        "length_count": 0.21548558303596074,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09783007200178417
+      },
+      "confa7206|GPT-5.4": {
+        "length_count": 0.23418149446640887,
+        "saturation": 0.1516992801341225,
+        "theory": 0.12119305909216832
+      },
+      "confa7207|Claude-5-opus": {
+        "length_count": 0.229605720662036,
+        "saturation": 0.09211767734626734,
+        "theory": 0.08702723333391012
+      },
+      "confa7207|GPT-5.4": {
+        "length_count": 0.2309833321274284,
+        "saturation": 0.1483636262988212,
+        "theory": 0.11656331785269385
+      },
+      "confa7208|Claude-5-opus": {
+        "length_count": 0.26951199632827516,
+        "saturation": 0.20291727863919257,
+        "theory": 0.2089657228511983
+      },
+      "confa7208|GPT-5.4": {
+        "length_count": 0.3046833455630812,
+        "saturation": 0.2455358878919056,
+        "theory": 0.1936681168421239
+      },
+      "confa7209|Claude-5-opus": {
+        "length_count": 0.20080199898112913,
+        "saturation": 0.09211767734626734,
+        "theory": 0.10468910312999606
+      },
+      "confa7209|GPT-5.4": {
+        "length_count": 0.28762450266295697,
+        "saturation": 0.22888967492146658,
+        "theory": 0.26717138788798006
+      },
+      "confa7210|Claude-5-opus": {
+        "length_count": 0.2116419283849302,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09823388728940126
+      },
+      "confa7210|GPT-5.4": {
+        "length_count": 0.21606579692832842,
+        "saturation": 0.17076132235571298,
+        "theory": 0.2349159479269679
+      },
+      "confa7211|Claude-5-opus": {
+        "length_count": 0.22209796421061861,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09186237510259149
+      },
+      "confa7211|GPT-5.4": {
+        "length_count": 0.2596114658041897,
+        "saturation": 0.16765103734021813,
+        "theory": 0.1558733202788817
+      },
+      "confa7212|Claude-5-opus": {
+        "length_count": 0.22344666974744337,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09089926351304527
+      },
+      "confa7212|GPT-5.4": {
+        "length_count": 0.3986588061559154,
+        "saturation": 0.3016762949069408,
+        "theory": 0.33504227743107173
+      },
+      "confa7213|Claude-5-opus": {
+        "length_count": 0.2154630416398704,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09170506249633019
+      },
+      "confa7213|GPT-5.4": {
+        "length_count": 0.2633979508312388,
+        "saturation": 0.17098669117551946,
+        "theory": 0.1571028892344615
+      },
+      "confa7214|Claude-5-opus": {
+        "length_count": 0.225444802869691,
+        "saturation": 0.09211767734626734,
+        "theory": 0.08965740174626641
+      },
+      "confa7214|GPT-5.4": {
+        "length_count": 0.32534681513726155,
+        "saturation": 0.22654224673107504,
+        "theory": 0.21158909632786788
+      },
+      "confa7215|Claude-5-opus": {
+        "length_count": 0.20805404364833746,
+        "saturation": 0.09211767734626734,
+        "theory": 0.09753088549099913
+      },
+      "confa7215|GPT-5.4": {
+        "length_count": 0.21471840747644205,
+        "saturation": 0.17076132235571298,
+        "theory": 0.23452624154837137
+      },
+      "confa7216|Claude-5-opus": {
+        "length_count": 0.19944466123743174,
+        "saturation": 0.19973011693789194,
+        "theory": 0.20020152387945153
+      },
+      "confa7216|GPT-5.4": {
+        "length_count": 0.25725372177487704,
+        "saturation": 0.22271261032202083,
+        "theory": 0.2095633049390648
+      },
+      "confg7301|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7301|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confg7302|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7302|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7303|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7303|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7304|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7304|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confg7305|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7305|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7306|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7306|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7307|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7307|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confg7308|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7308|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7309|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7309|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7310|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7310|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confg7311|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7311|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7312|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7312|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7313|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7313|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confg7314|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7314|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7315|Claude-5-opus": {
+        "length_count": 0.4667532376692684,
+        "saturation": 0.0365673599317607,
+        "theory": 0.0018009934581390973
+      },
+      "confg7315|GPT-5.4": {
+        "length_count": 0.6468920163051652,
+        "saturation": 0.19578542503591442,
+        "theory": 0.011288452046978403
+      },
+      "confg7316|Claude-5-opus": {
+        "length_count": 0.3667252038296936,
+        "saturation": 0.02606635674425988,
+        "theory": 0.0016735509460920185
+      },
+      "confg7316|GPT-5.4": {
+        "length_count": 0.5385469842662817,
+        "saturation": 0.14812049587623194,
+        "theory": 0.009692645070348461
+      },
+      "confr7101|Claude-5-opus": {
+        "length_count": 0.13932542413979265,
+        "saturation": 0.07287404844290629,
+        "theory": 0.08103374400023237
+      },
+      "confr7101|GPT-5.4": {
+        "length_count": 0.4359017043761068,
+        "saturation": 0.3716288282897073,
+        "theory": 0.3303779268102206
+      },
+      "confr7102|Claude-5-opus": {
+        "length_count": 0.13619937024164003,
+        "saturation": 0.03121697470284708,
+        "theory": 0.05084889341826121
+      },
+      "confr7102|GPT-5.4": {
+        "length_count": 0.2333915151657215,
+        "saturation": 0.18849395401822522,
+        "theory": 0.14665863416960287
+      },
+      "confr7103|Claude-5-opus": {
+        "length_count": 0.13223031929630935,
+        "saturation": 0.03121697470284708,
+        "theory": 0.06541219377247692
+      },
+      "confr7103|GPT-5.4": {
+        "length_count": 0.27243310160010037,
+        "saturation": 0.2237081601283673,
+        "theory": 0.32727494660283873
+      },
+      "confr7104|Claude-5-opus": {
+        "length_count": 0.13360475982455014,
+        "saturation": 0.03121697470284708,
+        "theory": 0.06257721748664415
+      },
+      "confr7104|GPT-5.4": {
+        "length_count": 0.19064990544251378,
+        "saturation": 0.16925862514352746,
+        "theory": 0.12368931944416689
+      },
+      "confr7105|Claude-5-opus": {
+        "length_count": 0.13667715680636278,
+        "saturation": 0.03121697470284708,
+        "theory": 0.0502286304514984
+      },
+      "confr7105|GPT-5.4": {
+        "length_count": 0.18946027801799828,
+        "saturation": 0.1635755431178346,
+        "theory": 0.1579838741097667
+      },
+      "confr7106|Claude-5-opus": {
+        "length_count": 0.13416695624144975,
+        "saturation": 0.07287404844290629,
+        "theory": 0.08351777908432227
+      },
+      "confr7106|GPT-5.4": {
+        "length_count": 0.18857665913546776,
+        "saturation": 0.18597323917472636,
+        "theory": 0.09187702893770909
+      },
+      "confr7107|Claude-5-opus": {
+        "length_count": 0.13911780265391055,
+        "saturation": 0.03121697470284708,
+        "theory": 0.049076196313732355
+      },
+      "confr7107|GPT-5.4": {
+        "length_count": 0.2573320913198881,
+        "saturation": 0.20238936461284257,
+        "theory": 0.11786662105533813
+      },
+      "confr7108|Claude-5-opus": {
+        "length_count": 0.12160438968761575,
+        "saturation": 0.03121697470284708,
+        "theory": 0.04795977200540012
+      },
+      "confr7108|GPT-5.4": {
+        "length_count": 0.24422924211639646,
+        "saturation": 0.23584571270458904,
+        "theory": 0.1686364453386638
+      },
+      "confr7109|Claude-5-opus": {
+        "length_count": 0.18155058739192398,
+        "saturation": 0.08050430956219673,
+        "theory": 0.10780972468850986
+      },
+      "confr7109|GPT-5.4": {
+        "length_count": 0.20719213789259602,
+        "saturation": 0.16609625796133345,
+        "theory": 0.2743418472880383
+      },
+      "confr7110|Claude-5-opus": {
+        "length_count": 0.14102597413754114,
+        "saturation": 0.03121697470284708,
+        "theory": 0.05467570384510022
+      },
+      "confr7110|GPT-5.4": {
+        "length_count": 0.19494487609686503,
+        "saturation": 0.1488651935314148,
+        "theory": 0.26386504731723925
+      },
+      "confr7111|Claude-5-opus": {
+        "length_count": 0.1425048546112843,
+        "saturation": 0.03121697470284708,
+        "theory": 0.057637133297329814
+      },
+      "confr7111|GPT-5.4": {
+        "length_count": 0.254425856841646,
+        "saturation": 0.19106675102842327,
+        "theory": 0.19763055205982363
+      },
+      "confr7112|Claude-5-opus": {
+        "length_count": 0.21690536396096466,
+        "saturation": 0.12842960399846184,
+        "theory": 0.13484688325931288
+      },
+      "confr7112|GPT-5.4": {
+        "length_count": 0.22162638190617331,
+        "saturation": 0.1689675435646142,
+        "theory": 0.15971351827321648
+      },
+      "confr7113|Claude-5-opus": {
+        "length_count": 0.1663184969095234,
+        "saturation": 0.11798117786341604,
+        "theory": 0.12785161872269565
+      },
+      "confr7113|GPT-5.4": {
+        "length_count": 0.24891365288198994,
+        "saturation": 0.17999166855595078,
+        "theory": 0.18727773032145273
+      },
+      "confr7114|Claude-5-opus": {
+        "length_count": 0.12127283535834343,
+        "saturation": 0.03121697470284708,
+        "theory": 0.044101313759411356
+      },
+      "confr7114|GPT-5.4": {
+        "length_count": 0.11004484264200153,
+        "saturation": 0.13555935310879344,
+        "theory": 0.15229355966050917
+      },
+      "confr7115|Claude-5-opus": {
+        "length_count": 0.1705960988072922,
+        "saturation": 0.07632410412335683,
+        "theory": 0.08570014117882273
+      },
+      "confr7115|GPT-5.4": {
+        "length_count": 0.41664224880333234,
+        "saturation": 0.40819546139694857,
+        "theory": 0.313309693190186
+      },
+      "confr7116|Claude-5-opus": {
+        "length_count": 0.1696423721436019,
+        "saturation": 0.07816336496141751,
+        "theory": 0.09672906643675679
+      },
+      "confr7116|GPT-5.4": {
+        "length_count": 0.2208474915322394,
+        "saturation": 0.1738356865985046,
+        "theory": 0.22374951689271397
+      }
+    },
+    "curve_mae_comparators": {
+      "length_count": {
+        "high": 0.26623843518989865,
+        "low": 0.17993718378574652,
+        "mean": 0.22171473816477247,
+        "n": 96,
+        "n_cells": 96,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.00019998000199980003
+      },
+      "saturation": {
+        "high": 0.04668860157918112,
+        "low": 0.01843026300559388,
+        "mean": 0.03217552638146762,
+        "n": 96,
+        "n_cells": 96,
+        "p": 9.999000099990002e-05,
+        "p_holm": 0.00019998000199980003
+      }
+    },
+    "gate": "G6",
+    "note": "regret is policy_chosen minus diagnostic best tested activation size in the same public-prefix policy class; no global oracle",
+    "regret": {
+      "high": 0.11979166666666667,
+      "low": 0.041666666666666664,
+      "mean": 0.078125,
+      "n": 96,
+      "n_cells": 96,
+      "p": 0.00019998000199980003
+    },
+    "regret_by_cell": {
+      "confa7201|Claude-5-opus": 0.0,
+      "confa7201|GPT-5.4": 0.0,
+      "confa7202|Claude-5-opus": 0.0,
+      "confa7202|GPT-5.4": 0.0,
+      "confa7203|Claude-5-opus": 0.0,
+      "confa7203|GPT-5.4": 0.0,
+      "confa7204|Claude-5-opus": 0.0,
+      "confa7204|GPT-5.4": 0.0,
+      "confa7205|Claude-5-opus": 0.0,
+      "confa7205|GPT-5.4": 0.0,
+      "confa7206|Claude-5-opus": 0.0,
+      "confa7206|GPT-5.4": 0.0,
+      "confa7207|Claude-5-opus": 0.0,
+      "confa7207|GPT-5.4": 0.0,
+      "confa7208|Claude-5-opus": 0.0,
+      "confa7208|GPT-5.4": 0.0,
+      "confa7209|Claude-5-opus": 0.0,
+      "confa7209|GPT-5.4": 0.0,
+      "confa7210|Claude-5-opus": 0.0,
+      "confa7210|GPT-5.4": 0.5,
+      "confa7211|Claude-5-opus": 0.0,
+      "confa7211|GPT-5.4": 0.0,
+      "confa7212|Claude-5-opus": 0.0,
+      "confa7212|GPT-5.4": 0.0,
+      "confa7213|Claude-5-opus": 0.0,
+      "confa7213|GPT-5.4": 0.0,
+      "confa7214|Claude-5-opus": 0.0,
+      "confa7214|GPT-5.4": 0.0,
+      "confa7215|Claude-5-opus": 0.0,
+      "confa7215|GPT-5.4": 0.0,
+      "confa7216|Claude-5-opus": 0.0,
+      "confa7216|GPT-5.4": 0.0,
+      "confg7301|Claude-5-opus": 0.0,
+      "confg7301|GPT-5.4": 0.0,
+      "confg7302|Claude-5-opus": 0.0,
+      "confg7302|GPT-5.4": 0.0,
+      "confg7303|Claude-5-opus": 0.0,
+      "confg7303|GPT-5.4": 0.0,
+      "confg7304|Claude-5-opus": 0.0,
+      "confg7304|GPT-5.4": 0.0,
+      "confg7305|Claude-5-opus": 0.0,
+      "confg7305|GPT-5.4": 0.0,
+      "confg7306|Claude-5-opus": 0.0,
+      "confg7306|GPT-5.4": 0.0,
+      "confg7307|Claude-5-opus": 0.0,
+      "confg7307|GPT-5.4": 0.0,
+      "confg7308|Claude-5-opus": 0.0,
+      "confg7308|GPT-5.4": 0.0,
+      "confg7309|Claude-5-opus": 0.0,
+      "confg7309|GPT-5.4": 0.0,
+      "confg7310|Claude-5-opus": 0.0,
+      "confg7310|GPT-5.4": 0.0,
+      "confg7311|Claude-5-opus": 0.0,
+      "confg7311|GPT-5.4": 0.0,
+      "confg7312|Claude-5-opus": 0.0,
+      "confg7312|GPT-5.4": 0.0,
+      "confg7313|Claude-5-opus": 0.0,
+      "confg7313|GPT-5.4": 0.0,
+      "confg7314|Claude-5-opus": 0.0,
+      "confg7314|GPT-5.4": 0.0,
+      "confg7315|Claude-5-opus": 0.0,
+      "confg7315|GPT-5.4": 0.0,
+      "confg7316|Claude-5-opus": 0.0,
+      "confg7316|GPT-5.4": 0.0,
+      "confr7101|Claude-5-opus": 0.5,
+      "confr7101|GPT-5.4": 1.0,
+      "confr7102|Claude-5-opus": 0.0,
+      "confr7102|GPT-5.4": 0.5,
+      "confr7103|Claude-5-opus": 0.0,
+      "confr7103|GPT-5.4": 0.0,
+      "confr7104|Claude-5-opus": 0.0,
+      "confr7104|GPT-5.4": 0.0,
+      "confr7105|Claude-5-opus": 0.0,
+      "confr7105|GPT-5.4": 0.0,
+      "confr7106|Claude-5-opus": 0.5,
+      "confr7106|GPT-5.4": 0.0,
+      "confr7107|Claude-5-opus": 0.0,
+      "confr7107|GPT-5.4": 0.5,
+      "confr7108|Claude-5-opus": 0.0,
+      "confr7108|GPT-5.4": 0.0,
+      "confr7109|Claude-5-opus": 0.0,
+      "confr7109|GPT-5.4": 0.0,
+      "confr7110|Claude-5-opus": 0.0,
+      "confr7110|GPT-5.4": 0.0,
+      "confr7111|Claude-5-opus": 0.0,
+      "confr7111|GPT-5.4": 0.5,
+      "confr7112|Claude-5-opus": 1.0,
+      "confr7112|GPT-5.4": 0.0,
+      "confr7113|Claude-5-opus": 0.5,
+      "confr7113|GPT-5.4": 0.0,
+      "confr7114|Claude-5-opus": 0.0,
+      "confr7114|GPT-5.4": 0.5,
+      "confr7115|Claude-5-opus": 0.5,
+      "confr7115|GPT-5.4": 0.5,
+      "confr7116|Claude-5-opus": 0.5,
+      "confr7116|GPT-5.4": 0.0
+    },
+    "regret_threshold_pp": 0.02,
+    "shapes": {
+      "cells": {
+        "confa7201|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7201|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7202|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7202|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7203|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7203|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7204|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7204|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7205|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7205|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7206|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7206|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7207|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7207|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7208|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 1.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7208|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 1.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7209|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7209|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 0.0,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7210|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7210|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7211|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7211|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7212|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7212|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 0.5,
+            "24": 0.0,
+            "32": 0.5,
+            "48": 0.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7213|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7213|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7214|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7214|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7215|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confa7215|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7216|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confa7216|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.5,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confg7301|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7301|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7302|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7302|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7303|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7303|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7304|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7304|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7305|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7305|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7306|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7306|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7307|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7307|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7308|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7308|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7309|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7309|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7310|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7310|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7311|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7311|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7312|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7312|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7313|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7313|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7314|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7314|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7315|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7315|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 1.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7316|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confg7316|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7101|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7101|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 0.0,
+            "24": 0.5,
+            "32": 0.0,
+            "48": 0.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7102|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7102|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7103|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7103|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 0.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7104|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7104|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 1.0,
+            "16": 0.5,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7105|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7105|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7106|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7106|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "plateau"
+        },
+        "confr7107|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7107|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7108|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7108|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 0.5,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7109|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7109|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7110|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7110|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7111|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7111|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 0.5,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7112|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7112|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 0.5,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7113|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 0.5,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7113|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7114|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7114|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.5,
+            "12": 0.5,
+            "16": 0.5,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "plateau"
+        },
+        "confr7115|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 0.5,
+            "16": 1.0,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7115|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 0.0,
+            "12": 0.0,
+            "16": 0.0,
+            "24": 0.5,
+            "32": 0.5,
+            "48": 0.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7116|Claude-5-opus": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 0.5,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 1.0
+          },
+          "shape": "nonmonotone"
+        },
+        "confr7116|GPT-5.4": {
+          "curve": {
+            "0": 0.0,
+            "2": 0.0,
+            "4": 0.0,
+            "8": 1.0,
+            "12": 1.0,
+            "16": 0.5,
+            "24": 1.0,
+            "32": 1.0,
+            "48": 0.5
+          },
+          "shape": "nonmonotone"
+        }
+      },
+      "counts": {
+        "nonmonotone": 32,
+        "plateau": 64
+      }
+    },
+    "status": "FAIL"
+  }
+}

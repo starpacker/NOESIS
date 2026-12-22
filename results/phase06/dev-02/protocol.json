@@ -1,0 +1,46 @@
+{
+  "activation_curve_sizes": [
+    0,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "baseline_commit": "cb873119b9e9212f1cb60be9ba86a4cf5a6f62ac",
+  "bootstrap_resamples": 10000,
+  "contract": "GOAL_06.md",
+  "fitting": "logistic compact law; comparators additive,length_count,saturation,flexible,constant",
+  "intervention_grid": "core; near/far/neutral at 4,8,16,24,32,48; competing at 4,8; incorrect_1",
+  "max_output": 4096,
+  "max_prompt_bytes": 16000,
+  "model_names": [
+    "Claude-5-opus",
+    "GPT-5.4"
+  ],
+  "models": {
+    "Claude-5-opus": {
+      "max_output": 4096,
+      "model": "Claude-5-opus",
+      "served": "Claude-5-opus",
+      "temperature": 0
+    },
+    "GPT-5.4": {
+      "max_output": 4096,
+      "model": "GPT-5.4",
+      "served": "GPT-5.4",
+      "temperature": 0
+    }
+  },
+  "orders": [
+    "core_first",
+    "reverse"
+  ],
+  "primary_endpoint": "exact task success",
+  "purpose": "development theory fitting and policy calibration only",
+  "split": "development",
+  "study": "phase06-development"
+}

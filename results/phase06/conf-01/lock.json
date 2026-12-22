@@ -1,0 +1,683 @@
+{
+  "abstain_below": null,
+  "baseline_commit": "cb873119b9e9212f1cb60be9ba86a4cf5a6f62ac",
+  "bootstrap_resamples": 10000,
+  "calibration": {
+    "dev_run_id": "dev-02",
+    "l2_regularization": {
+      "additive": 1.0,
+      "constant": 1.0,
+      "flexible": 0.5,
+      "length_count": 1.0,
+      "saturation": 1.0,
+      "theory": 1.0
+    },
+    "n_development_worlds": 12,
+    "no_confirmation_usage": true,
+    "objective": "fit routing+arithmetic development intervention outcomes; policy near_tolerance selected on fit families only",
+    "policy_calibration": {
+      "choices_hist": {
+        "10": 7,
+        "16": 2,
+        "20": 1,
+        "24": 1,
+        "48": 1,
+        "8": 4
+      },
+      "dev_pairs": 16,
+      "max_chosen": 48,
+      "mean_chosen": 14.125,
+      "mean_chosen_by_family": {
+        "arithmetic": 10.75,
+        "routing": 17.5
+      },
+      "min_chosen": 8,
+      "near_tolerance": 0.05,
+      "realized_mean": 0.8125,
+      "realized_measured_n": 8,
+      "semantics_ok": 16,
+      "semantics_total": 16
+    }
+  },
+  "candidate_sizes": [
+    0,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "conditions": "core; near/far/neutral at 4,8,16,24,32,48; competing 4,8; incorrect_1; activation curve sizes",
+  "confirmation_run_id": "conf-01",
+  "contract": "GOAL_06.md",
+  "dev_run_id": "dev-02",
+  "exclusion_rules": {
+    "known_incorrect": "never included in primary policy contrast; incorrect_1 is diagnostic only",
+    "missing_rows": "never imputed; any missing primary row fails G0 and the affected gate is BLOCKED/INCONCLUSIVE",
+    "no_posthoc_exclusions": true,
+    "primary_rows": "only status==ok and valid reconstructed strict OUTPUT parse; parse failures count as 0 success and are audited separately",
+    "zero_denominator_brier": "worlds with comparator Brier == 0 are excluded from relative improvement and reported; absolute paired Brier is reported as sensitivity"
+  },
+  "exclusions": "status!=ok rows reported; missing rows audited, never imputed; parse failures count as 0 success and are audited; worlds with zero comparator Brier excluded from relative improvement and reported",
+  "feature_definitions": {
+    "comparators": {
+      "additive": [
+        "n_active",
+        "log_tokens",
+        "model_claude"
+      ],
+      "flexible": [
+        "n_active",
+        "n_active_norm",
+        "total_tokens",
+        "log_tokens",
+        "mean_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "n_relevant",
+        "n_applicable",
+        "n_near_false",
+        "n_far_false",
+        "n_onpath",
+        "n_offpath",
+        "coverage",
+        "match_fraction",
+        "near_fraction",
+        "far_fraction",
+        "ambiguity_norm",
+        "first_relevant",
+        "first_relevant_pos",
+        "sat_active",
+        "notes_fraction",
+        "known_incorrect_present",
+        "family_routing",
+        "family_arithmetic",
+        "family_graph",
+        "model_claude"
+      ],
+      "length_count": [
+        "log_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "model_claude"
+      ],
+      "saturation": [
+        "sat_active",
+        "coverage",
+        "model_claude"
+      ],
+      "theory": [
+        "coverage",
+        "family_routing",
+        "family_arithmetic",
+        "model_claude",
+        "mean_tokens",
+        "notes_fraction"
+      ]
+    },
+    "fit_families": [
+      "routing",
+      "arithmetic"
+    ],
+    "target_definition": "exact answer equality on explicit OUTPUT line",
+    "theory": [
+      "coverage",
+      "family_routing",
+      "family_arithmetic",
+      "model_claude",
+      "mean_tokens",
+      "notes_fraction"
+    ],
+    "withheld_family": "graph"
+  },
+  "g2_development_brier": {
+    "additive": 0.23129994700600423,
+    "constant": 0.1484420066271026,
+    "flexible": 0.05778765452246036,
+    "length_count": 0.23229969233237666,
+    "saturation": 0.06818066155731341,
+    "theory": 0.05762024649386255
+  },
+  "g2_strongest_comparator": "flexible",
+  "g4_baseline_conditions": [
+    "baseline_none",
+    "baseline_full",
+    "baseline_full_raw",
+    "baseline_random",
+    "baseline_first_k",
+    "baseline_semantic",
+    "baseline_mmr",
+    "baseline_learned_reranker"
+  ],
+  "g4_strongest_baseline": "learned_reranker",
+  "g6_curve_comparators": [
+    "saturation",
+    "length_count"
+  ],
+  "models": {
+    "Claude-5-opus": {
+      "max_output": 4096,
+      "model": "Claude-5-opus",
+      "served": "Claude-5-opus",
+      "temperature": 0
+    },
+    "GPT-5.4": {
+      "max_output": 4096,
+      "model": "GPT-5.4",
+      "served": "GPT-5.4",
+      "temperature": 0
+    }
+  },
+  "multiplicity": "Holm within each primary family",
+  "multiplicity_detail": {
+    "g1": "Holm over 6 matched-count contrasts (4,8,16,24,32,48) within the preregistered far-minus-neutral family",
+    "g2": "Holm over 5 eligible frozen comparators",
+    "g4": "Holm over strongest-baseline-selection contrasts (all 8 frozen baselines; strong matched-cardinality baselines also reported)",
+    "g5": "Holm within each transfer cell over the preregistered G2 and G4 tests",
+    "g6": "Holm over curve comparator MAE contrasts; regret compared to preregistered 0.02 upper-bound threshold"
+  },
+  "n_worlds_plan": 48,
+  "no_confirmation_tuning": true,
+  "policy": {
+    "cfg": {
+      "abstain_below": null,
+      "candidate_sizes": [
+        0,
+        2,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48
+      ],
+      "name": "theory",
+      "near_tolerance": 0.05,
+      "size": 8,
+      "theory_params": {
+        "_keys": [
+          "coverage",
+          "family_routing",
+          "family_arithmetic",
+          "model_claude",
+          "mean_tokens",
+          "notes_fraction"
+        ],
+        "coverage": 13.461906741476115,
+        "family_arithmetic": 0.8529619757312523,
+        "family_routing": -0.8529619757312522,
+        "intercept": -8.167214376684665,
+        "mean_tokens": -0.21456830758271897,
+        "model_claude": 2.0442026029899956,
+        "notes_fraction": -0.8739031554377182
+      }
+    },
+    "name": "theory"
+  },
+  "power": {
+    "causal_far16_minus_neutral16": {
+      "mean": 0.03125,
+      "n": 8,
+      "power": 0.146,
+      "sd": 0.24775780224127872
+    },
+    "dev_size_accuracy": {
+      "0": 0.0,
+      "12": 0.875,
+      "16": 0.875,
+      "2": 0.0,
+      "24": 0.875,
+      "32": 0.875,
+      "4": 0.25,
+      "48": 0.8958333333333334,
+      "8": 0.6041666666666666
+    },
+    "g2_relative_brier_vs_strongest": {
+      "mean": 0.07341122564717069,
+      "n": 12,
+      "power": 0.85225,
+      "sd": 0.16726341432632816
+    },
+    "g2_strongest_development_comparator": "flexible",
+    "mechanism_near16_minus_far16": {
+      "mean": 0.03125,
+      "n": 8,
+      "power": 0.19075,
+      "sd": 0.20863074009907004
+    },
+    "n_worlds_plan": 48,
+    "note": "development-only power approximation; confirmation worlds independent. Policy contrast is diagnostic activation-curve potential, not the confirmation policy observation.",
+    "policy_best_size_vs_8": {
+      "mean": 0.4375,
+      "n": 8,
+      "power": 0.9995,
+      "sd": 0.546906886825484
+    }
+  },
+  "predictor_params": {
+    "additive": {
+      "_keys": [
+        "n_active",
+        "log_tokens",
+        "model_claude"
+      ],
+      "intercept": -10.859776714797633,
+      "log_tokens": 2.185848227713124,
+      "model_claude": 1.424173292337465,
+      "n_active": -0.029588794135107174
+    },
+    "constant": {
+      "_keys": [],
+      "intercept": 0.7696759259259259
+    },
+    "flexible": {
+      "_keys": [
+        "n_active",
+        "n_active_norm",
+        "total_tokens",
+        "log_tokens",
+        "mean_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "n_relevant",
+        "n_applicable",
+        "n_near_false",
+        "n_far_false",
+        "n_onpath",
+        "n_offpath",
+        "coverage",
+        "match_fraction",
+        "near_fraction",
+        "far_fraction",
+        "ambiguity_norm",
+        "first_relevant",
+        "first_relevant_pos",
+        "sat_active",
+        "notes_fraction",
+        "known_incorrect_present",
+        "family_routing",
+        "family_arithmetic",
+        "family_graph",
+        "model_claude"
+      ],
+      "ambiguity_norm": 0.5884367609163046,
+      "coverage": 12.314558270724982,
+      "family_arithmetic": 0.6375797729624543,
+      "family_graph": 0.0,
+      "family_routing": -0.6375797729624547,
+      "far_fraction": 1.0684572083024109,
+      "first_relevant": 0.024184317150009647,
+      "first_relevant_pos": 0.5281353663939387,
+      "intercept": -9.661555461386117,
+      "known_incorrect_present": 1.025393476166745,
+      "log_tokens": 0.22258941468974694,
+      "match_fraction": 0.8028521255015986,
+      "mean_tokens": -0.23924829129730155,
+      "model_claude": 2.0826862903355474,
+      "n_active": -0.002837430142857903,
+      "n_active_norm": -0.14187150714289648,
+      "n_applicable": -0.019306983938818436,
+      "n_far_false": -0.01892945090644428,
+      "n_near_false": 3.3479150069415264e-05,
+      "n_notes": 0.01824939983707013,
+      "n_offpath": 0.0,
+      "n_onpath": 0.0,
+      "n_relevant": -0.019306983938818436,
+      "n_rules_or_edges": -0.010962914984795149,
+      "near_fraction": 0.14001975639713898,
+      "notes_fraction": -1.4478164775042097,
+      "sat_active": 2.0349751254237085,
+      "total_tokens": -0.0006185809388476642
+    },
+    "length_count": {
+      "_keys": [
+        "log_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "model_claude"
+      ],
+      "intercept": -10.981221163050764,
+      "log_tokens": 2.2177002737911926,
+      "model_claude": 1.4266235930622257,
+      "n_notes": -0.011478625984510374,
+      "n_rules_or_edges": -0.03608466743530323
+    },
+    "saturation": {
+      "_keys": [
+        "sat_active",
+        "coverage",
+        "model_claude"
+      ],
+      "coverage": 10.65429239437629,
+      "intercept": -11.039989571190358,
+      "model_claude": 1.971282248213445,
+      "sat_active": 2.037021301652532
+    },
+    "theory": {
+      "_keys": [
+        "coverage",
+        "family_routing",
+        "family_arithmetic",
+        "model_claude",
+        "mean_tokens",
+        "notes_fraction"
+      ],
+      "coverage": 13.461906741476115,
+      "family_arithmetic": 0.8529619757312523,
+      "family_routing": -0.8529619757312522,
+      "intercept": -8.167214376684665,
+      "mean_tokens": -0.21456830758271897,
+      "model_claude": 2.0442026029899956,
+      "notes_fraction": -0.8739031554377182
+    }
+  },
+  "primary_contrasts": {
+    "g1": "far_16 minus neutral_16 (harmful interference, negative direction) averaged across orders and models, Holm-adjusted over the six matched-count families, replicated in >=2 families for PASS",
+    "g2": "theory relative Brier improvement vs the strongest eligible frozen comparator (flexible, saturation, length_count, additive, constant) selected by development Brier before lock, on all confirmation rows",
+    "g3": "near_16 minus far_16 mechanism-discrimination contrast: positive direction is the applicability-confusion hypothesis (errors fail only one literal) and is tested against the pure length/count rival; the frozen compact theory predicts near ~= far and is not itself a mechanism claim. Also report compete_4 vs neutral_16 and matched-count contrasts; requires adjusted interval excluding zero and >=0.02",
+    "g4": "policy_chosen exact success vs the preregistered frozen baseline learned_reranker (strongest by construction and calibration information); all other frozen baselines (none, full, full_raw, random, first_k, semantic, mmr at size 8) and matched-cardinality baselines reported with Holm adjustment",
+    "g5": "G2/G4 separately in withheld graph family and each frozen model identity; noninferiority margin 0.02 for accuracy",
+    "g6": "theory activation curve MAE vs saturation and length/count curve comparators; regret upper bound <=0.02 vs diagnostic best tested activation size in the same matched-cardinality policy class"
+  },
+  "primary_estimands": [
+    "G1 far_16 - neutral_16 matched valid-knowledge intervention (harmful direction negative)",
+    "G2 relative Brier improvement of theory over strongest frozen comparator",
+    "G3 near_16 - far_16 mechanism-discrimination contrast vs pure load rival",
+    "G4 exact success difference of autonomous policy over strongest frozen baseline",
+    "G5 transfer in withheld graph family and both model identities",
+    "G6 activation curve MAE and regret vs diagnostic best tested size"
+  ],
+  "reranker_weights": {
+    "applicable": 4.1002997348871,
+    "family_arithmetic": 2.022985758952866,
+    "family_graph": 0.2615140511653588,
+    "family_routing": -2.5115276370448822,
+    "far_false": -1.9166482840993295,
+    "intercept": -5.180819125852152,
+    "is_edge": -0.04772196179918556,
+    "is_incorrect_public": -1.2245282462850264,
+    "is_note": -0.35630829647319595,
+    "is_priority1": 5.533105992198218,
+    "is_rule": 0.3915606906243753,
+    "near_false": -1.826834930074401,
+    "public_onpath": -0.7596653068557557,
+    "text_len_norm": -0.8227528271896255,
+    "token_overlap": 0.1976853931237657
+  },
+  "theory_params": {
+    "_keys": [
+      "coverage",
+      "family_routing",
+      "family_arithmetic",
+      "model_claude",
+      "mean_tokens",
+      "notes_fraction"
+    ],
+    "coverage": 13.461906741476115,
+    "family_arithmetic": 0.8529619757312523,
+    "family_routing": -0.8529619757312522,
+    "intercept": -8.167214376684665,
+    "mean_tokens": -0.21456830758271897,
+    "model_claude": 2.0442026029899956,
+    "notes_fraction": -0.8739031554377182
+  },
+  "theory_predicted_contrasts": {
+    "far16_minus_neutral16_mean": 0.0054729738062566,
+    "near16_minus_far16_mean": 0.003040269509716332,
+    "note": "development-world theory predictions without labels; frozen model predicts near ~= far and slightly positive far-neutral because neutral filler carries notes_fraction penalty. G1/G3 remain preregistered causal/mechanism hypotheses tested against data; the frozen model does not itself claim a large near-far gap."
+  },
+  "thresholds": {
+    "g1_meaningful_effect": 0.05,
+    "g2_relative_brier_improvement": 0.1,
+    "g3_meaningful_effect": 0.02,
+    "g4_exact_success_pp": 0.03,
+    "g5_noninferiority_pp": 0.02,
+    "g6_regret_pp": 0.02
+  },
+  "worlds": [
+    {
+      "family": "routing",
+      "public_digest": "955996ec8f6f1e85c8ff2c508db63f72ba87d024e66d91dab285a030b09ecfe4",
+      "world_id": "confr7101"
+    },
+    {
+      "family": "routing",
+      "public_digest": "95731a27c4387069000e8a640b87aa5dbe57d62d97cb6bf7808a1f6624f0077b",
+      "world_id": "confr7102"
+    },
+    {
+      "family": "routing",
+      "public_digest": "74669ad62427f29a3562c85c9f49d91c36a3815ca43e0630e03d790da00e6e78",
+      "world_id": "confr7103"
+    },
+    {
+      "family": "routing",
+      "public_digest": "3c4343b7797b6a5a64b857b7993d01d46c99084914f120bae1bf9541b0ebec9b",
+      "world_id": "confr7104"
+    },
+    {
+      "family": "routing",
+      "public_digest": "6a653600cc2fa5f7732a4c54d9a0e582e22de425913d0d2b281af09d82e08ec6",
+      "world_id": "confr7105"
+    },
+    {
+      "family": "routing",
+      "public_digest": "c52dd1f6eb7cc762ebdf943887a43334f7ae2dda102177ed1564b72e217f7276",
+      "world_id": "confr7106"
+    },
+    {
+      "family": "routing",
+      "public_digest": "a231f439d4ce87ae41f9967f24bdbcf5003ea0e16fcd988a61957d4f2bab6f79",
+      "world_id": "confr7107"
+    },
+    {
+      "family": "routing",
+      "public_digest": "f1b31e29c711d95f9de3430050b0c60d8d16bce1a45d779949a6f1fc6465ab07",
+      "world_id": "confr7108"
+    },
+    {
+      "family": "routing",
+      "public_digest": "beede6712f139d7de49ec4f6d1ed41bb2b3403bdabcd0a32347304c00545a962",
+      "world_id": "confr7109"
+    },
+    {
+      "family": "routing",
+      "public_digest": "c953d30c6896ddbfe1756994a27c8e4ac1a48468d2c6c1018ed819f6015d9e39",
+      "world_id": "confr7110"
+    },
+    {
+      "family": "routing",
+      "public_digest": "20b7a4ee625e4422971a6f772669d03312617c624704c351ebeeaaf793225f4b",
+      "world_id": "confr7111"
+    },
+    {
+      "family": "routing",
+      "public_digest": "b6103ac3cf41e33cc521926e88e547b0f253070037ab348fb991657b09b73659",
+      "world_id": "confr7112"
+    },
+    {
+      "family": "routing",
+      "public_digest": "5c096124270490da517cf6a3962c5947956c3f18405a5d050b4d6d65e57086bf",
+      "world_id": "confr7113"
+    },
+    {
+      "family": "routing",
+      "public_digest": "b0f4122e700728b35f327c030bda9c98de7b681de769f75802a8f042f21551d8",
+      "world_id": "confr7114"
+    },
+    {
+      "family": "routing",
+      "public_digest": "574e7ed40eee7a6fd542b98c737af67dc646da7f6cd21464e179477fa1400b9a",
+      "world_id": "confr7115"
+    },
+    {
+      "family": "routing",
+      "public_digest": "b67fd844f40a3315834240eb6d0d50e0b7b4698bab514d763c0b93be592aefe1",
+      "world_id": "confr7116"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "508d9606777bcaeb9ea3d1d97adf5f8ff2ebc41a21bad29de757b08de6865f86",
+      "world_id": "confa7201"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "a01d3626a11292277f3f6e2c3a56caf7326398a17675482aafa1fd7b2abc5b24",
+      "world_id": "confa7202"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "5945123ec1876a932e5815060b8724d78f0d62b2fdda5419ff75a7cd099b39d9",
+      "world_id": "confa7203"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "3f86beadbd4e8a7eef1e318beffe577da30696c3e1d646d63f0c3ec2c660b0df",
+      "world_id": "confa7204"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "9d57be7fe1b6feaafe8baf0e74bc3ac3af2f897b85344ed8ec7ce09e858fa9a2",
+      "world_id": "confa7205"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "c76eb17bd09d954da179f29b2cbdce0cb66fd433c07a1417bca607b91bf81e37",
+      "world_id": "confa7206"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "e1404851065293ff3b5e22f29ed76d4fc916014b1847dc96b64d9aae88b19a00",
+      "world_id": "confa7207"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "979ebd1cbdd09d26e86dfd5149c41c3615092128ed2f19fa1ea5168851fc38c9",
+      "world_id": "confa7208"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "9730b419037e785e52fb4309e4f925671ba5f84f7f8b7e05d0fc59df95b4385c",
+      "world_id": "confa7209"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "acd88a4fb8c852fecc81e30ae030258b2ead6df2e13671f13d141791d7cdfff9",
+      "world_id": "confa7210"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "b53df68f260b8fbf395516d9ff6c4ee3ae109c76ea52524c26f5a12a2980289c",
+      "world_id": "confa7211"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "7472b88a6dc1b7139f563e9c82393df8f49a6ee2903673d0d6d2c9ed4cc48c57",
+      "world_id": "confa7212"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "523db98ec5d4d32bdde8ea6c1a993f9aef84fc7e69fb666a8c2f03cc868734da",
+      "world_id": "confa7213"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "63c2eb0fc95d9d07cc64a45661ba8f63bae5a7e2876c94f5ebd58b402ce08ff6",
+      "world_id": "confa7214"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "d6e54cab9483f4b1b22a89d1ed3b5a7bb0ea76c43660415b98c92a605292adc1",
+      "world_id": "confa7215"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "ab56d203d3da0288f77f14e1166f4b98f649cc97c8e9bac6f17a7385a634f459",
+      "world_id": "confa7216"
+    },
+    {
+      "family": "graph",
+      "public_digest": "05c22e2559b7b2e6b6ef414a8c7523c802e3094afc9f899f9d625d52fe45fec1",
+      "world_id": "confg7301"
+    },
+    {
+      "family": "graph",
+      "public_digest": "cdd4e76154602bd2da04617e35e3c38cc514be5fc96c5a1ad7457e86c50b35e7",
+      "world_id": "confg7302"
+    },
+    {
+      "family": "graph",
+      "public_digest": "1dbbe11b657390ff80f299cbe5d904b9a33e1d9a68d1b9f0e7130870263a7368",
+      "world_id": "confg7303"
+    },
+    {
+      "family": "graph",
+      "public_digest": "a5b974920bccc280cdece734229454e77b6ba452608901c45a36632ea0100737",
+      "world_id": "confg7304"
+    },
+    {
+      "family": "graph",
+      "public_digest": "5d94422f37075f88cb7e2ee1c947e1e1b205523961534a2408710d936dc1f087",
+      "world_id": "confg7305"
+    },
+    {
+      "family": "graph",
+      "public_digest": "eb15d9ff1bbaf9c0487c93d68bea4b7caa49f75417e49306c5be2ce9595fc90a",
+      "world_id": "confg7306"
+    },
+    {
+      "family": "graph",
+      "public_digest": "492239a8008c05cf29e17c312d3c558d67a6f83d5aa9e2a5688703fa5e41107f",
+      "world_id": "confg7307"
+    },
+    {
+      "family": "graph",
+      "public_digest": "7cbfb800a2f9baa9d9aa2115bba0e3212c1a4c6af8b3cbcc2b62fd9898fcbf07",
+      "world_id": "confg7308"
+    },
+    {
+      "family": "graph",
+      "public_digest": "dba296f66218b7304b026aa136b4e6cd7ae622c3808bc3025ff7bd75dafbdbac",
+      "world_id": "confg7309"
+    },
+    {
+      "family": "graph",
+      "public_digest": "7e19376e88b07368c8a38470ee1e615f5ce080cfc9205e9f782eec40f7be33b4",
+      "world_id": "confg7310"
+    },
+    {
+      "family": "graph",
+      "public_digest": "2944568ff4c91cd5bd381da240490594cd5ae8306f2528de73a88f2741fdc2cf",
+      "world_id": "confg7311"
+    },
+    {
+      "family": "graph",
+      "public_digest": "dab85ce8f9c7cd6b85f6ad66566fe585a46ba9a1456e527ef89252f71c0ff910",
+      "world_id": "confg7312"
+    },
+    {
+      "family": "graph",
+      "public_digest": "10453be87ea8625de9a8ac922e82bac1d25d04db224e8a66f5a3f47523da62f9",
+      "world_id": "confg7313"
+    },
+    {
+      "family": "graph",
+      "public_digest": "88b7787a9170e5647deedb46ce247ea5fcf2aafab0987eeae9620b6380b98f97",
+      "world_id": "confg7314"
+    },
+    {
+      "family": "graph",
+      "public_digest": "bbcb48dd7d08541b370e700f7053ebc733d82987909247b103902347bf65b0d0",
+      "world_id": "confg7315"
+    },
+    {
+      "family": "graph",
+      "public_digest": "57438c7d0c6afdd42569e09d1b0e8fc179287ebc147abdbcc22357fbb32bc43a",
+      "world_id": "confg7316"
+    }
+  ]
+}

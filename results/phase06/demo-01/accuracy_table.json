@@ -1,0 +1,50 @@
+{
+  "demoa8102|Claude-5-opus": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 0,
+    "baseline_full": 1,
+    "core": 1,
+    "policy_chosen": 1
+  },
+  "demoa8102|GPT-5.4": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 0,
+    "baseline_full": 1,
+    "core": 1,
+    "policy_chosen": 1
+  },
+  "demog8103|Claude-5-opus": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 1,
+    "baseline_full": 1,
+    "core": 1,
+    "policy_chosen": 1
+  },
+  "demog8103|GPT-5.4": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 1,
+    "baseline_full": 1,
+    "core": 1,
+    "policy_chosen": 1
+  },
+  "demor8101|Claude-5-opus": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 1,
+    "baseline_full": 1,
+    "core": 1,
+    "policy_chosen": 1
+  },
+  "demor8101|GPT-5.4": {
+    "act_16": 1,
+    "act_24": 1,
+    "act_8": 1,
+    "baseline_full": 0,
+    "core": 1,
+    "policy_chosen": 0
+  }
+}
