@@ -1,0 +1,26 @@
+{
+  "audit": {
+    "duplicate_labels": 0,
+    "missing_expected": 0,
+    "n_failed": 0,
+    "n_ok": 7584,
+    "n_parse_failures": 325,
+    "n_rows": 7584,
+    "parsed_mismatch": 0,
+    "raw_digest_mismatch": 0,
+    "raw_invalid": 0,
+    "raw_missing": 0,
+    "raw_verified": 7584,
+    "score_mismatch": 0
+  },
+  "figures": [
+    "fig1_primary_contrasts",
+    "fig2_predictor_brier",
+    "fig3_activation_curves",
+    "fig4_interventions",
+    "fig5_policy_vs_baselines",
+    "fig6_transfer_cells",
+    "fig7_curve_shapes"
+  ],
+  "run_id": "conf-02"
+}

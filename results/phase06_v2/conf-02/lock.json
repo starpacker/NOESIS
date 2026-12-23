@@ -1,0 +1,973 @@
+{
+  "abstain_below": null,
+  "baseline_commit": "cb873119b9e9212f1cb60be9ba86a4cf5a6f62ac",
+  "bootstrap_resamples": 10000,
+  "calibration": {
+    "dev_run_id": "dev-03",
+    "l2_regularization": {
+      "additive": 1.0,
+      "constant": 1.0,
+      "flexible": 0.5,
+      "length_count": 1.0,
+      "saturation": 1.0,
+      "theory": 1.0
+    },
+    "n_development_worlds": 12,
+    "no_confirmation_usage": true,
+    "objective": "fit routing+arithmetic+conversion development intervention outcomes; withheld chain_conversion never consulted; policy near_tolerance selected on fit families only",
+    "policy_calibration": {
+      "choices_hist": {
+        "1": 6,
+        "12": 6,
+        "32": 6
+      },
+      "dev_pairs": 18,
+      "max_chosen": 32,
+      "mean_chosen": 15.0,
+      "mean_chosen_by_family": {
+        "arithmetic": 32.0,
+        "conversion": 1.0,
+        "routing": 12.0
+      },
+      "min_chosen": 1,
+      "near_tolerance": 0.1,
+      "realized_mean": 0.6666666666666666,
+      "realized_n": 12,
+      "semantics_ok": 18,
+      "semantics_total": 18
+    }
+  },
+  "candidate_sizes": [
+    0,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "conditions": "core; near/far/neutral at 4,8,16,24,32,48; competing 4,8; incorrect_1; activation curve sizes",
+  "confirmation_run_id": "conf-02",
+  "contract": "GOAL_06.md",
+  "dev_run_id": "dev-03",
+  "exclusion_rules": {
+    "known_incorrect": "never included in primary policy contrast; incorrect_1 is diagnostic only",
+    "missing_rows": "never imputed; any missing primary row fails G0 and the affected gate is BLOCKED/INCONCLUSIVE",
+    "no_posthoc_exclusions": true,
+    "primary_rows": "only status==ok and valid reconstructed strict OUTPUT parse; parse failures count as 0 success and are audited separately",
+    "zero_denominator_brier": "worlds with comparator Brier == 0 are excluded from relative improvement and reported; absolute paired Brier is reported as sensitivity"
+  },
+  "exclusions": "status!=ok rows reported; missing rows audited, never imputed; parse failures count as 0 success and are audited; worlds with zero comparator Brier excluded from relative improvement and reported",
+  "family_roles": {
+    "arithmetic": "fit",
+    "chain_conversion": "withheld",
+    "conversion": "fit",
+    "graph": "diagnostic",
+    "routing": "fit"
+  },
+  "feature_definitions": {
+    "comparators": {
+      "additive": [
+        "n_active",
+        "log_tokens",
+        "model_claude"
+      ],
+      "flexible": [
+        "n_active",
+        "n_active_norm",
+        "total_tokens",
+        "log_tokens",
+        "mean_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "n_relevant",
+        "n_applicable",
+        "n_near_false",
+        "n_far_false",
+        "n_onpath",
+        "n_offpath",
+        "coverage",
+        "match_fraction",
+        "near_fraction",
+        "far_fraction",
+        "ambiguity_norm",
+        "first_relevant",
+        "first_relevant_pos",
+        "sat_active",
+        "notes_fraction",
+        "known_incorrect_present",
+        "family_routing",
+        "family_arithmetic",
+        "family_conversion",
+        "family_chain_conversion",
+        "family_graph",
+        "model_claude"
+      ],
+      "length_count": [
+        "log_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "model_claude"
+      ],
+      "saturation": [
+        "sat_active",
+        "coverage",
+        "model_claude"
+      ],
+      "theory": [
+        "coverage",
+        "family_routing",
+        "family_arithmetic",
+        "model_claude",
+        "mean_tokens",
+        "notes_fraction"
+      ]
+    },
+    "family_roles": {
+      "arithmetic": "fit",
+      "chain_conversion": "withheld",
+      "conversion": "fit",
+      "graph": "diagnostic",
+      "routing": "fit"
+    },
+    "fit_families": [
+      "routing",
+      "arithmetic",
+      "conversion"
+    ],
+    "target_definition": "exact answer equality on explicit OUTPUT line",
+    "theory": [
+      "coverage",
+      "family_routing",
+      "family_arithmetic",
+      "model_claude",
+      "mean_tokens",
+      "notes_fraction"
+    ],
+    "withheld_family": "chain_conversion"
+  },
+  "fit_families": [
+    "routing",
+    "arithmetic",
+    "conversion"
+  ],
+  "g2_development_brier": {
+    "additive": 0.21963304019057256,
+    "constant": 0.22256621615249392,
+    "flexible": 0.12659570845783233,
+    "length_count": 0.2193645425235404,
+    "saturation": 0.14433725824934773,
+    "theory": 0.12791858567581865
+  },
+  "g2_development_brier_withheld": {
+    "additive": 0.1419896816517885,
+    "constant": 0.14191712659171424,
+    "flexible": 0.021996729009406836,
+    "length_count": 0.14095780524669657,
+    "saturation": 0.06781843088843918,
+    "theory": 0.03292593193773477
+  },
+  "g2_strongest_comparator": "flexible",
+  "g4_baseline_conditions": [
+    "baseline_none",
+    "baseline_full",
+    "baseline_full_raw",
+    "baseline_random",
+    "baseline_first_k",
+    "baseline_semantic",
+    "baseline_mmr",
+    "baseline_learned_reranker"
+  ],
+  "g4_strongest_baseline": "learned_reranker",
+  "g6_curve_comparators": [
+    "saturation",
+    "length_count"
+  ],
+  "max_prompt_bytes": 16000,
+  "models": {
+    "Claude-5-opus": {
+      "max_output": 4096,
+      "model": "Claude-5-opus",
+      "served": "Claude-5-opus",
+      "temperature": 0
+    },
+    "GPT-5.4": {
+      "max_output": 4096,
+      "model": "GPT-5.4",
+      "served": "GPT-5.4",
+      "temperature": 0
+    }
+  },
+  "multiplicity": "Holm within each primary family",
+  "multiplicity_detail": {
+    "g1": "Holm over 6 matched-count contrasts (4,8,16,24,32,48) within the preregistered far-minus-neutral family",
+    "g2": "Holm over 5 eligible frozen comparators",
+    "g4": "Holm over strongest-baseline-selection contrasts (all 8 frozen baselines; strong matched-cardinality baselines also reported)",
+    "g5": "Holm within each transfer cell over the preregistered G2 and G4 tests",
+    "g6": "Holm over curve comparator MAE contrasts; regret compared to preregistered 0.02 upper-bound threshold"
+  },
+  "n_worlds_plan": 48,
+  "no_confirmation_tuning": true,
+  "policy": {
+    "cfg": {
+      "abstain_below": null,
+      "candidate_sizes": [
+        0,
+        2,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48
+      ],
+      "max_prompt_bytes": 16000,
+      "name": "theory",
+      "near_tolerance": 0.1,
+      "size": 8,
+      "theory_params": {
+        "_keys": [
+          "coverage",
+          "family_routing",
+          "family_arithmetic",
+          "model_claude",
+          "mean_tokens",
+          "notes_fraction"
+        ],
+        "coverage": 12.092671127751393,
+        "family_arithmetic": -2.585571514580999,
+        "family_routing": -1.871681571452498,
+        "intercept": -6.629215034253762,
+        "mean_tokens": -0.20688840774642211,
+        "model_claude": 3.805262853202854,
+        "notes_fraction": -0.4194569932533843
+      }
+    },
+    "name": "theory"
+  },
+  "power": {
+    "causal_far16_minus_neutral16": {
+      "mean": 0.1111111111111111,
+      "n": 9,
+      "power": 0.85175,
+      "sd": 0.2534484387624258
+    },
+    "dev_size_accuracy": {
+      "0": 0.0,
+      "12": 0.6111111111111112,
+      "16": 0.4444444444444444,
+      "2": 0.3333333333333333,
+      "24": 0.5555555555555556,
+      "32": 0.6944444444444444,
+      "4": 0.3333333333333333,
+      "48": 0.6666666666666666,
+      "8": 0.3333333333333333
+    },
+    "g2_relative_brier_vs_strongest": {
+      "mean": -0.12120360131304511,
+      "n": 9,
+      "power": 0.84025,
+      "sd": 0.2821386202850872
+    },
+    "g2_strongest_development_comparator": "flexible",
+    "mechanism_near16_minus_far16": {
+      "mean": -0.027777777777777776,
+      "n": 9,
+      "power": 0.25525,
+      "sd": 0.1502313031443329
+    },
+    "n_worlds_plan": 48,
+    "note": "development-only power approximation; confirmation worlds independent. Policy contrast is diagnostic activation-curve potential, not the confirmation policy observation.",
+    "policy_best_size_vs_8": {
+      "mean": 0.3611111111111111,
+      "n": 9,
+      "power": 1.0,
+      "sd": 0.3333333333333333
+    }
+  },
+  "predictor_params": {
+    "additive": {
+      "_keys": [
+        "n_active",
+        "log_tokens",
+        "model_claude"
+      ],
+      "intercept": 1.1266420499185341,
+      "log_tokens": -0.289969436335608,
+      "model_claude": 1.8259676880843567,
+      "n_active": 0.01592796661606678
+    },
+    "constant": {
+      "_keys": [],
+      "intercept": 0.6656314699792961
+    },
+    "flexible": {
+      "_keys": [
+        "n_active",
+        "n_active_norm",
+        "total_tokens",
+        "log_tokens",
+        "mean_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "n_relevant",
+        "n_applicable",
+        "n_near_false",
+        "n_far_false",
+        "n_onpath",
+        "n_offpath",
+        "coverage",
+        "match_fraction",
+        "near_fraction",
+        "far_fraction",
+        "ambiguity_norm",
+        "first_relevant",
+        "first_relevant_pos",
+        "sat_active",
+        "notes_fraction",
+        "known_incorrect_present",
+        "family_routing",
+        "family_arithmetic",
+        "family_conversion",
+        "family_chain_conversion",
+        "family_graph",
+        "model_claude"
+      ],
+      "ambiguity_norm": -0.9568276200580154,
+      "coverage": 12.381581979607272,
+      "family_arithmetic": -1.0646191728477594,
+      "family_chain_conversion": 0.0,
+      "family_conversion": 2.2389220628122417,
+      "family_graph": 0.0,
+      "family_routing": -1.2144771983738307,
+      "far_fraction": 1.168338675353686,
+      "first_relevant": 0.3864984732994139,
+      "first_relevant_pos": 0.28435903181471367,
+      "intercept": -9.804191961517297,
+      "known_incorrect_present": 0.797200517829426,
+      "log_tokens": -0.015202046650445522,
+      "match_fraction": -0.052595337760666036,
+      "mean_tokens": -0.12020389445757526,
+      "model_claude": 3.919010778195312,
+      "n_active": -0.0019655495789225232,
+      "n_active_norm": -0.0982774789461262,
+      "n_applicable": 0.010429595226439912,
+      "n_far_false": -0.007607954134395856,
+      "n_near_false": -0.01882763610986266,
+      "n_notes": -0.002119528236476055,
+      "n_offpath": 0.0,
+      "n_onpath": 0.0,
+      "n_relevant": 0.010429595226439912,
+      "n_rules_or_edges": -0.0017246703389628359,
+      "near_fraction": 1.0976341752006673,
+      "notes_fraction": -0.02345366361620369,
+      "sat_active": 0.4299009925616817,
+      "total_tokens": -0.000626262051810841
+    },
+    "length_count": {
+      "_keys": [
+        "log_tokens",
+        "n_rules_or_edges",
+        "n_notes",
+        "model_claude"
+      ],
+      "intercept": 1.072092914718033,
+      "log_tokens": -0.2744560023089948,
+      "model_claude": 1.8302183694229004,
+      "n_notes": 0.02804785522806635,
+      "n_rules_or_edges": 0.012787459892001973
+    },
+    "saturation": {
+      "_keys": [
+        "sat_active",
+        "coverage",
+        "model_claude"
+      ],
+      "coverage": 15.063903467300973,
+      "intercept": -9.943937684652008,
+      "model_claude": 3.2557378066676157,
+      "sat_active": -5.7055825290207505
+    },
+    "theory": {
+      "_keys": [
+        "coverage",
+        "family_routing",
+        "family_arithmetic",
+        "model_claude",
+        "mean_tokens",
+        "notes_fraction"
+      ],
+      "coverage": 12.092671127751393,
+      "family_arithmetic": -2.585571514580999,
+      "family_routing": -1.871681571452498,
+      "intercept": -6.629215034253762,
+      "mean_tokens": -0.20688840774642211,
+      "model_claude": 3.805262853202854,
+      "notes_fraction": -0.4194569932533843
+    }
+  },
+  "primary_contrasts": {
+    "g1": "far_16 minus neutral_16 (harmful interference, negative direction) averaged across orders and models, Holm-adjusted over the six matched-count families, replicated in >=2 families for PASS",
+    "g2": "theory relative Brier improvement vs the strongest eligible frozen comparator (flexible, saturation, length_count, additive, constant) selected by fit-family development Brier before lock, on fit-family confirmation rows (withheld chain_conversion reported separately)",
+    "g3": "near_16 minus far_16 mechanism-discrimination contrast: positive direction is the applicability-confusion hypothesis (errors fail only one literal) and is tested against the pure length/count rival; the frozen compact theory predicts near ~= far and is not itself a mechanism claim. Also report compete_4 vs neutral_16 and matched-count contrasts; requires adjusted interval excluding zero and >=0.02",
+    "g4": "policy_chosen exact success vs the preregistered frozen baseline learned_reranker (strongest by construction and calibration information); all other frozen baselines (none, full, full_raw, random, first_k, semantic, mmr at size 8) and matched-cardinality baselines reported with Holm adjustment",
+    "g5": "G2/G4 separately in withheld chain_conversion family and each frozen model identity; noninferiority margin 0.02 for accuracy",
+    "g6": "theory activation curve MAE vs saturation and length/count curve comparators; regret upper bound <=0.02 vs diagnostic best tested activation size in the same matched-cardinality policy class"
+  },
+  "primary_estimands": [
+    "G1 far_16 - neutral_16 matched valid-knowledge intervention (harmful direction negative)",
+    "G2 relative Brier improvement of theory over strongest frozen comparator",
+    "G3 near_16 - far_16 mechanism-discrimination contrast vs pure load rival",
+    "G4 exact success difference of autonomous policy over strongest frozen baseline",
+    "G5 transfer in the lock-designated withheld family (chain_conversion) and both model identities",
+    "G6 activation curve MAE and regret vs diagnostic best tested size"
+  ],
+  "reranker_weights": {
+    "applicable": 4.552835899484302,
+    "family_arithmetic": 2.9666355035194805,
+    "family_chain_conversion": 0.0,
+    "family_conversion": -0.979296169243988,
+    "family_graph": 0.0,
+    "family_routing": -2.1118706828477234,
+    "far_false": -1.6052645617407284,
+    "intercept": -6.413065653489041,
+    "is_edge": 0.0,
+    "is_incorrect_public": -1.035922012852555,
+    "is_note": -0.2144656850717115,
+    "is_priority1": 5.363697619951589,
+    "is_rule": 0.2532950500492483,
+    "near_false": -1.7435162632088743,
+    "public_onpath": 0.0,
+    "text_len_norm": 0.007281456694324083,
+    "token_overlap": 0.19700272087707882
+  },
+  "seed_manifest": {
+    "conf": [
+      {
+        "family": "routing",
+        "world_id": "confr13001"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13002"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13003"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13004"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13005"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13006"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13007"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13008"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13009"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13010"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13011"
+      },
+      {
+        "family": "routing",
+        "world_id": "confr13012"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13201"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13202"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13203"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13204"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13205"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13206"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13207"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13208"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13209"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13210"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13211"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "confa13212"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1100"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1101"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1102"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1103"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1104"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1105"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1106"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1107"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1108"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1109"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1110"
+      },
+      {
+        "family": "conversion",
+        "world_id": "confc1111"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13501"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13502"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13503"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13504"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13505"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13506"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13507"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13508"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13509"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13510"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13511"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "confk13512"
+      }
+    ],
+    "dev": [
+      {
+        "family": "routing",
+        "world_id": "devr12001"
+      },
+      {
+        "family": "routing",
+        "world_id": "devr12002"
+      },
+      {
+        "family": "routing",
+        "world_id": "devr12003"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "deva12201"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "deva12202"
+      },
+      {
+        "family": "arithmetic",
+        "world_id": "deva12203"
+      },
+      {
+        "family": "conversion",
+        "world_id": "devc700"
+      },
+      {
+        "family": "conversion",
+        "world_id": "devc750"
+      },
+      {
+        "family": "conversion",
+        "world_id": "devc800"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "devk12501"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "devk12502"
+      },
+      {
+        "family": "chain_conversion",
+        "world_id": "devk12503"
+      }
+    ],
+    "fit_families": [
+      "routing",
+      "arithmetic",
+      "conversion"
+    ],
+    "fresh": true,
+    "withheld_family": "chain_conversion"
+  },
+  "theory_params": {
+    "_keys": [
+      "coverage",
+      "family_routing",
+      "family_arithmetic",
+      "model_claude",
+      "mean_tokens",
+      "notes_fraction"
+    ],
+    "coverage": 12.092671127751393,
+    "family_arithmetic": -2.585571514580999,
+    "family_routing": -1.871681571452498,
+    "intercept": -6.629215034253762,
+    "mean_tokens": -0.20688840774642211,
+    "model_claude": 3.805262853202854,
+    "notes_fraction": -0.4194569932533843
+  },
+  "theory_predicted_contrasts": {
+    "far16_minus_neutral16_mean": 0.014341445280645607,
+    "near16_minus_far16_mean": 0.0,
+    "note": "development-world theory predictions without labels; frozen model predicts near ~= far and slightly positive far-neutral because neutral filler carries notes_fraction penalty. G1/G3 remain preregistered causal/mechanism hypotheses tested against data; the frozen model does not itself claim a large near-far gap."
+  },
+  "thresholds": {
+    "g1_meaningful_effect": 0.05,
+    "g2_relative_brier_improvement": 0.1,
+    "g3_meaningful_effect": 0.02,
+    "g4_exact_success_pp": 0.03,
+    "g5_noninferiority_pp": 0.02,
+    "g6_regret_pp": 0.02
+  },
+  "withheld_family": "chain_conversion",
+  "worlds": [
+    {
+      "family": "routing",
+      "public_digest": "cc57e7fa2cb34f604b493111cb51788e68e84fc356a8313dd811e5413d87804e",
+      "world_id": "confr13001"
+    },
+    {
+      "family": "routing",
+      "public_digest": "33641df544a9b94470225cd5bd19d669e938b4b89f64faf94cac783187554322",
+      "world_id": "confr13002"
+    },
+    {
+      "family": "routing",
+      "public_digest": "4050a4fbaebd41daec9cc137a7c52d49a857a5edc7b98293d8cb955b8fb3e399",
+      "world_id": "confr13003"
+    },
+    {
+      "family": "routing",
+      "public_digest": "1af02fc214a9cfb648d61e3a29701ec59e68a3e5f97cb5f157a7b093623c9167",
+      "world_id": "confr13004"
+    },
+    {
+      "family": "routing",
+      "public_digest": "29e03cc7dba26bce53f6e1501ad40e506182e3cdc15b6b36e130288a8ffd8916",
+      "world_id": "confr13005"
+    },
+    {
+      "family": "routing",
+      "public_digest": "180054225340473721929e1e6ff8c676a5ab8c2e16c824c1b75c6ea6d0dc5899",
+      "world_id": "confr13006"
+    },
+    {
+      "family": "routing",
+      "public_digest": "9e740707aedf58ac4e9918c1cb1ad5a985dfaadfece0ba50aaf63774fa57ba39",
+      "world_id": "confr13007"
+    },
+    {
+      "family": "routing",
+      "public_digest": "45037f422b8108a5102d2ff39c41640324a2caa1c64b129aaaed8ba8900c6bbf",
+      "world_id": "confr13008"
+    },
+    {
+      "family": "routing",
+      "public_digest": "3f1b0d8c329ae60699988520860c2cf8b7868f58b5f75c62eb437b6f2fa420f9",
+      "world_id": "confr13009"
+    },
+    {
+      "family": "routing",
+      "public_digest": "c2cdf10c32c4291e61eaf44a0430f3d2aea492cab1a8e74d727e4c8edbd1c4b1",
+      "world_id": "confr13010"
+    },
+    {
+      "family": "routing",
+      "public_digest": "868dea7a82048060888e9ebad6d4da092245696a47e82761699b933ec4f78a6b",
+      "world_id": "confr13011"
+    },
+    {
+      "family": "routing",
+      "public_digest": "c98860a8137e7233a93bb4d3ea441eba49b891a24b18dd3cdd79b98b6d7a5821",
+      "world_id": "confr13012"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "1262f0a186bea2432fb25f5c300f054c72c5c4f2df307afa66c2831884379fc9",
+      "world_id": "confa13201"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "6b4cceb35629f953e3775bbb8e40fe3485de2cc2d99cd4167d9736ede948b85d",
+      "world_id": "confa13202"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "d8aaa1009bfcc1f367d54f99430e0c8f89b34f1bf73518437264ae957552bc67",
+      "world_id": "confa13203"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "4cda0ce4ef4a0339cbd6db4a6a41eebcd54c2708d6f87a72597efa18508110d8",
+      "world_id": "confa13204"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "6a6c89a0dfc00adeb36985c6ec64616eb371f22c69855191b2ea16d7456c29db",
+      "world_id": "confa13205"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "b0ccd1c3aaaa611509250c53556e0b2068db00ad255a2c98b2ea886a5d82dc7f",
+      "world_id": "confa13206"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "c6eb9c61b15e6176f6b04b66a94f4366a7038d7deab75b742efcac9ea630c7b1",
+      "world_id": "confa13207"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "b490b07c82372af6e50069a054909772c3ee52b5cf8f4ef5924e17c253e5c8e2",
+      "world_id": "confa13208"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "efd06f52b40ac63cd6e5a1ed890f97105eace91ad21be8ac6e95a92b7d82136a",
+      "world_id": "confa13209"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "22f84c4cc70e1e549a5bee9b743eef097bcd31dd21a35395689dbf738d0a5a88",
+      "world_id": "confa13210"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "316a88bed00ea9fd0d8582bcd2d132e5eec39b092cfa6945faa45c533c2590f7",
+      "world_id": "confa13211"
+    },
+    {
+      "family": "arithmetic",
+      "public_digest": "64f4401e26a1e362187d1af585b6b523f4c702b82934fe5299ae85f23b3ac387",
+      "world_id": "confa13212"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "6720ff239d867475e0e0c6771529c255da069b3cedc57856c976bb0405f60386",
+      "world_id": "confc1100"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "dae0f98c2c4a7abfdab42e044bd96948238d39b220184531a8baefbe6053f1a9",
+      "world_id": "confc1101"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "88f674f535be313e315cc75bb7f06b7164ee35d9a6b70f118b9098f5f0b7e165",
+      "world_id": "confc1102"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "aba9257ddf9baf8afc93fbaf472a79d2fe4e0d13c8929d0d0aea48c2d0e5a769",
+      "world_id": "confc1103"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "139f7deae6318d02ca18c153e8ec579ad92d29e3b35315d26ff83fdc43a6be74",
+      "world_id": "confc1104"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "01493e325202331099cc09b02f08a0667d878a85fdf94e33b75a065ee8fd335a",
+      "world_id": "confc1105"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "3a8fa09c11635cc668cffd12e86fbe3312a6c8c319b2594869958a5fb40812bf",
+      "world_id": "confc1106"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "96ef995c098f243cac851dec27e70b6fa483502c102adc1c3da6525ec95507b5",
+      "world_id": "confc1107"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "8a374d3a76df95e4803bad16de592e93e6467c77fdd80bb2d08d9053fda90460",
+      "world_id": "confc1108"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "290eab287dc802c6d2ca9a61cfba1c405ce5ae20d598f5728d51f361e87c3e28",
+      "world_id": "confc1109"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "a6caad95e640a6a88fec57dfce6491fe256a621efca3af3e01c20e87b2f13fcb",
+      "world_id": "confc1110"
+    },
+    {
+      "family": "conversion",
+      "public_digest": "7772ad2ec1ecf2804d5b3074d27db83f3653cda27753c0c0b9f4a1cbd04164b9",
+      "world_id": "confc1111"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "6d08a197bc0445eb0fca833be5a347b4cd51dd48ad31ef4983243c628b071898",
+      "world_id": "confk13501"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "ebcc3ccd96cadd99d75379eec94aacdbe294cc47ee7d6ffdce0e5608cb65cd7c",
+      "world_id": "confk13502"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "9e9baf70ad10e1bbef1836da1ddc6c77864ad97ef5dc35f92c8f47d68d43e0e6",
+      "world_id": "confk13503"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "72083ac52aa9726cd7434cec2bbc53fe5b18a0fc0385e7be0d4480cefd1d455d",
+      "world_id": "confk13504"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "a100692c43e2ae82d7b6e218b8bc36d130ac8db6a32a0b596566f0b1c761512e",
+      "world_id": "confk13505"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "641d3e7799e8c2668974f0cc2992d5a5bc1d0fb1a124cb183796160788196339",
+      "world_id": "confk13506"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "e71670c64a73f0178d9862090445d01c318c5cc0644d5497756ad418ebd1f53b",
+      "world_id": "confk13507"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "a945f425049d301643d3b89b7568ef930bf643ad16e55fb3afb9b8dca25916ca",
+      "world_id": "confk13508"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "e7804044a07686b1aebae7d3dfa58163b171497f7a65aaedb772787ec52941b2",
+      "world_id": "confk13509"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "adb0bb9606db1ad0d77b2399515ad4c2177289054a3124c821117d05580c012d",
+      "world_id": "confk13510"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "f876acbaeadbb5eb7c568b8c889f47500e720e0d9ca34238c1e3db44c269f6bc",
+      "world_id": "confk13511"
+    },
+    {
+      "family": "chain_conversion",
+      "public_digest": "30205ae01abc68df5abbf8b233d99e6206fca341851f6c43ff308e08fc35ea8d",
+      "world_id": "confk13512"
+    }
+  ]
+}

@@ -135,6 +135,8 @@ $$\boxed{\mathbf{y}_{\rm full} = \Phi_{\mathcal{H}} \boldsymbol{\theta} + \bolds
 
 > 2026-12-22 执行记录：本分支以 `GOAL_06.md` 的预测性激活/干扰理论契约执行，冻结单基座之外的两个模型身份（GPT-5.4、Claude-5-opus）、三个任务族（routing、算术、图 held-out）。独立确认 `conf-01`：G0 PASS（7624 行、7624 原始回执独立重建）；G4 PASS；G1/G2/G3/G5/G6 FAIL（G2 相对 Brier 提升 +0.088 未达 +0.10 阈值；G3 near16−far16 为负；G6 regret +0.078 超过 0.02 pp）。详见 [PHASE06_REPORT.md](PHASE06_REPORT.md) 与 [PHASE06_PLAN.md](PHASE06_PLAN.md)；上段旧计划描述保留作历史对照，不覆盖其原始地位。
 
+> 2026-12-23 执行记录（Round-2 重试，保留 Round-1 原样）：新包 `experiments/phase06_v2/` 与 `results/phase06_v2/`，修正 token+字符双重匹配、提示 16,000 字节上限、公共 BIG-bench `novel_systems` 数据族（conversion 拟合 / chain_conversion 留出，graph 仅诊断），全新种子与锁定。独立确认 `conf-02`（48 个新世界、2 个冻结模型身份、7584 行、7584 原始回执独立重建，G0 PASS）：G4 PASS；G1/G2/G3/G5/G6 FAIL（G2 相对 Brier 提升 −0.027；G1 far16−neutral16 无族达到 −0.05；G3 无族达到 +0.02；G5 chain_conversion 两个模型均为负；G6 regret +0.076 超过 0.02 pp）。探索性 pilot `pilot-v2-01..19` 与公开数据集选择过程在 [PHASE06_RETRY_PLAN.md](PHASE06_RETRY_PLAN.md) 中披露；详见 [PHASE06_RETRY_REPORT.md](PHASE06_RETRY_REPORT.md)。未开始 Phase 07。
+
 **Gate 06**　两个领域分别报告组合留出主效应、成本、负迁移、违规、失效区域和差异区间。跨域优势须逐域满足预锁标准。失败时缩小论文适用域。
 
 ### Phase 07 — 论文证据核对

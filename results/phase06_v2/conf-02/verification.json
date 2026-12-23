@@ -1,0 +1,44 @@
+{
+  "audit": {
+    "duplicate_labels": 0,
+    "extra_labels": 0,
+    "missing_expected": 0,
+    "n_expected": 7584,
+    "n_failed": 0,
+    "n_ok": 7584,
+    "n_parse_failures": 325,
+    "n_rows": 7584,
+    "parsed_mismatch": 0,
+    "raw_digest_mismatch": 0,
+    "raw_invalid": 0,
+    "raw_missing": 0,
+    "raw_verified": 7584,
+    "score_mismatch": 0
+  },
+  "checks": {
+    "all_rows_status_ok": true,
+    "expected_rows_complete": true,
+    "lock_verified": true,
+    "no_duplicate_labels": true,
+    "no_evaluator_leakage": true,
+    "no_unaccounted_missing_rows": true,
+    "raw_receipts_verified": true,
+    "score_reconstruction_zero_mismatch": true,
+    "worlds_match_lock": true
+  },
+  "leakage": [],
+  "lock_path": "/data/yjh/NOESIS-06/results/phase06_v2/conf-02/lock.json",
+  "lock_run_id": "conf-02",
+  "lock_verified": true,
+  "models": [
+    "Claude-5-opus",
+    "GPT-5.4"
+  ],
+  "n_expected": 7584,
+  "n_extra": 0,
+  "n_missing_expected": 0,
+  "n_rows": 7584,
+  "n_worlds": 48,
+  "problems": [],
+  "run_id": "conf-02"
+}
